@@ -1,0 +1,32 @@
+{
+  "name": "yhct-benh-hoc-2026",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Web học tập Bệnh học nội khoa 12-2026 — React + Tailwind",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "node scripts/check_content.mjs",
+    "check:images": "node scripts/check_content.mjs --images",
+    "downloads": "node scripts/build_downloads.mjs"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-markdown": "^9.1.0",
+    "react-router-dom": "^7.6.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "archiver": "^7.0.1",
+    "docx": "^8.5.0",
+    "remark-parse": "^11.0.0",
+    "tailwindcss": "^4.1.0",
+    "unified": "^11.0.5",
+    "vite": "^7.0.0"
+  }
+}

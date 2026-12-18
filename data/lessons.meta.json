@@ -1,0 +1,201 @@
+{
+  "_doc": "Danh mục bài học — nguồn duy nhất cho thứ tự, chương, tiêu đề, file nguồn. Mã bài CC-BB tự đánh theo thứ tự chương và thứ tự bài trong mảng. `id` là slug cố định (URL, tên file .md) — không đổi về sau. `sources`: file gốc trong docs/source/ (role 'chinh' = bản chính giữ khung bài, 'phu' = gộp thêm ý); `part` = phần nào trong file khi file chứa nhiều bài. Thêm bài: thêm 1 dòng vào `lessons`, viết content/lessons/<id>.md.",
+  "chapters": [
+    { "id": "kham-benh", "title": "Khám bệnh & làm bệnh án", "icon": "svg:ong-nghe" },
+    { "id": "hoi-chung", "title": "Các hội chứng thường gặp", "icon": "svg:kinh-lup" },
+    { "id": "tim-mach", "title": "Tim mạch", "icon": "svg:tim" },
+    { "id": "ho-hap", "title": "Hô hấp", "icon": "svg:phoi" },
+    { "id": "tieu-hoa", "title": "Tiêu hóa – Gan mật", "icon": "svg:da-day" },
+    { "id": "than-tiet-nieu", "title": "Thận – Tiết niệu", "icon": "svg:than" },
+    { "id": "mau-noi-tiet", "title": "Máu – Cơ xương khớp – Nội tiết – Dị ứng", "icon": "svg:giot-mau" },
+    { "id": "than-kinh", "title": "Thần kinh – Tâm thần", "icon": "svg:nao-bo" },
+    { "id": "cap-cuu", "title": "Cấp cứu nội khoa", "icon": "svg:cuu-thuong" },
+    { "id": "ngo-doc", "title": "Ngộ độc cấp", "icon": "svg:lo-doc" }
+  ],
+  "lessons": [
+    { "id": "benh-an-noi-khoa", "chapter": "kham-benh", "title": "Phương pháp làm bệnh án nội khoa", "short": "Bệnh án nội khoa", "en": "Medical case record", "icon": "svg:benh-an",
+      "sources": [{ "file": "PHƯƠNG PHÁP LÀM BỆNH ÁN NỘI KHOA.docx", "role": "chinh" }] },
+    { "id": "kham-ho-hap", "chapter": "kham-benh", "title": "Khám lâm sàng bộ máy hô hấp", "short": "Khám hô hấp", "en": "Respiratory examination", "icon": "svg:kham-ho-hap",
+      "sources": [{ "file": "CÁCH KHÁM LÂM SÀNG BỘ MÁY HÔ HẤP.docx", "role": "chinh" }] },
+    { "id": "trieu-chung-tim-mach", "chapter": "kham-benh", "title": "Triệu chứng và khám bệnh tim mạch", "short": "Triệu chứng tim mạch", "en": "Cardiovascular signs & symptoms", "icon": "svg:kham-tim",
+      "sources": [{ "file": "TRIỆU CHỨNG CƠ NĂNG THƯỜNG GẶP Ở BỆNH TIM MẠCH.docx", "role": "chinh" }] },
+    { "id": "kham-tieu-hoa", "chapter": "kham-benh", "title": "Triệu chứng và thăm khám bộ máy tiêu hóa", "short": "Khám tiêu hóa", "en": "Abdominal examination", "icon": "svg:kham-bung",
+      "sources": [{ "file": "THĂM KHÁM BỘ MÁY TIÊU HÓA.docx", "role": "chinh" }] },
+    { "id": "kham-tiet-nieu", "chapter": "kham-benh", "title": "Phương pháp khám hệ tiết niệu", "short": "Khám tiết niệu", "en": "Urological examination", "icon": "svg:kham-than",
+      "sources": [{ "file": "PHƯƠNG PHÁP KHÁM HỆ TIẾT NIỆU.docx", "role": "chinh" }] },
+
+    { "id": "hc-sot", "chapter": "hoi-chung", "title": "Khám và chẩn đoán sốt", "short": "Sốt", "en": "Fever", "icon": "svg:nhiet-ke",
+      "sources": [{ "file": "Chẩn đoán sốt kéo dài, sốt cao.docx", "role": "chinh" }] },
+    { "id": "hc-dong-dac", "chapter": "hoi-chung", "title": "Hội chứng đông đặc", "short": "HC đông đặc", "en": "Lung consolidation syndrome", "icon": "svg:phoi-dong-dac",
+      "sources": [{ "file": "HỘI CHỨNG ĐÔNG ĐẶC.docx", "role": "chinh" }] },
+    { "id": "hc-mang-phoi", "chapter": "hoi-chung", "title": "Hội chứng tràn dịch, tràn khí màng phổi", "short": "HC màng phổi", "en": "Pleural effusion & pneumothorax syndromes", "icon": "svg:mang-phoi",
+      "sources": [
+        { "file": "HỘI CHỨNG TRÀN DỊCH.docx", "role": "chinh" },
+        { "file": "HỘI CHỨNG TRÀN KHÍ MÀNG PHỔI.docx", "role": "chinh" },
+        { "file": "HỘI CHỨNG TRÀN DỊCH TRÀN KHÍ MÀNG PHỔI PHỐI HỢP.docx", "role": "phu" }
+      ] },
+    { "id": "hc-dau-bung", "chapter": "hoi-chung", "title": "Hội chứng đau bụng cấp và mạn tính", "short": "HC đau bụng", "en": "Abdominal pain", "icon": "svg:dau-bung",
+      "sources": [{ "file": "HỘI CHỨNG ĐAU BỤNG CẤP TÍNH VÀ MẠN TÍNH.docx", "role": "chinh" }] },
+    { "id": "hc-vang-da", "chapter": "hoi-chung", "title": "Hội chứng vàng da", "short": "HC vàng da", "en": "Jaundice", "icon": "svg:vang-da",
+      "sources": [{ "file": "HỘI CHỨNG VÀNG DA.docx", "role": "chinh" }] },
+    { "id": "hc-co-truong", "chapter": "hoi-chung", "title": "Hội chứng cổ trướng", "short": "HC cổ trướng", "en": "Ascites", "icon": "svg:co-truong",
+      "sources": [{ "file": "HỘI CHỨNG CỔ TRƯỚNG.docx", "role": "chinh" }] },
+    { "id": "hc-gan-to-lach-to", "chapter": "hoi-chung", "title": "Hội chứng gan to – lách to", "short": "HC gan to – lách to", "en": "Hepatomegaly & splenomegaly", "icon": "svg:gan-lach",
+      "sources": [{ "file": "HỘI CHỨNG GAN TO.docx", "role": "chinh" }] },
+
+    { "id": "thap-tim", "chapter": "tim-mach", "title": "Thấp tim", "short": "Thấp tim", "en": "Rheumatic fever", "icon": "svg:thap-tim",
+      "sources": [
+        { "file": "BENHTHAP.docx", "role": "chinh" },
+        { "file": "_tong-hop/Bai 1 Thap tim.docx", "part": "THẤP TIM", "role": "phu" }
+      ] },
+    { "id": "benh-van-hai-la", "chapter": "tim-mach", "title": "Hẹp, hở van hai lá", "short": "Van hai lá", "en": "Mitral stenosis & regurgitation", "icon": "svg:van-hai-la",
+      "sources": [
+        { "file": "Bai 2 hep ho van hai la.docx", "role": "chinh" },
+        { "file": "BENH VAN TIM.docx", "part": "van hai lá", "role": "phu" }
+      ] },
+    { "id": "benh-van-dong-mach-chu", "chapter": "tim-mach", "title": "Hẹp, hở van động mạch chủ", "short": "Van động mạch chủ", "en": "Aortic stenosis & regurgitation", "icon": "svg:van-dmc",
+      "sources": [
+        { "file": "Bai 3 hep ho van DM chu.docx", "role": "chinh" },
+        { "file": "BENH VAN TIM.docx", "part": "van động mạch chủ", "role": "phu" }
+      ] },
+    { "id": "suy-tim", "chapter": "tim-mach", "title": "Suy tim", "short": "Suy tim", "en": "Heart failure", "icon": "svg:suy-tim",
+      "sources": [{ "file": "Bai 4 suy tim.docx", "role": "chinh" }] },
+    { "id": "tang-huyet-ap", "chapter": "tim-mach", "title": "Tăng huyết áp", "short": "Tăng huyết áp", "en": "Hypertension", "icon": "svg:huyet-ap",
+      "sources": [
+        { "file": "Bai 5 Tang huyet ap.docx", "role": "chinh" },
+        { "file": "TANG HA.docx", "role": "phu" }
+      ] },
+    { "id": "dau-that-nguc", "chapter": "tim-mach", "title": "Đau thắt ngực", "short": "Đau thắt ngực", "en": "Angina pectoris", "icon": "svg:dau-nguc",
+      "sources": [{ "file": "ĐAU THẮT NGỰC.docx", "role": "chinh" }] },
+
+    { "id": "viem-phe-quan-cap", "chapter": "ho-hap", "title": "Viêm phế quản cấp", "short": "Viêm phế quản cấp", "en": "Acute bronchitis", "icon": "svg:vpq-cap",
+      "sources": [
+        { "file": "VIÊM PHẾ QUẢN CẤP.docx", "role": "chinh" },
+        { "file": "VIEM PQ CAP.docx", "role": "phu" },
+        { "file": "Bai 8 Viem phe quan cap Dr Hung.docx", "role": "phu" }
+      ] },
+    { "id": "viem-phe-quan-man", "chapter": "ho-hap", "title": "Viêm phế quản mạn", "short": "Viêm phế quản mạn", "en": "Chronic bronchitis – COPD", "icon": "svg:vpq-man",
+      "sources": [
+        { "file": "VIEM PQM.docx", "role": "chinh" },
+        { "file": "Bai 9 Viem phe quan man.docx", "role": "phu" }
+      ] },
+    { "id": "hen-phe-quan", "chapter": "ho-hap", "title": "Hen phế quản", "short": "Hen phế quản", "en": "Asthma", "icon": "svg:hen",
+      "sources": [
+        { "file": "Hen phế quản.docx", "role": "chinh" },
+        { "file": "HEN PHEQUAN.docx", "role": "phu" },
+        { "file": "Bai 10 Hen phế quản.docx", "role": "phu" }
+      ] },
+    { "id": "viem-phoi-thuy", "chapter": "ho-hap", "title": "Viêm phổi thùy", "short": "Viêm phổi thùy", "en": "Lobar pneumonia", "icon": "svg:viem-phoi",
+      "sources": [
+        { "file": "VIEM PHOI THUY.docx", "role": "chinh" },
+        { "file": "Bai 11 Viem phoi thuy dr hung.docx", "role": "phu" }
+      ] },
+    { "id": "lao-phoi", "chapter": "ho-hap", "title": "Lao phổi", "short": "Lao phổi", "en": "Pulmonary tuberculosis", "icon": "svg:lao",
+      "sources": [{ "file": "BENH LAOPHOI.docx", "role": "chinh" }] },
+    { "id": "tran-khi-tran-dich-mang-phoi", "chapter": "ho-hap", "title": "Tràn khí, tràn dịch màng phổi", "short": "Tràn khí – tràn dịch MP", "en": "Pneumothorax & pleural effusion", "icon": "svg:tran-khi",
+      "sources": [{ "file": "tran khi-dich MP.docx", "role": "chinh" }] },
+
+    { "id": "viem-da-day", "chapter": "tieu-hoa", "title": "Viêm dạ dày", "short": "Viêm dạ dày", "en": "Gastritis", "icon": "svg:viem-da-day",
+      "sources": [{ "file": "Bai 12 viem da day cap.docx", "role": "chinh" }] },
+    { "id": "loet-da-day-ta-trang", "chapter": "tieu-hoa", "title": "Loét dạ dày – tá tràng", "short": "Loét dạ dày – tá tràng", "en": "Peptic ulcer disease", "icon": "svg:loet",
+      "sources": [
+        { "file": "Loet dd-tt.docx", "role": "chinh" },
+        { "file": "Bai 13 loet da day - ta trang.docx", "role": "phu" }
+      ] },
+    { "id": "viem-dai-trang-man", "chapter": "tieu-hoa", "title": "Viêm đại tràng mạn", "short": "Viêm đại tràng mạn", "en": "Chronic colitis", "icon": "svg:dai-trang",
+      "sources": [{ "file": "Bai 14 Viem dai trang man.docx", "role": "chinh" }] },
+    { "id": "xo-gan", "chapter": "tieu-hoa", "title": "Xơ gan", "short": "Xơ gan", "en": "Liver cirrhosis", "icon": "svg:xo-gan",
+      "sources": [{ "file": "Bai 15 Xo gan.docx", "role": "chinh" }] },
+    { "id": "viem-tui-mat-cap", "chapter": "tieu-hoa", "title": "Viêm túi mật cấp", "short": "Viêm túi mật cấp", "en": "Acute cholecystitis", "icon": "svg:tui-mat",
+      "sources": [{ "file": "Bai 16 Viem tui mat cap.docx", "role": "chinh" }] },
+    { "id": "benh-giun-san", "chapter": "tieu-hoa", "title": "Bệnh giun sán đường ruột", "short": "Giun sán", "en": "Intestinal helminthiasis", "icon": "svg:giun",
+      "sources": [{ "file": "Bai 17 Benh giun san.docx", "role": "chinh" }] },
+    { "id": "xuat-huyet-tieu-hoa", "chapter": "tieu-hoa", "title": "Xuất huyết tiêu hóa", "short": "Xuất huyết tiêu hóa", "en": "Gastrointestinal bleeding", "icon": "svg:xhth",
+      "sources": [{ "file": "XUẤT HUYẾT TIÊU HÓA.docx", "role": "chinh" }] },
+
+    { "id": "viem-cau-than-cap", "chapter": "than-tiet-nieu", "title": "Viêm cầu thận cấp", "short": "Viêm cầu thận cấp", "en": "Acute glomerulonephritis", "icon": "svg:vct-cap",
+      "sources": [{ "file": "Bai 18 Viem cau than cap.docx", "role": "chinh" }] },
+    { "id": "viem-cau-than-man", "chapter": "than-tiet-nieu", "title": "Viêm cầu thận mạn", "short": "Viêm cầu thận mạn", "en": "Chronic glomerulonephritis", "icon": "svg:vct-man",
+      "sources": [{ "file": "Bai 19 Viem cau than man.docx", "role": "chinh" }] },
+    { "id": "viem-ong-than-cap", "chapter": "than-tiet-nieu", "title": "Viêm ống thận cấp", "short": "Viêm ống thận cấp", "en": "Acute tubular necrosis", "icon": "svg:ong-than",
+      "sources": [{ "file": "Bai 20 Viem ong than cap.docx", "role": "chinh" }] },
+    { "id": "suy-than-cap", "chapter": "than-tiet-nieu", "title": "Suy thận cấp", "short": "Suy thận cấp", "en": "Acute kidney injury", "icon": "svg:suy-than-cap",
+      "sources": [{ "file": "Suy than cap.docx", "part": "SUY THẬN CẤP", "role": "chinh" }] },
+    { "id": "suy-than-man", "chapter": "than-tiet-nieu", "title": "Suy thận mạn", "short": "Suy thận mạn", "en": "Chronic kidney disease", "icon": "svg:suy-than-man",
+      "sources": [{ "file": "Suy than cap.docx", "part": "SUY THẬN MÃN", "role": "chinh" }] },
+
+    { "id": "thieu-mau", "chapter": "mau-noi-tiet", "title": "Thiếu máu", "short": "Thiếu máu", "en": "Anaemia", "icon": "svg:thieu-mau",
+      "sources": [
+        { "file": "Bai 6 thieu mau.docx", "role": "chinh" },
+        { "file": "THIEU MAU.docx", "role": "phu" }
+      ] },
+    { "id": "viem-khop-dang-thap", "chapter": "mau-noi-tiet", "title": "Viêm khớp dạng thấp", "short": "Viêm khớp dạng thấp", "en": "Rheumatoid arthritis", "icon": "svg:khop",
+      "sources": [{ "file": "Bai 7 viem khop dang thap.docx", "role": "chinh" }] },
+    { "id": "basedow", "chapter": "mau-noi-tiet", "title": "Bệnh Basedow", "short": "Basedow", "en": "Graves' disease", "icon": "svg:tuyen-giap",
+      "sources": [{ "file": "Bai 28 Bazodo.docx", "role": "chinh" }] },
+    { "id": "dai-thao-duong", "chapter": "mau-noi-tiet", "title": "Đái tháo đường", "short": "Đái tháo đường", "en": "Diabetes mellitus", "icon": "svg:duong-huyet",
+      "sources": [{ "file": "Bai 29 Dai thao duong.docx", "role": "chinh" }] },
+    { "id": "may-day", "chapter": "mau-noi-tiet", "title": "Mày đay", "short": "Mày đay", "en": "Urticaria", "icon": "svg:may-day",
+      "sources": [{ "file": "MÈ ĐAY.docx", "role": "chinh" }] },
+
+    { "id": "tai-bien-mach-mau-nao", "chapter": "than-kinh", "title": "Tai biến mạch máu não", "short": "Tai biến mạch máu não", "en": "Stroke", "icon": "svg:dot-quy",
+      "sources": [{ "file": "Bai 22 tai bien mm nao.docx", "role": "chinh" }] },
+    { "id": "hon-me", "chapter": "than-kinh", "title": "Hôn mê", "short": "Hôn mê", "en": "Coma", "icon": "svg:hon-me",
+      "sources": [
+        { "file": "Bài 21; HÔN MÊ.docx", "role": "chinh" },
+        { "file": "_tong-hop/Bai 1 Thap tim.docx", "part": "HÔN MÊ", "role": "phu" }
+      ] },
+    { "id": "dong-kinh", "chapter": "than-kinh", "title": "Động kinh", "short": "Động kinh", "en": "Epilepsy", "icon": "svg:dong-kinh",
+      "sources": [{ "file": "Bai 26 Dong kinh.docx", "role": "chinh" }] },
+    { "id": "dau-than-kinh-hong-to", "chapter": "than-kinh", "title": "Đau dây thần kinh hông to", "short": "Đau thần kinh hông to", "en": "Sciatica", "icon": "svg:hong-to",
+      "sources": [{ "file": "Bai 24 Dau than kinh hong to.docx", "role": "chinh" }] },
+    { "id": "suy-nhuoc-than-kinh", "chapter": "than-kinh", "title": "Suy nhược thần kinh", "short": "Suy nhược thần kinh", "en": "Neurasthenia", "icon": "svg:suy-nhuoc",
+      "sources": [{ "file": "Bai 23 suy nhuoc tk.docx", "role": "chinh" }] },
+    { "id": "roi-loan-phan-ly", "chapter": "than-kinh", "title": "Rối loạn phân ly (Hysteria)", "short": "Rối loạn phân ly", "en": "Dissociative disorder", "icon": "svg:phan-ly",
+      "sources": [{ "file": "Bai 27 Histeria.docx", "role": "chinh" }] },
+
+    { "id": "soc-phan-ve", "chapter": "cap-cuu", "title": "Sốc phản vệ", "short": "Sốc phản vệ", "en": "Anaphylaxis", "icon": "svg:phan-ve",
+      "sources": [{ "file": "SỐC PHẢN VỆ.docx", "role": "chinh" }] },
+    { "id": "truy-tim-mach", "chapter": "cap-cuu", "title": "Cấp cứu trụy tim mạch", "short": "Trụy tim mạch", "en": "Circulatory collapse – shock", "icon": "svg:truy-mach",
+      "sources": [{ "file": "Bai 33 Cap cuu truy tim mach.docx", "role": "chinh" }] },
+    { "id": "phu-phoi-cap", "chapter": "cap-cuu", "title": "Phù phổi cấp", "short": "Phù phổi cấp", "en": "Acute pulmonary oedema", "icon": "svg:phu-phoi",
+      "sources": [
+        { "file": "PHÙ PHỔI CẤP HUYẾT ĐỘNG.docx", "role": "chinh" },
+        { "file": "CAP CUU OAP.docx", "role": "phu" },
+        { "file": "Bai 32 Cap cuu phu phoi cap.docx", "role": "phu" }
+      ] },
+    { "id": "ho-ra-mau", "chapter": "cap-cuu", "title": "Cấp cứu ho ra máu", "short": "Ho ra máu", "en": "Haemoptysis", "icon": "svg:ho-ra-mau",
+      "sources": [{ "file": "Bai 35 Cap cuu  ho ra mau.docx", "role": "chinh" }] },
+    { "id": "dien-giat", "chapter": "cap-cuu", "title": "Cấp cứu điện giật", "short": "Điện giật", "en": "Electrical injury", "icon": "svg:dien-giat",
+      "sources": [{ "file": "Bai 36 Cap cuu dien giat.docx", "role": "chinh" }] },
+    { "id": "duoi-nuoc", "chapter": "cap-cuu", "title": "Cấp cứu đuối nước", "short": "Đuối nước", "en": "Drowning", "icon": "svg:duoi-nuoc",
+      "sources": [{ "file": "Bai 37 Cap cuu chet duoi.docx", "role": "chinh" }] },
+    { "id": "ran-doc-can", "chapter": "cap-cuu", "title": "Cấp cứu rắn độc cắn", "short": "Rắn độc cắn", "en": "Venomous snakebite", "icon": "svg:ran",
+      "sources": [{ "file": "Bai 38 Cap cuu ran doc can.docx", "role": "chinh" }] },
+
+    { "id": "dai-cuong-ngo-doc-cap", "chapter": "ngo-doc", "title": "Đại cương xử trí ngộ độc cấp", "short": "Đại cương ngộ độc cấp", "en": "Acute poisoning – general management", "icon": "svg:ngo-doc",
+      "sources": [
+        { "file": "NGỘ ĐỘC CẤP.docx", "role": "chinh" },
+        { "file": "Bai 30 xu tri ngo doc cap.docx", "part": "phần chung", "role": "phu" },
+        { "file": "XU TRI NGO DOC.docx", "part": "phần chung", "role": "phu" }
+      ] },
+    { "id": "ngo-doc-phospho-huu-co", "chapter": "ngo-doc", "title": "Ngộ độc hóa chất trừ sâu phospho hữu cơ", "short": "Ngộ độc phospho hữu cơ", "en": "Organophosphate poisoning", "icon": "svg:thuoc-tru-sau",
+      "sources": [
+        { "file": "NGỘ ĐỘC CẤP HÓA CHẤT TRỪ SÂU PHOSPHO HỮU CƠ.docx", "role": "chinh" },
+        { "file": "Bai 30 xu tri ngo doc cap.docx", "part": "phospho hữu cơ", "role": "phu" },
+        { "file": "XU TRI NGO DOC.docx", "part": "phospho hữu cơ", "role": "phu" }
+      ] },
+    { "id": "ngo-doc-barbiturat", "chapter": "ngo-doc", "title": "Ngộ độc barbiturat", "short": "Ngộ độc barbiturat", "en": "Barbiturate poisoning", "icon": "svg:thuoc-ngu",
+      "sources": [
+        { "file": "NGỘ ĐỘC CẤP BARBITURIC.docx", "role": "chinh" },
+        { "file": "Bai 30 xu tri ngo doc cap.docx", "part": "thuốc ngủ", "role": "phu" }
+      ] },
+    { "id": "ngo-doc-ethanol", "chapter": "ngo-doc", "title": "Ngộ độc rượu ethanol", "short": "Ngộ độc ethanol", "en": "Ethanol poisoning", "icon": "svg:ruou",
+      "sources": [{ "file": "NGỘ ĐỘC CẤP ETHANOL.docx", "role": "chinh" }] },
+    { "id": "ngo-doc-thuc-an", "chapter": "ngo-doc", "title": "Ngộ độc thức ăn", "short": "Ngộ độc thức ăn", "en": "Food poisoning", "icon": "svg:thuc-an",
+      "sources": [
+        { "file": "XU TRI NGO DOC.docx", "part": "ngộ độc thức ăn", "role": "chinh" },
+        { "file": "Bai 30 xu tri ngo doc cap.docx", "part": "ngộ độc thức ăn", "role": "phu" }
+      ] }
+  ]
+}

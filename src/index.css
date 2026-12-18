@@ -1,0 +1,568 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ *
+ * Semantic design tokens. Colours live in plain CSS variables so they
+ * can flip at runtime (theme toggle / system preference); `@theme inline`
+ * exposes them to Tailwind as `bg-surface`, `text-text-muted`, etc. — the
+ * generated utilities reference the variable, so runtime changes apply.
+ *
+ * Bố cục màu theo web Vi Sinh – KST, nhưng màu chủ đạo là xanh ngọc (teal) để
+ * phân biệt với các web môn khác. Hộp "Đã sửa" dùng tím, "Cập nhật" dùng xanh
+ * dương, thẻ "Tóm tắt 1 phút" nền vàng kem.
+ * ------------------------------------------------------------------ */
+@theme inline {
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-primary-soft: var(--primary-soft);
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-fix: var(--fix);
+  --color-fix-soft: var(--fix-soft);
+  --color-new: var(--new);
+  --color-new-soft: var(--new-soft);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+
+  --radius-card: 20px;
+  --font-serif: "Times New Roman", Times, "Noto Serif", serif;
+}
+
+:root {
+  --primary: #0d9488;
+  --primary-dark: #0f766e;
+  --primary-soft: #effcf9;
+  --primary-grad: linear-gradient(135deg, #2dd4bf 0%, #0d9488 100%);
+  --bg: #f3f8f7;
+  --bg-accent: radial-gradient(1200px 600px at 50% -280px, rgba(13, 148, 136, 0.1), transparent 70%);
+  --fix: #7c3aed;
+  --fix-soft: #f6f3ff;
+  --new: #0369a1;
+  --new-soft: #f0f8ff;
+  --summary-soft: #fff8eb;
+  --surface: #ffffff;
+  --surface-2: #fbfcfe;
+  --text: #0f172a;
+  --text-muted: #64748b;
+  --border: #e5eaf1;
+  --border-strong: #d3dbe6;
+  --success: #16a34a;
+  --success-soft: #f0fdf4;
+  --danger: #dc2626;
+  --danger-soft: #fef2f2;
+  --warning: #d97706;
+  --warning-soft: #fffbeb;
+  /* Màu biểu đồ — KHÔNG dùng lại success/danger: cặp xanh lá + đỏ chỉ đạt ΔE 5,0
+     dưới mắt người mù màu đỏ-lục, tức gần như không phân biệt được. Cặp xanh dương
+     + vàng cam đạt ΔE ~30 và qua toàn bộ kiểm tra của trình validate. */
+  --chart-1: #0d9488;
+  --chart-2: #d97706;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 6px 18px -6px rgba(15, 23, 42, 0.1);
+  --shadow-lg: 0 4px 10px -4px rgba(15, 23, 42, 0.1), 0 18px 40px -14px rgba(15, 23, 42, 0.2);
+  --shadow-primary: 0 6px 16px -6px rgba(13, 148, 136, 0.6);
+}
+
+:root[data-theme="dark"] {
+  --primary: #2dd4bf;
+  --primary-dark: #5eead4;
+  --primary-soft: #11302d;
+  --primary-grad: linear-gradient(135deg, #14b8a6 0%, #0f766e 100%);
+  --bg: #08110f;
+  --bg-accent: radial-gradient(1200px 600px at 50% -280px, rgba(20, 184, 166, 0.14), transparent 70%);
+  --fix: #c4b5fd;
+  --fix-soft: #1f1933;
+  --new: #7dd3fc;
+  --new-soft: #10222f;
+  --summary-soft: #2a2213;
+  --surface: #131c2e;
+  --surface-2: #182238;
+  --text: #e2e8f0;
+  --text-muted: #94a3b8;
+  --border: #263143;
+  --border-strong: #33415a;
+  --success: #4ade80;
+  --success-soft: #0f2418;
+  --danger: #f87171;
+  --danger-soft: #2a1414;
+  --warning: #fbbf24;
+  --warning-soft: #2a2110;
+  --chart-1: #2dd4bf;
+  --chart-2: #d97706;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px -8px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 6px 16px -6px rgba(0, 0, 0, 0.5), 0 22px 48px -16px rgba(0, 0, 0, 0.6);
+  --shadow-primary: 0 6px 16px -6px rgba(13, 148, 136, 0.55);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --primary: #2dd4bf;
+    --primary-dark: #5eead4;
+    --primary-soft: #11302d;
+    --primary-grad: linear-gradient(135deg, #14b8a6 0%, #0f766e 100%);
+    --bg: #08110f;
+    --bg-accent: radial-gradient(1200px 600px at 50% -280px, rgba(20, 184, 166, 0.14), transparent 70%);
+    --fix: #c4b5fd;
+    --fix-soft: #1f1933;
+    --new: #7dd3fc;
+    --new-soft: #10222f;
+    --summary-soft: #2a2213;
+    --surface: #131c2e;
+    --surface-2: #182238;
+    --text: #e2e8f0;
+    --text-muted: #94a3b8;
+    --border: #263143;
+    --border-strong: #33415a;
+    --success: #4ade80;
+    --success-soft: #0f2418;
+    --danger: #f87171;
+    --danger-soft: #2a1414;
+    --warning: #fbbf24;
+    --warning-soft: #2a2110;
+    --chart-1: #2dd4bf;
+    --chart-2: #d97706;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px -8px rgba(0, 0, 0, 0.5);
+    --shadow-lg: 0 6px 16px -6px rgba(0, 0, 0, 0.5), 0 22px 48px -16px rgba(0, 0, 0, 0.6);
+    --shadow-primary: 0 6px 16px -6px rgba(13, 148, 136, 0.55);
+  }
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg-accent), var(--bg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  /* Tailwind v4 resets border-color to currentColor; restore a sane default. */
+  *,
+  ::before,
+  ::after {
+    border-color: var(--border);
+  }
+}
+
+/* ------------------------------------------------------------------ *
+ * Small reusable utilities that are awkward as inline Tailwind.
+ * ------------------------------------------------------------------ */
+@utility bg-primary-grad {
+  background-image: var(--primary-grad);
+}
+@utility shadow-soft {
+  box-shadow: var(--shadow);
+}
+@utility shadow-soft-sm {
+  box-shadow: var(--shadow-sm);
+}
+@utility shadow-float {
+  box-shadow: var(--shadow-lg);
+}
+@utility shadow-primary {
+  box-shadow: var(--shadow-primary);
+}
+
+/* Thin, theme-aware scrollbars for the horizontal strips. */
+.sh-scroll {
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+.sh-scroll::-webkit-scrollbar {
+  height: 5px;
+  width: 5px;
+}
+.sh-scroll::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
+
+/* Range slider styled to the brand colour. */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--border);
+  cursor: pointer;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--primary);
+  border: 3px solid var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+input[type="range"]::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border: 3px solid var(--surface);
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+@keyframes sh-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.animate-fade-up {
+  animation: sh-fade-up 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* ------------------------------------------------------------------ *
+ * Trang Học tập — kiểu chữ cho nội dung Markdown của bài học.
+ * --reader-scale đổi theo nút A−/A+ (LessonPage).
+ * ------------------------------------------------------------------ */
+.lesson {
+  --reader-scale: 1;
+  font-size: calc(1rem * var(--reader-scale));
+  line-height: 1.72;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.lesson > :first-child {
+  margin-top: 0;
+}
+.lesson h2 {
+  scroll-margin-top: 84px;
+  margin: 2.2em 0 0.7em;
+  padding-bottom: 0.4em;
+  border-bottom: 2px solid var(--border);
+  font-size: 1.32em;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+  color: var(--primary-dark);
+}
+.lesson h3 {
+  scroll-margin-top: 84px;
+  margin: 1.6em 0 0.5em;
+  font-size: 1.1em;
+  font-weight: 750;
+  line-height: 1.35;
+}
+.lesson h4 {
+  margin: 1.2em 0 0.4em;
+  font-size: 1em;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+.lesson p {
+  margin: 0.65em 0;
+}
+.lesson ul,
+.lesson ol {
+  margin: 0.55em 0;
+  padding-left: 1.35em;
+}
+.lesson ul {
+  list-style: disc;
+}
+.lesson ol {
+  list-style: decimal;
+}
+.lesson li {
+  margin: 0.28em 0;
+}
+.lesson li::marker {
+  color: var(--primary);
+}
+.lesson li > ul,
+.lesson li > ol {
+  margin: 0.2em 0;
+}
+.lesson strong {
+  font-weight: 700;
+  color: var(--text);
+}
+.lesson em {
+  font-style: italic;
+}
+.lesson hr {
+  margin: 2em 0;
+  border: 0;
+  border-top: 1px dashed var(--border-strong);
+}
+.lesson code {
+  font-size: 0.9em;
+  padding: 0.1em 0.35em;
+  border-radius: 6px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+.lesson .table-wrap {
+  margin: 1em 0;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+}
+.lesson table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.93em;
+  line-height: 1.5;
+}
+.lesson th,
+.lesson td {
+  padding: 0.6em 0.8em;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border);
+  min-width: 7em;
+}
+.lesson th {
+  background: var(--primary-soft);
+  color: var(--primary-dark);
+  font-weight: 700;
+}
+.lesson tr:last-child td {
+  border-bottom: 0;
+}
+.lesson td:first-child {
+  font-weight: 600;
+}
+.lesson .section-flash {
+  animation: sh-flash 1.6s ease-out;
+}
+@keyframes sh-flash {
+  0%, 30% {
+    background: var(--primary-soft);
+    box-shadow: 0 0 0 6px var(--primary-soft);
+  }
+  100% {
+    background: transparent;
+    box-shadow: 0 0 0 6px transparent;
+  }
+}
+
+/* ------------------------------------------------------------------ *
+ * Chế độ đọc "Giấy A4" — bài học dàn như một trang tài liệu in.
+ * Đổi lại các biến màu ngay trong trang giấy để mọi thành phần (bảng,
+ * hộp ghi chú, sơ đồ chu trình, hình) tự chuyển sang đen trắng, và giấy
+ * luôn trắng kể cả khi web đang ở giao diện tối.
+ * ------------------------------------------------------------------ */
+.paper-desk {
+  margin: 0 -4px;
+  padding: 18px 0 8px;
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--border) 55%, var(--bg));
+}
+.paper-sheet {
+  --text: #111111;
+  --text-muted: #4b4b4b;
+  --border: #9a9a9a;
+  --border-strong: #5c5c5c;
+  --surface: #ffffff;
+  --surface-2: #ffffff;
+  --bg: #ffffff;
+  --primary: #111111;
+  --primary-dark: #000000;
+  --primary-soft: #f1f1f1;
+  --success: #111111;
+  --success-soft: #ffffff;
+  --danger: #111111;
+  --danger-soft: #ffffff;
+  --warning: #111111;
+  --warning-soft: #ffffff;
+  color-scheme: light;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 210mm;
+  min-height: 297mm;
+  margin: 0 auto;
+  padding: 22mm 20mm 24mm;
+  background: #ffffff;
+  color: var(--text);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18), 0 10px 30px -10px rgba(0, 0, 0, 0.35);
+}
+@media (max-width: 640px) {
+  .paper-sheet {
+    min-height: 0;
+    padding: 28px 18px 32px;
+  }
+}
+.paper-title {
+  margin-bottom: 1.6em;
+  text-align: center;
+  font-family: "Times New Roman", Times, "Noto Serif", serif;
+}
+.paper-title__main {
+  font-size: 1.35rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  line-height: 1.35;
+}
+.paper-title__latin {
+  margin-top: 0.2em;
+  font-size: 1.05rem;
+  font-style: italic;
+  font-weight: 700;
+}
+.lesson--paper {
+  font-family: "Times New Roman", Times, "Noto Serif", serif;
+  font-size: calc(1.0625rem * var(--reader-scale));
+  line-height: 1.55;
+  text-align: justify;
+  hyphens: auto;
+}
+.lesson--paper h2 {
+  margin: 1.6em 0 0.6em;
+  padding-bottom: 0;
+  border-bottom: 0;
+  font-size: 1.08em;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0;
+  color: #000000;
+}
+.lesson--paper h3 {
+  margin: 1.2em 0 0.4em;
+  font-size: 1em;
+  font-weight: 700;
+}
+.lesson--paper h4 {
+  font-style: italic;
+  color: #000000;
+}
+.lesson--paper li::marker {
+  color: #000000;
+}
+.lesson--paper .table-wrap {
+  border: 0;
+  border-radius: 0;
+}
+.lesson--paper table {
+  border: 1px solid #000000;
+  text-align: left;
+}
+.lesson--paper th,
+.lesson--paper td {
+  border: 1px solid #000000;
+  padding: 0.4em 0.6em;
+}
+.lesson--paper th {
+  background: #f1f1f1;
+  color: #000000;
+}
+.lesson--paper aside,
+.lesson--paper figure {
+  border-radius: 4px;
+  text-align: left;
+}
+.lesson--paper figure img {
+  background: #ffffff;
+}
+.lesson--paper figcaption {
+  font-style: italic;
+  text-align: center;
+}
+
+/* ------------------------------------------------------------------ *
+ * Hộp "Đã sửa" (FIX) và "Cập nhật hiện nay" (NEW) — đánh dấu chỗ khác
+ * tài liệu gốc. Thẻ "Tóm tắt 1 phút" cuối bài.
+ * ------------------------------------------------------------------ */
+.callout-fix {
+  border-color: color-mix(in srgb, var(--fix) 55%, transparent);
+  background: var(--fix-soft);
+}
+.callout-new {
+  border-color: color-mix(in srgb, var(--new) 50%, transparent);
+  background: var(--new-soft);
+}
+.text-fix {
+  color: var(--fix);
+}
+.text-new {
+  color: var(--new);
+}
+.callout-badge {
+  display: inline-block;
+  padding: 0.05em 0.55em;
+  border-radius: 999px;
+  background: color-mix(in srgb, currentColor 16%, transparent);
+  font-size: 0.92em;
+  letter-spacing: 0.02em;
+}
+.lesson aside.callout strong:first-child {
+  color: inherit;
+}
+
+.summary-card {
+  position: relative;
+  margin: 2.6em 0 0.5em;
+  padding: 0.4em 1.25em 1em;
+  border: 2px solid color-mix(in srgb, var(--warning) 45%, var(--primary));
+  border-radius: 18px;
+  background:
+    radial-gradient(500px 160px at 100% 0%, color-mix(in srgb, var(--primary-soft) 80%, transparent), transparent 70%),
+    var(--summary-soft);
+  box-shadow: var(--shadow);
+}
+.summary-card__badge {
+  position: absolute;
+  top: -0.95em;
+  right: 1em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4em;
+  height: 2.4em;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 2px solid color-mix(in srgb, var(--warning) 45%, var(--primary));
+}
+.lesson .summary-card h2 {
+  margin-top: 0.7em;
+  border-bottom-style: dashed;
+  color: color-mix(in srgb, var(--warning) 55%, var(--text));
+}
+.lesson .summary-card li::marker {
+  color: var(--warning);
+}
+
+/* Giấy A4: hộp sửa/cập nhật và thẻ tóm tắt chuyển sang đen trắng có viền. */
+.paper-sheet {
+  --fix: #111111;
+  --fix-soft: #ffffff;
+  --new: #111111;
+  --new-soft: #ffffff;
+  --summary-soft: #ffffff;
+}
+.lesson--paper .summary-card {
+  box-shadow: none;
+  border: 1.5px solid #000000;
+  background: #ffffff;
+}
+.lesson--paper .summary-card__badge {
+  display: none;
+}
+.lesson--paper .summary-card h2 {
+  color: #000000;
+}
