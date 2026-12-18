@@ -9,7 +9,7 @@ Web **học tập** môn Bệnh học nội khoa (YHCT 2026), soạn lại từ 
   - trang **Đã sửa** (`#/da-sua`) gom mọi chỗ sửa để đối chiếu.
 - **Tóm tắt 1 phút** cuối mỗi bài; trang **Ôn nhanh** (`#/on-nhanh`) gom tóm tắt của mọi bài.
 - Mỗi bài có **≥ 2 hình minh họa** (link trực tiếp, ghi nguồn dưới ảnh) và **icon SVG tự vẽ**.
-- **Tải về**: file Word cho từng bài (chữ + bảng, hình ghi chú thích); **ZIP** toàn bộ file Word xếp theo chương, kèm mục lục.
+- **Tải về**: file Word cho từng bài, định dạng tài liệu học tập để in, photo, đóng cuốn (A4, Times New Roman 13, chữ đen, lề trái 3 cm; hộp ghi chú là khung viền đen; hình chỉ ghi chú thích); **ZIP** toàn bộ file Word xếp theo chương, kèm mục lục.
 - Mục lục dính, nhớ vị trí đọc, đánh dấu đã học, chỉnh cỡ chữ, chế độ giấy A4, tìm kiếm không dấu, giao diện tối.
 
 ## Chạy

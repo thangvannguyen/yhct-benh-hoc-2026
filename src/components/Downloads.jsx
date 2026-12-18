@@ -52,7 +52,7 @@ export function ZipDownloadCard({ className }) {
         <h3 className="m-0 mb-[3px] text-[1.05rem] font-bold">Tải toàn bộ tài liệu</h3>
         <p className="m-0 text-[0.85rem] leading-snug text-text-muted">
           {ready
-            ? `${zip.count} bài dạng Word đã chỉnh sửa, xếp theo chương · ZIP ${formatSize(zip.size)}`
+            ? `${zip.count} bài dạng Word (A4, Times New Roman, để in đóng cuốn), xếp theo chương · ZIP ${formatSize(zip.size)}`
             : manifest === undefined
               ? 'Đang kiểm tra file tải về…'
               : 'File ZIP được tạo tự động khi đăng web (chưa có ở bản chạy thử).'}
