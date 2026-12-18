@@ -8,10 +8,10 @@ import CycleDiagram from './CycleDiagram.jsx'
 import LessonIcon from './LessonIcon.jsx'
 
 const CALLOUT = {
-  key: { icon: 'svg:ghim', box: 'border-primary bg-primary-soft', head: 'text-primary-dark' },
-  tip: { icon: 'svg:nao', box: 'border-warning bg-warning-soft', head: 'text-warning' },
-  warn: { icon: 'svg:canh-bao', box: 'border-danger bg-danger-soft', head: 'text-danger' },
-  note: { icon: 'svg:thong-tin', box: 'border-border-strong bg-surface-2', head: 'text-text-muted' },
+  key: { icon: 'svg:ghim', box: 'bg-primary-soft', head: 'text-primary-dark' },
+  tip: { icon: 'svg:nao', box: 'bg-warning-soft', head: 'text-warning' },
+  warn: { icon: 'svg:canh-bao', box: 'bg-danger-soft', head: 'text-danger' },
+  note: { icon: 'svg:thong-tin', box: 'bg-surface-2', head: 'text-text-muted' },
   // Chỗ tài liệu gốc sai → đã sửa (ghi rõ bản gốc nói gì, đúng là gì, nguồn).
   fix: { icon: 'svg:da-sua', box: 'callout-fix', head: 'text-fix', label: 'Đã sửa' },
   // Chỗ tài liệu lỗi thời → giữ ý của thầy để thi, bổ sung kiến thức hiện nay.
@@ -25,7 +25,7 @@ function Blockquote({ node, children, ...props }) {
   }
   const c = CALLOUT[kind]
   return (
-    <aside data-callout={kind} className={cx('callout my-5 rounded-[14px] border-[1.5px] px-4 py-3 [&>p]:my-1.5 [&>ul]:my-1.5', c.box)}>
+    <aside data-callout={kind} className={cx('callout my-5 rounded-[14px] px-4 py-3 [&>p]:my-1.5 [&>ul]:my-1.5', c.box)}>
       <div className={cx('mb-1 flex flex-wrap items-center gap-1.5 text-[0.78em] font-bold uppercase tracking-[0.03em]', c.head)}>
         <LessonIcon icon={c.icon} className="text-[1.05em]" />
         {c.label && <span className="callout-badge">{c.label}</span>}

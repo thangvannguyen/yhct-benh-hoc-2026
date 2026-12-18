@@ -476,6 +476,18 @@ input[type="range"]::-moz-range-thumb {
   border-radius: 4px;
   text-align: left;
 }
+/* Bản web: hộp ghi chú chỉ có nền màu, không viền (đỡ rối mắt).
+ * Bản A4: nền đều trắng nên phải có viền để nhận ra hộp. */
+.lesson--paper aside.callout {
+  border: 1.5px solid #111111;
+}
+.lesson--paper aside[data-callout='note'] {
+  border-color: var(--border-strong);
+}
+.lesson--paper aside[data-callout='fix'],
+.lesson--paper aside[data-callout='new'] {
+  border-color: color-mix(in srgb, #111111 55%, transparent);
+}
 .lesson--paper figure img {
   background: #ffffff;
 }
@@ -489,11 +501,9 @@ input[type="range"]::-moz-range-thumb {
  * tài liệu gốc. Thẻ "Tóm tắt 1 phút" cuối bài.
  * ------------------------------------------------------------------ */
 .callout-fix {
-  border-color: color-mix(in srgb, var(--fix) 55%, transparent);
   background: var(--fix-soft);
 }
 .callout-new {
-  border-color: color-mix(in srgb, var(--new) 50%, transparent);
   background: var(--new-soft);
 }
 .text-fix {

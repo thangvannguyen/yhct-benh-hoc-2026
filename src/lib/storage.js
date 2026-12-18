@@ -5,7 +5,8 @@
 // localStorage — trùng khoá là tiến trình của các môn đè lên nhau.
 export const THEME_KEY = 'bh_theme_v1'
 export const LEARN_KEY = 'bh_learn_v1'
-export const FONT_KEY = 'bh_reader_font_v1'
+// v2: đổi mặc định sang cỡ nhỏ nhất — đổi tên khóa để mọi người đọc đều bắt đầu từ mặc định mới.
+export const FONT_KEY = 'bh_reader_font_v2'
 export const LAST_LESSON_KEY = 'bh_last_lesson_v1'
 export const READER_MODE_KEY = 'bh_reader_mode_v1'
 
@@ -60,13 +61,14 @@ export function setLastSection(lessonId, sectionId) {
   return saveLearn(p)
 }
 
-// ---- cỡ chữ khi đọc bài: bậc 0..4, mặc định 1 --------------------------------
+// ---- cỡ chữ khi đọc bài: bậc 0..4, mặc định 0 (nhỏ nhất) ---------------------
+export const DEFAULT_FONT_STEP = 0
 export function getStoredFontStep() {
   try {
     const v = parseInt(localStorage.getItem(FONT_KEY), 10)
-    return Number.isInteger(v) && v >= 0 && v <= 4 ? v : 1
+    return Number.isInteger(v) && v >= 0 && v <= 4 ? v : DEFAULT_FONT_STEP
   } catch {
-    return 1
+    return DEFAULT_FONT_STEP
   }
 }
 export function setStoredFontStep(step) {
