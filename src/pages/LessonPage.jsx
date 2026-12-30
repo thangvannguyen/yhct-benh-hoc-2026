@@ -3,6 +3,7 @@ import { Link, Navigate, useParams } from 'react-router-dom'
 import { LESSONS, chapterById, lessonById } from '../lib/data.js'
 import { LESSON_MD, lessonOutline } from '../lib/lessons.js'
 import { SUMMARY_ID } from '../lib/md.js'
+import { lessonQuestionIds, lessonSetId } from '../lib/quiz.js'
 import {
   getLearnProgress,
   getStoredFontStep,
@@ -229,6 +230,7 @@ export default function LessonPage() {
   const prev = LESSONS.slice(0, idx).reverse().find((l) => LESSON_MD[l.id])
   const next = LESSONS.slice(idx + 1).find((l) => LESSON_MD[l.id])
   const chapter = chapterById(lesson.chapter)
+  const quizCount = lessonQuestionIds(lessonId).length
   const hasSummary = toc.some((h) => h.id === SUMMARY_ID)
   const resumeTitle =
     !sectionId && resumeId && resumeId !== toc[0]?.id
@@ -367,6 +369,19 @@ export default function LessonPage() {
           )}
 
           <div className="mt-5 flex flex-col gap-3">
+            {quizCount > 0 && (
+              <Link
+                to={`/trac-nghiem/on/${lessonSetId(lessonId)}`}
+                className="flex items-center gap-3 rounded-[14px] border border-primary bg-primary-soft px-4 py-3 text-primary-dark"
+              >
+                <LessonIcon icon="svg:kiem-tra" className="text-[1.3rem]" />
+                <span className="min-w-0 flex-1">
+                  <span className="block font-bold">Làm trắc nghiệm liên quan bài này</span>
+                  <span className="block text-[0.82rem]">{quizCount} câu từ đề thi, có đáp án và giải thích</span>
+                </span>
+                <span className="text-[1.2rem]">›</span>
+              </Link>
+            )}
             {!read && (
               <Button
                 block

@@ -1,18 +1,20 @@
 import { Link } from 'react-router-dom'
 import { CHAPTERS, LESSONS, LESSON_TREE, lessonById } from '../lib/data.js'
 import { hasLessonContent, lessonCorrections } from '../lib/lessons.js'
-import { getLastLesson, getLearnProgress } from '../lib/storage.js'
+import { ALL_IDS } from '../lib/quiz.js'
+import { getLastLesson, getLearnProgress, getQuizProgress } from '../lib/storage.js'
 import { Container, ProgressBar, SectionTitle, cx } from '../components/ui.jsx'
 import { ZipDownloadCard } from '../components/Downloads.jsx'
 import LessonIcon from '../components/LessonIcon.jsx'
 
-function ModeCard({ to, icon, title, desc, featured }) {
+function ModeCard({ to, icon, title, desc, featured, className }) {
   return (
     <Link
       to={to}
       className={cx(
         'group flex items-center gap-[15px] rounded-card border bg-surface p-5 shadow-soft transition-[transform,box-shadow,border-color] duration-150 hover:-translate-y-0.5 hover:shadow-float',
-        featured ? 'border-primary' : 'border-border hover:border-border-strong'
+        featured ? 'border-primary' : 'border-border hover:border-border-strong',
+        className
       )}
     >
       <div
@@ -66,6 +68,8 @@ export default function Home() {
   const readCount = LESSONS.filter((l) => learn[l.id]?.read).length
   const ready = LESSONS.filter((l) => hasLessonContent(l.id)).length
   const fixes = LESSONS.reduce((n, l) => n + lessonCorrections(l.id).length, 0)
+  const quizProgress = getQuizProgress()
+  const quizDone = ALL_IDS.filter((id) => quizProgress[id]).length
   const lastLesson = lessonById(getLastLesson())
   const showResume = lastLesson && hasLessonContent(lastLesson.id) && !learn[lastLesson.id]?.read
 
@@ -127,6 +131,14 @@ export default function Home() {
           }
         />
         <ZipDownloadCard />
+        <ModeCard
+          featured
+          className="min-[640px]:col-span-2"
+          to="/trac-nghiem"
+          icon="svg:kiem-tra"
+          title="Ôn trắc nghiệm"
+          desc={`${ALL_IDS.length} câu từ 5 đề thi, chia theo chủ đề, có giải thích và mẹo ghi nhớ · đã làm ${quizDone}/${ALL_IDS.length} câu`}
+        />
       </div>
 
       <SectionTitle className="!mt-8">Các chương</SectionTitle>

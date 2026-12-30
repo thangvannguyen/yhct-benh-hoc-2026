@@ -9,6 +9,10 @@ export const LEARN_KEY = 'bh_learn_v1'
 export const FONT_KEY = 'bh_reader_font_v2'
 export const LAST_LESSON_KEY = 'bh_last_lesson_v1'
 export const READER_MODE_KEY = 'bh_reader_mode_v1'
+export const QUIZ_PROGRESS_KEY = 'bh_quiz_progress_v1'
+export const QUIZ_HISTORY_KEY = 'bh_quiz_history_v1'
+export const QUIZ_DAYS_KEY = 'bh_quiz_days_v1'
+export const QUIZ_SESSION_KEY = 'bh_quiz_session_v1'
 
 function readJSON(key, fallback) {
   try {
@@ -97,4 +101,56 @@ export function getStoredReaderMode() {
 }
 export function setStoredReaderMode(mode) {
   write(READER_MODE_KEY, mode)
+}
+
+// ---- trắc nghiệm: qid -> { correct, wrong, last: 'correct' | 'wrong' } --------
+export function getQuizProgress() {
+  return readJSON(QUIZ_PROGRESS_KEY, {})
+}
+export function recordAnswer(qid, isCorrect) {
+  const p = getQuizProgress()
+  const e = p[qid] || { correct: 0, wrong: 0 }
+  const last = isCorrect ? 'correct' : 'wrong'
+  p[qid] = { ...e, [last]: e[last] + 1, last }
+  write(QUIZ_PROGRESS_KEY, JSON.stringify(p))
+
+  const days = getQuizDays()
+  const today = dayKey(new Date())
+  const d = days[today] || { correct: 0, wrong: 0 }
+  days[today] = { ...d, [last]: d[last] + 1 }
+  write(QUIZ_DAYS_KEY, JSON.stringify(days))
+}
+
+// ---- số lượt trả lời mỗi ngày: 'YYYY-MM-DD' (giờ máy) -> { correct, wrong } ----
+export function dayKey(date) {
+  const two = (n) => String(n).padStart(2, '0')
+  return `${date.getFullYear()}-${two(date.getMonth() + 1)}-${two(date.getDate())}`
+}
+export function getQuizDays() {
+  return readJSON(QUIZ_DAYS_KEY, {})
+}
+
+// ---- các lần làm bài kiểm tra, mới nhất đứng đầu ------------------------------
+export function getQuizHistory() {
+  return readJSON(QUIZ_HISTORY_KEY, [])
+}
+export function pushQuizHistory(entry) {
+  write(QUIZ_HISTORY_KEY, JSON.stringify([entry, ...getQuizHistory()].slice(0, 30)))
+}
+
+// ---- bài kiểm tra đang làm: giữ trong tab để lỡ tải lại trang không mất bài ----
+export function getQuizSession() {
+  try {
+    return JSON.parse(sessionStorage.getItem(QUIZ_SESSION_KEY))
+  } catch {
+    return null
+  }
+}
+export function setQuizSession(quiz) {
+  try {
+    if (quiz) sessionStorage.setItem(QUIZ_SESSION_KEY, JSON.stringify(quiz))
+    else sessionStorage.removeItem(QUIZ_SESSION_KEY)
+  } catch {
+    /* bộ nhớ bị chặn — bỏ qua */
+  }
 }

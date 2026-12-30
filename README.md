@@ -8,6 +8,9 @@ Web **học tập** môn Bệnh học nội khoa (YHCT 2026), soạn lại từ 
   - hộp **Cập nhật** (`[!NEW]`): chỗ tài liệu đã cũ, giữ ý thầy và ghi thêm kiến thức hiện nay;
   - trang **Đã sửa** (`#/da-sua`) gom mọi chỗ sửa để đối chiếu.
 - **Tóm tắt 1 phút** cuối mỗi bài; trang **Ôn nhanh** (`#/on-nhanh`) gom tóm tắt của mọi bài.
+- **Ôn trắc nghiệm** (`#/trac-nghiem`): 168 câu tách từ 5 đề thi *Sinh lý bệnh – Miễn dịch* (280 câu, đã gộp câu trùng), chia 10 chủ đề, có giải thích, mẹo ghi nhớ và liên kết tới bài liên quan.
+  - Đầu trang là **Phân tích việc học**: tỉ lệ đúng, câu cần ôn lại, số câu mỗi ngày, chủ đề còn yếu, bài kiểm tra gần đây.
+  - Ôn theo chủ đề, theo bài học, tất cả câu hoặc chỉ câu đã sai; làm bài kiểm tra tự chọn hoặc nguyên đề gốc. Mọi màn hình đều hiện câu hỏi dạng **danh sách**, màu và cách trình bày theo web Hóa sinh.
 - Mỗi bài có **≥ 2 hình minh họa** (link trực tiếp, ghi nguồn dưới ảnh) và **icon SVG tự vẽ**.
 - **Tải về**: file Word cho từng bài, định dạng tài liệu học tập để in, photo, đóng cuốn (A4, Times New Roman 13, chữ đen, lề trái 3 cm; hộp ghi chú là khung viền đen; hình chỉ ghi chú thích); **ZIP** toàn bộ file Word xếp theo chương, kèm mục lục.
 - Mục lục dính, nhớ vị trí đọc, đánh dấu đã học, chỉnh cỡ chữ, chế độ giấy A4, tìm kiếm không dấu, giao diện tối.
@@ -17,7 +20,7 @@ Web **học tập** môn Bệnh học nội khoa (YHCT 2026), soạn lại từ 
 ```bash
 npm install
 npm run dev          # http://localhost:5173
-npm run check        # kiểm tra nội dung (đủ ảnh, có Tóm tắt 1 phút, hộp Đã sửa đúng mẫu)
+npm run check        # kiểm tra nội dung (đủ ảnh, có Tóm tắt 1 phút, hộp Đã sửa đúng mẫu, ngân hàng câu hỏi)
 npm run check:images # kiểm tra thêm mọi link ảnh còn tải được không
 npm run downloads    # tạo file Word từng bài + ZIP vào public/downloads
 npm run build        # ra thư mục dist/
@@ -33,9 +36,11 @@ data/lessons.meta.json          NGUỒN DUY NHẤT: chương, bài, thứ tự, 
 data/docx_text.py               đọc .docx: dựng lại số thứ tự tự động, ký tự font Symbol (≥ × µ ↑), chỉ số trên/dưới
 data/extract_text.py            → data/lecture_text/<id>/<file>.txt (tư liệu viết bài, gitignored)
 data/commons.py                 tra ảnh Wikimedia Commons, in sẵn dòng Markdown có ghi nguồn
+data/questions.json             NGUỒN DUY NHẤT của câu trắc nghiệm (5 file PDF đề gốc đã bỏ khỏi repo)
 content/lessons/<id>.md         nội dung bài học
 public/images/lessons/<id>/     6 hình thật trích từ file gốc (các ảnh khác là link ngoài)
 src/lib/catalog.js              mã bài CC-BB, tên file tải về (dùng chung web + script)
+src/lib/quiz.js                 bộ câu theo chủ đề / bài / đề, trộn câu, số liệu phân tích việc học
 src/lib/remarkLesson.js         plugin Markdown (hộp ghi chú, Tóm tắt 1 phút) dùng chung web + file Word
 scripts/build_downloads.mjs     Word từng bài + ZIP + manifest.json
 scripts/check_content.mjs       kiểm tra nội dung
@@ -91,6 +96,17 @@ scripts/check_content.mjs       kiểm tra nội dung
   - Wikimedia chỉ nhận bề rộng thu nhỏ chuẩn (500, 960…).
   - File Word không chèn ảnh (cho nhẹ), chỉ ghi chú thích ảnh.
 - **Sơ đồ các bước** (cơ chế, xử trí cấp cứu, phác đồ): khối ` ```flow ` — `@ tiêu đề`, mỗi dòng một bước (có thể gắn `[Nơi] …`), `-> nhãn mũi tên`, `~> dòng khép vòng`.
+
+## Sửa hoặc thêm câu trắc nghiệm
+
+Sửa thẳng `data/questions.json` rồi chạy `npm run check`. Mỗi câu:
+
+- `answer`: chữ cái của phương án đúng **theo đề**; web chấm theo đáp án này.
+- `explain`, `tip`: giải thích và mẹo ghi nhớ một dòng, do web soạn (không phải của đề).
+- `sources`: `"142.7"` = đề 142 câu 7. Câu trùng giữa các đề gộp làm một và ghi đủ nguồn; `npm run check` báo lỗi nếu thiếu câu nào của đề gốc.
+- `refs`: `"<id bài>/<id mục>"` tới phần lý thuyết. Câu có `refs` tự hiện ở cuối bài học đó.
+- `note.kind`: `doubt` = đáp án của đề có thể sai (vẫn chấm theo đề, kèm lý do), `missing` = đề không ghi đáp án, `info` = lưu ý thêm.
+- Câu có phương án kiểu "A và C đúng", "Tất cả đều đúng" không bị trộn thứ tự phương án (`keepsOptionOrder` trong `src/lib/quiz.js`).
 
 ## Lưu ý
 

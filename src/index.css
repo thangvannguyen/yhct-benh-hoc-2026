@@ -9,6 +9,9 @@
  * Bố cục màu theo web Vi Sinh – KST, nhưng màu chủ đạo là xanh ngọc (teal) để
  * phân biệt với các web môn khác. Hộp "Đã sửa" dùng tím, "Cập nhật" dùng xanh
  * dương, thẻ "Tóm tắt 1 phút" nền vàng kem.
+ *
+ * Riêng mục Trắc nghiệm dùng tông xanh dương của web Hóa sinh: Layout.jsx gắn
+ * data-area="quiz" lên <html> khi ở #/trac-nghiem, xem khối "Trắc nghiệm" bên dưới.
  * ------------------------------------------------------------------ */
 @theme inline {
   --color-primary: var(--primary);
@@ -136,6 +139,42 @@
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px -8px rgba(0, 0, 0, 0.5);
     --shadow-lg: 0 6px 16px -6px rgba(0, 0, 0, 0.5), 0 22px 48px -16px rgba(0, 0, 0, 0.6);
     --shadow-primary: 0 6px 16px -6px rgba(13, 148, 136, 0.55);
+  }
+}
+
+/* Trắc nghiệm: chỉ ghi đè các màu khác với tông xanh ngọc ở trên. */
+:root[data-area="quiz"] {
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --primary-soft: #eff6ff;
+  --primary-grad: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  --bg: #f4f7fb;
+  --bg-accent: radial-gradient(1200px 600px at 50% -280px, rgba(37, 99, 235, 0.08), transparent 70%);
+  --chart-1: #2563eb;
+  --shadow-primary: 0 6px 16px -6px rgba(37, 99, 235, 0.6);
+}
+
+:root[data-area="quiz"][data-theme="dark"] {
+  --primary: #60a5fa;
+  --primary-dark: #93c5fd;
+  --primary-soft: #1b2740;
+  --primary-grad: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  --bg: #0a0f1c;
+  --bg-accent: radial-gradient(1200px 600px at 50% -280px, rgba(59, 130, 246, 0.14), transparent 70%);
+  --chart-1: #3b82f6;
+  --shadow-primary: 0 6px 16px -6px rgba(37, 99, 235, 0.55);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-area="quiz"]:not([data-theme="light"]) {
+    --primary: #60a5fa;
+    --primary-dark: #93c5fd;
+    --primary-soft: #1b2740;
+    --primary-grad: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    --bg: #0a0f1c;
+    --bg-accent: radial-gradient(1200px 600px at 50% -280px, rgba(59, 130, 246, 0.14), transparent 70%);
+    --chart-1: #3b82f6;
+    --shadow-primary: 0 6px 16px -6px rgba(37, 99, 235, 0.55);
   }
 }
 

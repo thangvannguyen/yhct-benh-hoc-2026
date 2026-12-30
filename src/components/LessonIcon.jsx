@@ -1194,6 +1194,109 @@ const ICONS = {
       <Shape d="M21 54 L 7 48 L 18 37 Z" fill="#2dd4bf" edge="#134e4a" w={2.6} />
     </>
   ),
+  // Trắc nghiệm / kiểm tra: bìa kẹp giấy có dấu tích.
+  'kiem-tra': (
+    <>
+      <Shape d="M13 9 L 51 9 Q 56 9, 56 14 L 56 56 Q 56 61, 51 61 L 13 61 Q 8 61, 8 56 L 8 14 Q 8 9, 13 9 Z" fill="#fde68a" edge="#92400e" w={3.4} />
+      <Shape d="M23 4 L 41 4 Q 43 4, 43 6 L 43 14 L 21 14 L 21 6 Q 21 4, 23 4 Z" fill="#94a3b8" edge="#334155" w={3} />
+      <path d="M19 37 L 28 46 L 46 26" fill="none" stroke="#14532d" strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M19 37 L 28 46 L 46 26" fill="none" stroke="#4ade80" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+    </>
+  ),
+  // Ôn tuần tự: chồng thẻ câu hỏi, lật lần lượt.
+  'on-tuan-tu': (
+    <>
+      <Shape d="M16 6 L 50 6 Q 54 6, 54 10 L 54 40 Q 54 44, 50 44 L 16 44 Q 12 44, 12 40 L 12 10 Q 12 6, 16 6 Z" fill="#bfdbfe" edge="#1e3a8a" w={2.6} />
+      <Shape d="M10 14 L 44 14 Q 48 14, 48 18 L 48 50 Q 48 54, 44 54 L 10 54 Q 6 54, 6 50 L 6 18 Q 6 14, 10 14 Z" fill="#ffffff" edge="#1e3a8a" />
+      <path d="M20 27 C 20 21, 34 21, 34 27 C 34 32, 27 32, 27 37" fill="none" stroke="#2563eb" strokeWidth="3.2" strokeLinecap="round" />
+      <circle cx="27" cy="44" r="2.2" fill="#2563eb" />
+      <path d="M36 54 L 55 54 M 49.5 48.5 L 55 54 L 49.5 59.5" fill="none" stroke="#14532d" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M36 54 L 55 54 M 49.5 48.5 L 55 54 L 49.5 59.5" fill="none" stroke="#4ade80" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
+    </>
+  ),
+  // Ôn câu sai: mũi tên quay lại quanh dấu ✕.
+  'on-cau-sai': (
+    <>
+      <path d="M44.9 16.7 A 20 20 0 1 0 50.8 38.8" fill="none" stroke="#1e3a8a" strokeWidth="8" strokeLinecap="round" />
+      <path d="M44.9 16.7 A 20 20 0 1 0 50.8 38.8" fill="none" stroke="#60a5fa" strokeWidth="3.8" strokeLinecap="round" />
+      <Shape d="M53.5 31 L 57.5 45 L 44.5 41 Z" fill="#60a5fa" edge="#1e3a8a" w={2.6} />
+      <circle cx="32" cy="32" r="11" fill="#fecaca" stroke="#991b1b" strokeWidth="2.8" />
+      <path d="M27.5 27.5 L 36.5 36.5 M 36.5 27.5 L 27.5 36.5" stroke="#dc2626" strokeWidth="3.2" strokeLinecap="round" />
+    </>
+  ),
+  // Chúc mừng: pháo giấy.
+  'chuc-mung': (
+    <>
+      <Shape d="M6 58 L 20 22 L 42 44 Z" fill="#facc15" edge="#854d0e" />
+      <path d="M11.5 44 L 26 52 M 15.5 33.5 L 34 48" stroke="#ef4444" strokeWidth="3.2" strokeLinecap="round" />
+      <Shape d="M20 22 C 26 19, 40 33, 42 44 C 36 44, 22 30, 20 22 Z" fill="#fde68a" edge="#854d0e" w={2.6} />
+      <g strokeLinecap="round" strokeWidth="3.4" fill="none">
+        <path d="M30 14 C 32 9, 28 6, 31 2" stroke="#3b82f6" />
+        <path d="M46 26 C 51 24, 54 28, 59 26" stroke="#ec4899" />
+        <path d="M40 16 L 46 8" stroke="#22c55e" />
+      </g>
+      <circle cx="52" cy="14" r="3" fill="#a855f7" />
+      <circle cx="56" cy="40" r="2.6" fill="#f97316" />
+      <circle cx="22" cy="8" r="2.4" fill="#22c55e" />
+      <Shape d="M47 46 l 2 4 l 4.4 0.6 l -3.2 3 l 0.8 4.4 l -4 -2.1 l -4 2.1 l 0.8 -4.4 l -3.2 -3 l 4.4 -0.6 Z" fill="#3b82f6" edge="#1e3a8a" w={1.8} />
+    </>
+  ),
+  // Giải thích: bóng đèn.
+  'y-tuong': (
+    <>
+      <g stroke="#b45309" strokeWidth="3.2" strokeLinecap="round">
+        <line x1="32" y1="2.5" x2="32" y2="7.5" />
+        <line x1="10" y1="12" x2="13.6" y2="15.6" />
+        <line x1="54" y1="12" x2="50.4" y2="15.6" />
+        <line x1="3.5" y1="31" x2="8.5" y2="31" />
+        <line x1="60.5" y1="31" x2="55.5" y2="31" />
+      </g>
+      <Shape d="M32 11 C 20 11, 13 21, 15 31 C 16.5 38, 22 41, 23 47 L 41 47 C 42 41, 47.5 38, 49 31 C 51 21, 44 11, 32 11 Z" fill="#fde047" edge="#a16207" />
+      <path d="M22 26 C 22 21, 26 18, 30 17.5" fill="none" stroke="#ffffff" strokeOpacity="0.8" strokeWidth="3" strokeLinecap="round" />
+      <path d="M27 47 L 27 38 C 27 34, 37 34, 37 38 L 37 47" fill="none" stroke="#a16207" strokeWidth="2.2" />
+      <Shape d="M22.5 47 L 41.5 47 L 41.5 53 Q 41.5 56, 38.5 56 L 25.5 56 Q 22.5 56, 22.5 53 Z" fill="#94a3b8" edge="#334155" w={2.6} />
+      <path d="M27 60 L 37 60" stroke="#334155" strokeWidth="3.4" strokeLinecap="round" />
+    </>
+  ),
+  // Trộn câu hỏi.
+  tron: (
+    <>
+      {['M6 18 L 18 18 C 30 18, 34 46, 46 46 L 54 46', 'M6 46 L 18 46 C 30 46, 34 18, 46 18 L 54 18'].map((d) => (
+        <g key={d}>
+          <path d={d} fill="none" stroke="#1e3a8a" strokeWidth="8.5" strokeLinecap="round" strokeLinejoin="round" />
+          <path d={d} fill="none" stroke="#60a5fa" strokeWidth="4.2" strokeLinecap="round" strokeLinejoin="round" />
+        </g>
+      ))}
+      <Shape d="M50 9 L 61 18 L 50 27 Z" fill="#60a5fa" edge="#1e3a8a" w={2.6} />
+      <Shape d="M50 37 L 61 46 L 50 55 Z" fill="#60a5fa" edge="#1e3a8a" w={2.6} />
+    </>
+  ),
+
+  // ======================= Chủ đề trắc nghiệm =======================
+  // Lipid: giọt mỡ vàng.
+  'giot-mo': <Drop fill="#fcd34d" edge="#92400e" />,
+  // Nước, điện giải: giọt nước xanh.
+  'giot-nuoc': <Drop fill="#7dd3fc" edge="#0c4a6e" />,
+  // Viêm: ngọn lửa.
+  'ngon-lua': (
+    <>
+      <Shape d="M33 3 C 45 14, 54 24, 54 39 C 54 53, 44 61, 32 61 C 20 61, 10 53, 10 40 C 10 29, 17 25, 20 14 C 24 18, 27 21, 28 26 C 33 21, 35 12, 33 3 Z" fill="#fb923c" edge="#9a3412" w={3.2} />
+      <Shape d="M32 31 C 39 36, 43 41, 43 47 C 43 54, 38 58, 32 58 C 26 58, 21 54, 21 47 C 21 41, 28 38, 32 31 Z" fill="#fde047" edge="#ea580c" w={2} />
+      <Face x={32} y={47} s={0.85} mood="sad" />
+    </>
+  ),
+  // Kiềm toan: cân thăng bằng, một bên acid (đỏ), một bên base (xanh).
+  'can-kiem-toan': (
+    <>
+      <path d="M32 9 L 32 54" stroke="#1e3a8a" strokeWidth="5" strokeLinecap="round" />
+      <path d="M10 17 L 54 17" stroke="#1e3a8a" strokeWidth="5" strokeLinecap="round" />
+      <path d="M13 18 L 6 37 M 13 18 L 20 37 M 51 18 L 44 37 M 51 18 L 58 37" stroke="#1e3a8a" strokeWidth="2.2" strokeLinecap="round" />
+      <Shape d="M2.5 37 L 23.5 37 C 23.5 45, 19 48, 13 48 C 7 48, 2.5 45, 2.5 37 Z" fill="#fca5a5" edge="#991b1b" w={2.6} />
+      <Shape d="M40.5 37 L 61.5 37 C 61.5 45, 57 48, 51 48 C 45 48, 40.5 45, 40.5 37 Z" fill="#93c5fd" edge="#1e3a8a" w={2.6} />
+      <circle cx="32" cy="9" r="4.6" fill="#facc15" stroke="#92400e" strokeWidth="2.4" />
+      <Shape d="M20 60 C 20 54, 26 53, 32 53 C 38 53, 44 54, 44 60 Z" fill="#93c5fd" edge="#1e3a8a" w={2.6} />
+    </>
+  ),
 }
 
 export const ICON_NAMES = Object.keys(ICONS)

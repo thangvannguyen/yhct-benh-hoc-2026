@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useLayoutEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { useApp } from '../lib/store.jsx'
 import { cx } from './ui.jsx'
@@ -48,6 +48,7 @@ function ScrollTopButton() {
 
 const NAV = [
   { to: '/learn', icon: 'svg:hoc-tap', label: 'Học tập' },
+  { to: '/trac-nghiem', icon: 'svg:kiem-tra', label: 'Trắc nghiệm' },
   { to: '/on-nhanh', icon: 'svg:tom-tat', label: 'Ôn nhanh' },
   { to: '/da-sua', icon: 'svg:da-sua', label: 'Đã sửa' },
 ]
@@ -78,7 +79,7 @@ function NavLinks() {
 function BottomNav() {
   return (
     <nav
-      className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-4 border-t border-border backdrop-blur-md min-[641px]:hidden"
+      className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-border backdrop-blur-md min-[641px]:hidden"
       style={{
         background: 'color-mix(in srgb, var(--surface) 88%, transparent)',
         paddingBottom: 'env(safe-area-inset-bottom, 0px)',
@@ -107,6 +108,10 @@ function BottomNav() {
 const PAGE_TITLES = [
   { test: (p) => p === '/', title: 'Trang chủ' },
   { test: (p) => p === '/learn', title: 'Học tập' },
+  { test: (p) => p.startsWith('/trac-nghiem/kiem-tra'), title: 'Thiết lập bài kiểm tra' },
+  { test: (p) => p.startsWith('/trac-nghiem/lam-bai'), title: 'Làm bài kiểm tra' },
+  { test: (p) => p.startsWith('/trac-nghiem/ket-qua'), title: 'Kết quả kiểm tra' },
+  { test: (p) => p.startsWith('/trac-nghiem'), title: 'Ôn trắc nghiệm' },
   { test: (p) => p.startsWith('/on-nhanh'), title: 'Ôn nhanh – Tóm tắt 1 phút' },
   { test: (p) => p.startsWith('/da-sua'), title: 'Những chỗ đã sửa so với tài liệu' },
   { test: (p) => p.startsWith('/icons'), title: 'Bộ icon' },
@@ -123,6 +128,12 @@ function pageTitleFor(pathname) {
 
 export default function Layout() {
   const { pathname } = useLocation()
+
+  // Mục Trắc nghiệm có tông màu riêng (index.css). Layout effect để không nháy màu cũ.
+  useLayoutEffect(() => {
+    if (pathname.startsWith('/trac-nghiem')) document.documentElement.dataset.area = 'quiz'
+    else delete document.documentElement.dataset.area
+  }, [pathname])
 
   // Scroll to top on route change so a new page never starts mid-scroll.
   useEffect(() => {

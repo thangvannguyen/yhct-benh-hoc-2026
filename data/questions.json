@@ -1,0 +1,3472 @@
+{
+ "_doc": "Ngân hàng câu hỏi trắc nghiệm — NGUỒN DUY NHẤT, sửa tay trực tiếp ở đây. Lấy từ 5 đề thi học phần Sinh lý bệnh – Miễn dịch (đề I, II, 142, 219, 364), câu trùng giữa các đề đã gộp. `id` cố định (tiến độ người học lưu theo id). `answer`: chữ cái theo thứ tự `options`, luôn theo đáp án của đề. `sources`: <đề>.<số câu> trong đề gốc. `refs`: <id bài>/<id mục> lý thuyết liên quan trong content/lessons (web hiện thành link Xem bài). `explain`: giải thích, `tip`: mẹo ghi nhớ một dòng (cả hai do web soạn, không phải của đề). `note.kind`: doubt = đáp án đề đáng ngờ, info = ghi chú thêm, missing = đề không ghi đáp án.",
+ "topics": [
+  {
+   "id": "dai-cuong",
+   "title": "Đại cương – Khái niệm bệnh, bệnh nguyên",
+   "short": "Đại cương",
+   "icon": "svg:benh-an"
+  },
+  {
+   "id": "chuyen-hoa-glucid",
+   "title": "Chuyển hóa glucid – Hạ glucose máu, đái tháo đường",
+   "short": "Glucid",
+   "icon": "svg:duong-huyet"
+  },
+  {
+   "id": "lipid-protid",
+   "title": "Chuyển hóa lipid, protid – Béo phì, xơ vữa",
+   "short": "Lipid – Protid",
+   "icon": "svg:giot-mo"
+  },
+  {
+   "id": "nuoc-dien-giai",
+   "title": "Nước, điện giải – Phù",
+   "short": "Nước – Phù",
+   "icon": "svg:giot-nuoc"
+  },
+  {
+   "id": "kiem-toan",
+   "title": "Thăng bằng kiềm toan (acid – base)",
+   "short": "Kiềm toan",
+   "icon": "svg:can-kiem-toan"
+  },
+  {
+   "id": "than-nhiet-sot",
+   "title": "Thân nhiệt – Sốt",
+   "short": "Sốt",
+   "icon": "svg:nhiet-ke"
+  },
+  {
+   "id": "viem",
+   "title": "Viêm",
+   "short": "Viêm",
+   "icon": "svg:ngon-lua"
+  },
+  {
+   "id": "tuan-hoan-mau",
+   "title": "Tuần hoàn – Máu",
+   "short": "Tuần hoàn – Máu",
+   "icon": "svg:kham-tim"
+  },
+  {
+   "id": "ho-hap",
+   "title": "Hô hấp",
+   "short": "Hô hấp",
+   "icon": "svg:kham-ho-hap"
+  },
+  {
+   "id": "tieu-hoa-gan-mat",
+   "title": "Tiêu hóa – Gan mật",
+   "short": "Tiêu hóa – Gan",
+   "icon": "svg:kham-bung"
+  }
+ ],
+ "exams": [
+  {
+   "id": "I",
+   "title": "Đề I",
+   "code": "001",
+   "minutes": 50,
+   "total": 50
+  },
+  {
+   "id": "II",
+   "title": "Đề II",
+   "code": "002",
+   "minutes": 50,
+   "total": 50
+  },
+  {
+   "id": "142",
+   "title": "Đề 142",
+   "code": "142",
+   "minutes": 60,
+   "total": 60
+  },
+  {
+   "id": "219",
+   "title": "Đề 219",
+   "code": "219",
+   "minutes": 60,
+   "total": 60
+  },
+  {
+   "id": "364",
+   "title": "Đề 364",
+   "code": "364",
+   "minutes": 60,
+   "total": 60
+  }
+ ],
+ "questions": [
+  {
+   "id": "dai-cuong-01",
+   "topic": "dai-cuong",
+   "text": "Theo thuyết phân tâm học của Freud",
+   "options": [
+    "Cho bệnh là sản phẩm của một sự dồn ép của ý thức lên trên tiềm thức",
+    "Bệnh là do những biểu hiện của bản năng chết (Thanatos) từ trong tiềm thức ra bên ngoài",
+    "Thường thể hiện bệnh qua những hành vi sai lạc, giấc mơ",
+    "Tất cả đều sai"
+   ],
+   "answer": "A",
+   "sources": [
+    "I.1"
+   ],
+   "refs": [],
+   "explain": "Freud coi bệnh là hậu quả của xung đột tâm lý: những ham muốn bị ý thức dồn ép xuống tiềm thức. Bản năng chết, hành vi sai lạc, giấc mơ là những khái niệm khác trong học thuyết, không phải bản chất của bệnh.",
+   "tip": "Freud = 'dồn ép'. Thấy chữ 'dồn ép' là chọn."
+  },
+  {
+   "id": "dai-cuong-02",
+   "topic": "dai-cuong",
+   "text": "Điều trị bệnh theo Freud là phải:",
+   "options": [
+    "Giải dồn ép (dépression)",
+    "Chuyển những dồn ép từ tiềm thức thành ý thức",
+    "Bằng phương pháp phân tâm học (psychanalyse)",
+    "A và C đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.2"
+   ],
+   "refs": [],
+   "explain": "Bệnh do dồn ép thì chữa bằng cách giải dồn ép; công cụ là phân tâm học (liên tưởng tự do, phân tích giấc mơ).",
+   "tip": "Bệnh do dồn ép → chữa bằng giải dồn ép, công cụ là phân tâm học."
+  },
+  {
+   "id": "dai-cuong-03",
+   "topic": "dai-cuong",
+   "text": "Phải quan niệm trong con người:",
+   "options": [
+    "Có sự thống nhất giữa nội và ngoại môi",
+    "Có thống nhất nhưng vẫn mâu thuẫn",
+    "Muốn tồn tại cơ thể phải thích nghi. Quan niệm như vậy giúp cho người thầy thuốc có thái độ xử lý đúng đối với bệnh",
+    "Tất cả đều đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.3"
+   ],
+   "refs": [],
+   "explain": "Cơ thể và môi trường vừa thống nhất vừa mâu thuẫn. Thích nghi được thì khỏe, mất thích nghi thì sinh bệnh.",
+   "tip": "Thống nhất + mâu thuẫn + thích nghi: đủ cả ba mới trọn ý."
+  },
+  {
+   "id": "dai-cuong-04",
+   "topic": "dai-cuong",
+   "text": "Quan niệm bệnh có tính chất của một cân bằng mới kém bền sẽ dẫn đến thái độ đúng của người thầy thuốc là",
+   "options": [
+    "Xem trọng công tác phòng bệnh",
+    "Tôn trọng cân bằng sinh lý, can thiệp để nhanh chóng phá vỡ cân bằng bệnh lý theo hướng có lợi cho cơ thể",
+    "Bảo vệ khả năng thích nghi của cơ thể",
+    "A và C đúng"
+   ],
+   "answer": "B",
+   "sources": [
+    "I.4"
+   ],
+   "refs": [],
+   "explain": "Cân bằng bệnh lý kém bền nên phá vỡ được: thầy thuốc tôn trọng cân bằng sinh lý và can thiệp sớm để phá cân bằng bệnh lý.",
+   "tip": "'Cân bằng kém bền' đi với 'phá vỡ cân bằng bệnh lý'."
+  },
+  {
+   "id": "dai-cuong-05",
+   "topic": "dai-cuong",
+   "text": "Quan niệm bệnh giới hạn khả năng thích nghi của cơ thể sẽ dẫn đến thái độ đúng của người thầy thuốc là",
+   "options": [
+    "Xem trọng công tác phòng bệnh",
+    "Hạn chế hiện tượng hủy hoại bệnh lý, tăng cường phòng ngự sinh lý",
+    "Bảo vệ khả năng thích nghi có hạn của cơ thể",
+    "A và C đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.5"
+   ],
+   "refs": [],
+   "explain": "Khi bệnh, khả năng thích nghi bị giới hạn: phòng bệnh để khỏi mất thích nghi, đồng thời bảo vệ phần thích nghi còn lại.",
+   "tip": "'Giới hạn thích nghi' đi với phòng bệnh + bảo vệ thích nghi."
+  },
+  {
+   "id": "dai-cuong-06",
+   "topic": "dai-cuong",
+   "text": "Quan niệm bệnh hạn chế sinh hoạt bình thường sẽ dẫn đến thái độ đúng của người thầy thuốc là",
+   "options": [
+    "Đặt nặng công tác phòng chống các bệnh có tính chất xã hội",
+    "Nhanh chóng điều trị trả bệnh nhân về sinh hoạt bình thường sớm",
+    "Ưu tiên điều trị bảo tồn",
+    "Tất cả đều đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.6"
+   ],
+   "refs": [],
+   "explain": "Bệnh làm giảm lao động, sinh hoạt: cần phòng bệnh xã hội, điều trị nhanh để người bệnh sớm về cuộc sống bình thường và ưu tiên bảo tồn chức năng.",
+   "tip": "'Hạn chế sinh hoạt' → đưa người bệnh về sinh hoạt bình thường sớm."
+  },
+  {
+   "id": "dai-cuong-07",
+   "topic": "dai-cuong",
+   "text": "Môn học nghiên cứu về nguyên nhân gây bệnh, điều kiện phát sinh bệnh là",
+   "options": [
+    "Bệnh nguyên học",
+    "Bệnh sinh học",
+    "Có vai trò quan trọng quyết định sự chính xác của phương pháp điều trị và sự đặc hiệu của biện pháp ngăn ngừa",
+    "A và C đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.7"
+   ],
+   "refs": [],
+   "explain": "Bệnh nguyên học = nguyên nhân + điều kiện gây bệnh; biết nguyên nhân thì điều trị trúng đích và phòng bệnh đặc hiệu. Bệnh sinh học thì nghiên cứu cơ chế phát sinh, diễn biến.",
+   "tip": "Bệnh NGUYÊN = NGUYÊN nhân; bệnh SINH = phát SINH, diễn biến."
+  },
+  {
+   "id": "dai-cuong-08",
+   "topic": "dai-cuong",
+   "text": "Khái niệm có tính chất toàn diện trong bệnh nguyên học",
+   "options": [
+    "Nhìn nhận có mối quan hệ giữa nguyên nhân và điều kiện gây bệnh",
+    "Nhìn nhận tầm quan trọng và vị trí nhất định trong quá trình gây bệnh của nguyên nhân, điều kiện, thể tạng",
+    "Thể hiện qua quy luật nhân quả",
+    "B và C đúng"
+   ],
+   "answer": "B",
+   "sources": [
+    "I.8"
+   ],
+   "refs": [],
+   "explain": "Toàn diện là đặt nguyên nhân, điều kiện và thể tạng đúng vị trí: nguyên nhân quyết định, điều kiện và thể tạng tạo thuận lợi hoặc cản trở.",
+   "tip": "Toàn diện = đủ bộ ba: nguyên nhân – điều kiện – thể tạng."
+  },
+  {
+   "id": "dai-cuong-09",
+   "topic": "dai-cuong",
+   "text": "Quan niệm khoa học về bệnh nguyên sẽ dẫn đến sự tích cực của công tác điều trị và dự phòng. Đó là",
+   "options": [
+    "Ngừa nguyên nhân, giới hạn tác dụng của điều kiện, tăng cường hoạt động tốt của thể tạng",
+    "Áp dụng phương châm phòng bệnh trong điều trị",
+    "Bảo vệ khả năng thích nghi của cơ thể đến mức tối đa",
+    "Tất cả đều đúng"
+   ],
+   "answer": "A",
+   "sources": [
+    "I.9"
+   ],
+   "refs": [],
+   "explain": "Tác động vào cả 3 yếu tố: trừ nguyên nhân, hạn chế điều kiện, tăng sức chống đỡ của thể tạng.",
+   "tip": "Ngừa nguyên nhân – giới hạn điều kiện – tăng cường thể tạng."
+  },
+  {
+   "id": "dai-cuong-10",
+   "topic": "dai-cuong",
+   "text": "Trong điều trị học",
+   "options": [
+    "Điều trị nguyên nhân là tốt nhất",
+    "Phải nghiên cứu về cơ chế phát sinh, phát triển, tiến triển và kết thúc của bệnh",
+    "Điều trị theo cơ chế bệnh sinh cũng giúp ích nhiều (khi không biết nguyên nhân)",
+    "A và C đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.10"
+   ],
+   "refs": [],
+   "explain": "Điều trị nguyên nhân là tốt nhất; khi chưa rõ nguyên nhân thì điều trị theo cơ chế bệnh sinh vẫn có ích.",
+   "tip": "Biết nguyên nhân thì trị nguyên nhân, chưa biết thì trị theo cơ chế."
+  },
+  {
+   "id": "dai-cuong-11",
+   "topic": "dai-cuong",
+   "text": "Môn Sinh lý bệnh trang bị cho học viên quy luật của bệnh nói chung",
+   "options": [
+    "Đúng",
+    "Sai"
+   ],
+   "answer": "A",
+   "sources": [
+    "142.25",
+    "219.8",
+    "364.29"
+   ],
+   "refs": [],
+   "explain": "Sinh lý bệnh đại cương trang bị quy luật chung nhất của bệnh; sinh lý bệnh cơ quan trang bị quy luật rối loạn của từng cơ quan.",
+   "tip": "Sinh lý bệnh luôn gắn với chữ 'quy luật'."
+  },
+  {
+   "id": "dai-cuong-12",
+   "topic": "dai-cuong",
+   "text": "Vị trí môn Sinh lý bệnh",
+   "options": [
+    "Cùng với môn giải phẫu bệnh tạo ra môn bệnh học",
+    "Học sau các môn sinh lý học, hóa sinh",
+    "Học cùng với các môn y cơ sở khác",
+    "Học trước các môn lâm sàng"
+   ],
+   "answer": "D",
+   "sources": [
+    "142.27",
+    "219.32",
+    "364.55"
+   ],
+   "refs": [],
+   "explain": "Sinh lý bệnh là môn tiền lâm sàng: học sau giải phẫu, sinh lý, hóa sinh và ngay trước các môn lâm sàng.",
+   "tip": "Thứ tự học: môn cơ sở → sinh lý bệnh → lâm sàng."
+  },
+  {
+   "id": "dai-cuong-13",
+   "topic": "dai-cuong",
+   "text": "Sinh lý bệnh là",
+   "options": [
+    "Môn học trang bị lý luận",
+    "Môn học về cơ chế",
+    "Môn học về quy luật hoạt động của cơ thể bị bệnh",
+    "Môn học về chức năng"
+   ],
+   "answer": "C",
+   "sources": [
+    "142.28",
+    "219.27",
+    "364.31"
+   ],
+   "refs": [],
+   "explain": "Sinh lý bệnh nghiên cứu quy luật hoạt động của cơ thể, cơ quan, tế bào khi bị bệnh.",
+   "tip": "Chữ khóa: 'quy luật hoạt động của cơ thể bị bệnh'."
+  },
+  {
+   "id": "dai-cuong-14",
+   "topic": "dai-cuong",
+   "text": "Môn Sinh lý bệnh trang bị cho học viên các quy luật của cơ thể bị bệnh",
+   "options": [
+    "Sai",
+    "Đúng"
+   ],
+   "answer": "B",
+   "sources": [
+    "142.36",
+    "219.17",
+    "364.5"
+   ],
+   "refs": [],
+   "explain": "Đúng: môn học rút ra các quy luật hoạt động của cơ thể khi bị bệnh.",
+   "tip": "'Quy luật' + 'cơ thể bị bệnh' = đúng định nghĩa môn học."
+  },
+  {
+   "id": "dai-cuong-15",
+   "topic": "dai-cuong",
+   "text": "Mục tiêu môn Sinh lý bệnh trong chương trình đào tạo",
+   "options": [
+    "Soi sáng công tác chẩn đoán",
+    "Trang bị kiến thức cơ sở",
+    "Trang bị lý luận Y học",
+    "Trang bị phương pháp nghiên cứu"
+   ],
+   "answer": "C",
+   "sources": [
+    "142.39",
+    "219.54"
+   ],
+   "refs": [],
+   "explain": "Sinh lý bệnh là lý luận y học: từ hiểu cơ chế mới soi sáng cho chẩn đoán, điều trị, phòng bệnh.",
+   "tip": "Mục tiêu là LÝ LUẬN; soi sáng chẩn đoán là ích lợi kéo theo."
+  },
+  {
+   "id": "dai-cuong-16",
+   "topic": "dai-cuong",
+   "text": "Định nghĩa về bệnh phải căn cứ vào nguyên nhân gây bệnh",
+   "options": [
+    "Đúng",
+    "Sai"
+   ],
+   "answer": "A",
+   "sources": [
+    "142.41",
+    "219.36",
+    "364.6"
+   ],
+   "refs": [],
+   "explain": "Định nghĩa một bệnh cần nêu được nguyên nhân (nếu đã biết) để phân biệt với bệnh khác, ví dụ lao phổi là bệnh do vi khuẩn lao.",
+   "tip": "Định nghĩa bệnh phải trả lời được: do đâu và biểu hiện thế nào."
+  },
+  {
+   "id": "dai-cuong-17",
+   "topic": "dai-cuong",
+   "text": "Định nghĩa về bệnh phải căn cứ vào triệu chứng đặc trưng của bệnh",
+   "options": [
+    "Đúng",
+    "Sai"
+   ],
+   "answer": "A",
+   "sources": [
+    "142.41",
+    "219.36",
+    "364.6"
+   ],
+   "refs": [],
+   "explain": "Triệu chứng đặc trưng giúp phân biệt bệnh này với bệnh khác, nhất là khi chưa biết nguyên nhân.",
+   "tip": "Hai căn cứ để định nghĩa bệnh: nguyên nhân và triệu chứng đặc trưng.",
+   "note": {
+    "kind": "missing",
+    "body": "Trong đề, câu này gộp chung số với câu \"căn cứ vào nguyên nhân gây bệnh\", mà bảng đáp án chỉ ghi **một** chữ cái. Đáp án của ý này là do web bổ sung."
+   }
+  },
+  {
+   "id": "dai-cuong-18",
+   "topic": "dai-cuong",
+   "text": "Môn Sinh lý bệnh trang bị cho học viên cách chẩn đoán bệnh",
+   "options": [
+    "Đúng",
+    "Sai"
+   ],
+   "answer": "B",
+   "sources": [
+    "142.47",
+    "219.40",
+    "364.13"
+   ],
+   "refs": [],
+   "explain": "Sai: cách chẩn đoán thuộc về triệu chứng học và các môn lâm sàng; sinh lý bệnh giúp giải thích cơ chế.",
+   "tip": "Chẩn đoán là việc của lâm sàng; sinh lý bệnh trả lời câu 'vì sao'."
+  },
+  {
+   "id": "dai-cuong-19",
+   "topic": "dai-cuong",
+   "text": "Sinh lý bệnh là môn học có tính lý luận",
+   "options": [
+    "Đúng",
+    "Sai"
+   ],
+   "answer": "A",
+   "sources": [
+    "219.33",
+    "364.32"
+   ],
+   "refs": [],
+   "explain": "Đúng: sinh lý bệnh có tính lý luận và tính tổng hợp, là cơ sở của y học hiện đại.",
+   "tip": "Sinh lý bệnh = lý luận + tổng hợp."
+  },
+  {
+   "id": "dai-cuong-20",
+   "topic": "dai-cuong",
+   "text": "Môn Sinh lý bệnh trang bị cho học viên sự thay đổi chức năng các cơ quan khi bị bệnh",
+   "options": [
+    "Đúng",
+    "Sai"
+   ],
+   "answer": "A",
+   "sources": [
+    "219.38"
+   ],
+   "refs": [],
+   "explain": "Đúng: sinh lý bệnh nghiên cứu sự thay đổi chức năng của các cơ quan khi bị bệnh.",
+   "tip": "Sinh lý: chức năng lúc khỏe. Sinh lý bệnh: chức năng lúc bệnh."
+  },
+  {
+   "id": "dai-cuong-21",
+   "topic": "dai-cuong",
+   "text": "Nguyên nhân và điều kiện có vai trò gây bệnh như nhau",
+   "options": [
+    "Đúng",
+    "Sai"
+   ],
+   "answer": "A",
+   "sources": [
+    "364.2"
+   ],
+   "refs": [],
+   "explain": "Không có nguyên nhân thì không có bệnh; có nguyên nhân mà thiếu điều kiện thì bệnh có thể chưa xảy ra.",
+   "tip": "Nguyên nhân quyết định, điều kiện hỗ trợ. Riêng đề thi này ghi 'Đúng'.",
+   "note": {
+    "kind": "doubt",
+    "body": "Bảng đáp án Đề 364 ghi **\"Đúng\"**. Theo quan niệm khoa học (và Đề I câu 8), **nguyên nhân giữ vai trò quyết định**, điều kiện chỉ tạo thuận lợi hoặc cản trở, nên đáp án hợp lý hơn là **\"Sai\"**."
+   }
+  },
+  {
+   "id": "chuyen-hoa-glucid-01",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Hạ glucose máu",
+   "options": [
+    "Khi glucose máu giảm thấp một cách bất thường",
+    "Khi glucose máu giảm dưới 80 mg%",
+    "Chỉ có ý nghĩa khi đi kèm với những dấu chứng lâm sàng đặc trưng",
+    "A và C đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.11"
+   ],
+   "refs": [
+    "dai-thao-duong/bien-chung",
+    "hon-me/nguyen-nhan"
+   ],
+   "explain": "Glucose máu giảm thấp bất thường chỉ có ý nghĩa bệnh lý khi đi kèm triệu chứng lâm sàng, không dựa vào một con số duy nhất.",
+   "tip": "Hạ glucose máu = con số thấp + triệu chứng, thiếu một là chưa đủ."
+  },
+  {
+   "id": "chuyen-hoa-glucid-02",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Trong đói dài ngày, hạ glucose máu có biểu hiện lâm sàng trung bình sau",
+   "options": [
+    "40 ngày",
+    "50 ngày",
+    "Do kiệt cơ chất cần cho sự tân sinh đường",
+    "B và C đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.12"
+   ],
+   "refs": [],
+   "explain": "Nhịn đói lâu, cơ thể dùng hết glycogen rồi tân tạo đường từ protid, lipid. Khoảng 50 ngày thì cạn cơ chất cho tân tạo đường, xuất hiện hạ glucose máu có triệu chứng.",
+   "tip": "Nhịn đói khoảng 50 ngày thì 'cạn nguyên liệu' làm đường."
+  },
+  {
+   "id": "chuyen-hoa-glucid-03",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Hạ glucose máu nguyên nhân từ gan là do",
+   "options": [
+    "Giảm dự trữ glycogen trong gan",
+    "Giảm tiết glucose từ gan vào máu",
+    "Giảm tạo glucose từ các nguồn khác",
+    "Tất cả đều đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.13"
+   ],
+   "refs": [
+    "xo-gan/suy-te-bao-gan"
+   ],
+   "explain": "Gan dự trữ glycogen, phóng thích glucose và tân tạo glucose từ chất khác. Suy gan làm giảm cả ba khâu.",
+   "tip": "Gan vừa là kho chứa, nơi xuất, vừa là nơi sản xuất glucose."
+  },
+  {
+   "id": "chuyen-hoa-glucid-04",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Hạ glucose máu nguyên nhân từ thận, cơ chế là do",
+   "options": [
+    "Glucose máu vượt quá ngưỡng thận",
+    "Thiếu bẩm sinh men phosphatase ở ống thận",
+    "Gây mất glucose qua nước tiểu",
+    "B và C đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.14"
+   ],
+   "refs": [],
+   "explain": "Thiếu bẩm sinh phosphatase ở ống thận → không tái hấp thu được glucose → mất glucose qua nước tiểu dù glucose máu không cao (đái đường thận).",
+   "tip": "Thận thiếu phosphatase → đường 'rò' ra nước tiểu dù đường máu không cao."
+  },
+  {
+   "id": "chuyen-hoa-glucid-05",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Trong phẫu thuật cắt bỏ dạ dày, hạ glucose máu là do",
+   "options": [
+    "Thức ăn xuống ruột nhanh",
+    "Tăng insulin chức năng",
+    "Tăng oxy hóa glucose trong tế bào",
+    "Tất cả đều sai"
+   ],
+   "answer": "B",
+   "sources": [
+    "I.15"
+   ],
+   "refs": [],
+   "explain": "Cắt dạ dày → thức ăn xuống ruột nhanh → glucose hấp thu ồ ạt → tụy tiết insulin quá mức (tăng insulin chức năng) → hạ glucose máu vài giờ sau ăn.",
+   "tip": "Đường vào ồ ạt → insulin vọt lên → tụt đường."
+  },
+  {
+   "id": "chuyen-hoa-glucid-06",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Hạ glucose máu trong thiểu năng tuyến yên, cơ chế là do",
+   "options": [
+    "Giảm ACTH",
+    "Giảm TSH",
+    "Giảm GH",
+    "Tất cả đều đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.16"
+   ],
+   "refs": [],
+   "explain": "Tuyến yên suy làm giảm ACTH (giảm cortisol), TSH (giảm hormon giáp) và GH, đều là những hormon làm tăng glucose máu.",
+   "tip": "Tuyến yên chỉ huy thượng thận (ACTH), giáp (TSH), tăng trưởng (GH): suy là giảm cả ba."
+  },
+  {
+   "id": "chuyen-hoa-glucid-07",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Triệu chứng của hạ glucose máu trong giai đoạn đầu chủ yếu là do",
+   "options": [
+    "Rối loạn hoạt động của hệ thần kinh trung ương",
+    "Hệ giao cảm bị kích thích gây tăng tiết catecholamin",
+    "Giảm nồng độ glucose 6-phosphat trong tế bào",
+    "C và B đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.17"
+   ],
+   "refs": [
+    "dai-thao-duong/thuoc"
+   ],
+   "explain": "Glucose 6-phosphat trong tế bào giảm → kích thích giao cảm, tăng tiết catecholamin: vã mồ hôi, run, tim nhanh, hồi hộp.",
+   "tip": "Giai đoạn đầu = catecholamin = run, vã mồ hôi, tim nhanh."
+  },
+  {
+   "id": "chuyen-hoa-glucid-08",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Hệ phó giao cảm sẽ bị kích thích khi glucose máu",
+   "options": [
+    "Giảm dưới 0,5 g/l",
+    "Giảm dưới 0,3 g/l",
+    "Khi đó sẽ gây tăng nhịp tim và loạn nhịp",
+    "B và C đúng"
+   ],
+   "answer": "A",
+   "sources": [
+    "I.18"
+   ],
+   "refs": [],
+   "explain": "Glucose máu xuống dưới 0,5 g/l thì phó giao cảm bị kích thích: cồn cào, tăng nhu động, tăng tiết dịch. Phó giao cảm làm tim chậm, không làm tim nhanh.",
+   "tip": "Giao cảm làm tim NHANH, phó giao cảm làm tim CHẬM."
+  },
+  {
+   "id": "chuyen-hoa-glucid-09",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Biểu hiện của hạ glucose máu trong giai đoạn mất bù là do:",
+   "options": [
+    "Tổn thương hành não",
+    "Tổn thương vỏ não",
+    "Dẫn đến những rối loạn về cảm giác, ngôn ngữ, vận động",
+    "B và C đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.19"
+   ],
+   "refs": [
+    "hon-me/nguyen-nhan"
+   ],
+   "explain": "Vỏ não nhạy cảm nhất với thiếu glucose; tổn thương vỏ não gây rối loạn cảm giác, ngôn ngữ, vận động.",
+   "tip": "Mất bù = vỏ não: cảm giác, ngôn ngữ, vận động."
+  },
+  {
+   "id": "chuyen-hoa-glucid-10",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Trong hạ glucose máu giai đoạn mất bù có biểu hiện liệt nửa người",
+   "options": [
+    "Kèm dấu tổn thương bó tháp, Babinski (+)",
+    "Không kèm dấu tổn thương bó tháp, Babinski (-)",
+    "Nếu điều trị kịp thời sẽ khỏi và không để lại di chứng",
+    "A và C đúng"
+   ],
+   "answer": "C",
+   "sources": [
+    "I.20"
+   ],
+   "refs": [
+    "tai-bien-mach-mau-nao/nhun-nao",
+    "hon-me/xet-nghiem"
+   ],
+   "explain": "Liệt nửa người do hạ glucose máu là rối loạn chức năng, hồi phục hoàn toàn nếu bù glucose kịp thời. Vì vậy gặp liệt nửa người hay hôn mê đều phải thử glucose máu.",
+   "tip": "Liệt nửa người chưa chắc là đột quỵ: nhớ thử đường máu."
+  },
+  {
+   "id": "chuyen-hoa-glucid-11",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Hiện tượng thất thoát glucose qua thận dẫn đến giảm glucose máu là do các cơ chế sau, ngoại trừ:",
+   "options": [
+    "Thiếu men phosphatase ở ống thận",
+    "Giảm ngưỡng thận đối với glucose",
+    "Nồng độ glucose máu vẫn bình thường",
+    "Nồng độ glucose lọc qua cầu thận vượt ngưỡng hấp thu của ống thận"
+   ],
+   "answer": "D",
+   "sources": [
+    "II.42"
+   ],
+   "refs": [],
+   "explain": "Câu hỏi tìm cơ chế KHÔNG gây hạ glucose. Glucose lọc vượt ngưỡng ống thận là do glucose máu đã cao (đái tháo đường). Đái đường thận thì glucose máu bình thường nhưng ngưỡng thận thấp.",
+   "tip": "Vượt ngưỡng thận là do đường máu CAO, không thể là nguyên nhân hạ đường."
+  },
+  {
+   "id": "chuyen-hoa-glucid-12",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Trường hợp nào sau đây không gây tăng insulin chức năng:",
+   "options": [
+    "Phẫu thuật cắt bỏ dạ dày",
+    "Giai đoạn tiền đái đường",
+    "Béo phì",
+    "U tế bào bêta tuyến tụy"
+   ],
+   "answer": "A",
+   "sources": [
+    "II.43"
+   ],
+   "refs": [],
+   "explain": "Tăng insulin chức năng: tụy bình thường nhưng tiết quá mức khi bị kích thích (cắt dạ dày, tiền đái tháo đường, béo phì). Tăng insulin thực thể: có khối u tụy tự tiết insulin.",
+   "tip": "'Chức năng' = tụy lành bị kích thích; 'thực thể' = có khối u. Riêng đề thi này chọn cắt dạ dày.",
+   "note": {
+    "kind": "doubt",
+    "body": "Đề tô đỏ **\"Phẫu thuật cắt bỏ dạ dày\"**, mâu thuẫn với chính Đề I câu 15 (cắt dạ dày **có** gây tăng insulin chức năng). **U tế bào bêta** gây tăng insulin **thực thể**, nên đáp án hợp lý hơn là **\"U tế bào bêta tuyến tụy\"**."
+   }
+  },
+  {
+   "id": "chuyen-hoa-glucid-13",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Thiểu năng (rối loạn) tuyến nội tiết nào sau đây không gây hạ glucose máu:",
+   "options": [
+    "Thiểu năng tuyến yên",
+    "Thiểu năng vỏ thượng thận",
+    "Cường vỏ thượng thận",
+    "Thiếu hụt tế bào alpha của tụy"
+   ],
+   "answer": "C",
+   "sources": [
+    "II.44"
+   ],
+   "refs": [
+    "dai-thao-duong/nguyen-nhan"
+   ],
+   "explain": "Cường vỏ thượng thận tăng cortisol → TĂNG glucose máu. Ba tình trạng còn lại đều thiếu hormon làm tăng glucose (ACTH, GH, cortisol, glucagon).",
+   "tip": "CƯỜNG vỏ thượng thận → cortisol cao → đường CAO (kiểu Cushing)."
+  },
+  {
+   "id": "chuyen-hoa-glucid-14",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Trong giảm glucose máu giai đoạn đầu, triệu chứng nào sau đây không do catecholamin gây ra:",
+   "options": [
+    "Co mạch",
+    "Tăng huyết áp",
+    "Tăng tiết mồ hôi",
+    "Giảm nhịp tim"
+   ],
+   "answer": "D",
+   "sources": [
+    "II.45"
+   ],
+   "refs": [],
+   "explain": "Catecholamin làm tim nhanh, co mạch, tăng huyết áp, vã mồ hôi. Tim chậm là tác dụng của phó giao cảm.",
+   "tip": "Catecholamin = tư thế 'chiến đấu': tim nhanh, co mạch, huyết áp tăng."
+  },
+  {
+   "id": "chuyen-hoa-glucid-15",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Thông thường, khi nồng độ glucose máu giảm dưới mức nào sau đây thì sẽ kích thích hệ phó giao cảm:",
+   "options": [
+    "< 0,8 g/l",
+    "< 0,7 g/l",
+    "< 0,5 g/l",
+    "< 0,3 g/l"
+   ],
+   "answer": "C",
+   "sources": [
+    "II.46"
+   ],
+   "refs": [],
+   "explain": "Mốc cần nhớ: dưới 0,5 g/l thì phó giao cảm bị kích thích.",
+   "tip": "Phó giao cảm – 'phân nửa' gram: 0,5 g/l."
+  },
+  {
+   "id": "chuyen-hoa-glucid-16",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Trong giảm glucose máu giai đoạn mất bù có biểu hiện tổn thương thần kinh trung ương, cụ thể là tổn thương vỏ não. Cơ chế là do vỏ não:",
+   "options": [
+    "Ở xa tim nhất",
+    "Dễ bị tổn thương nhất",
+    "Nhạy cảm với giảm glucose máu hơn các vùng não khác",
+    "Có vai trò quan trọng nhất"
+   ],
+   "answer": "C",
+   "sources": [
+    "II.47"
+   ],
+   "refs": [
+    "hon-me/dai-cuong"
+   ],
+   "explain": "Tế bào vỏ não gần như chỉ dùng glucose và không có dự trữ, nên nhạy cảm nhất, rối loạn sớm nhất khi hạ glucose máu.",
+   "tip": "Vỏ não 'kén ăn' (glucose) lại không có kho → đói là hỏng trước."
+  },
+  {
+   "id": "chuyen-hoa-glucid-17",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Trong giảm glucose máu giai đoạn mất bù, triệu chứng nào sau đây không do tổn thương vỏ não gây ra:",
+   "options": [
+    "Rối loạn cảm giác",
+    "Rối loạn thị giác",
+    "Rối loạn ngôn ngữ",
+    "Rối loạn tuần hoàn"
+   ],
+   "answer": "D",
+   "sources": [
+    "II.48"
+   ],
+   "refs": [],
+   "explain": "Vỏ não chi phối cảm giác, vận động, ngôn ngữ, thị giác. Rối loạn tuần hoàn, hô hấp là do tổn thương hành não ở giai đoạn nặng.",
+   "tip": "Vỏ não: cảm giác, nhìn, nói, vận động. Hành não: hô hấp, tuần hoàn."
+  },
+  {
+   "id": "chuyen-hoa-glucid-18",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Định nghĩa nào sau đây không phù hợp với đái đường:",
+   "options": [
+    "Đái đường là bệnh chuyển hóa có liên quan với rối loạn sử dụng glucose ở tế bào",
+    "Nguyên nhân do thiếu tương đối insulin hoặc thiếu tuyệt đối insulin",
+    "Thể hiện với tăng glucose máu trường diễn",
+    "Nguyên nhân duy nhất là do di truyền"
+   ],
+   "answer": "D",
+   "sources": [
+    "II.49"
+   ],
+   "refs": [
+    "dai-thao-duong/nguyen-nhan"
+   ],
+   "explain": "Câu hỏi tìm ý KHÔNG phù hợp. Đái tháo đường do nhiều yếu tố: di truyền, tự miễn, béo phì, ít vận động…, không chỉ do di truyền.",
+   "tip": "Thấy chữ 'duy nhất' thì nên nghi ngờ."
+  },
+  {
+   "id": "chuyen-hoa-glucid-19",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Đái đường thứ phát có thể xuất hiện sau những trường hợp sau, ngoại trừ:",
+   "options": [
+    "Phẫu thuật cắt bỏ tụy",
+    "Cường phó giáp nguyên phát",
+    "Thiểu năng tuyến giáp",
+    "Tăng năng vỏ thượng thận"
+   ],
+   "answer": "C",
+   "sources": [
+    "II.50"
+   ],
+   "refs": [
+    "dai-thao-duong/nguyen-nhan"
+   ],
+   "explain": "Suy giáp không gây đái tháo đường thứ phát. Cắt tụy làm mất insulin; cường vỏ thượng thận, cường phó giáp (cũng như to đầu chi, cường giáp) làm giảm dung nạp glucose.",
+   "tip": "Thứ phát sau CƯỜNG tuyến hoặc mất tụy, không phải sau THIỂU năng tuyến giáp."
+  },
+  {
+   "id": "chuyen-hoa-glucid-20",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Tăng glucose máu trong bệnh đái đường chủ yếu do",
+   "options": [
+    "Thoái hóa mạnh glycogen ở gan",
+    "Ăn nhiều",
+    "Tăng tân tạo glucose từ protid và lipid",
+    "Glucose không vào được các tế bào"
+   ],
+   "answer": "D",
+   "sources": [
+    "142.9"
+   ],
+   "refs": [
+    "dai-thao-duong/dai-cuong"
+   ],
+   "explain": "Thiếu insulin → glucose không vào được tế bào để sử dụng → ứ lại trong máu. Phân hủy glycogen, tân tạo đường chỉ góp phần làm tăng thêm.",
+   "tip": "Insulin là 'chìa khóa' mở cửa tế bào cho glucose."
+  },
+  {
+   "id": "chuyen-hoa-glucid-21",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Triệu chứng xuất hiện sớm nhất và thường gặp khi glucose máu giảm nhẹ",
+   "options": [
+    "Vã mồ hôi, run tay chân",
+    "Tim đập nhanh, rối loạn nhịp tim",
+    "Cồn cào (dạ dày, ruột tăng co bóp)",
+    "Mất thăng bằng, chóng mặt"
+   ],
+   "answer": "A",
+   "sources": [
+    "142.10",
+    "219.26",
+    "364.7"
+   ],
+   "refs": [
+    "dai-thao-duong/thuoc"
+   ],
+   "explain": "Glucose giảm nhẹ → giao cảm phản ứng sớm: vã mồ hôi, run tay chân. Rối loạn thần kinh xuất hiện sau, khi giảm nặng.",
+   "tip": "Giảm NHẸ → giao cảm (mồ hôi, run). Giảm NẶNG → thần kinh."
+  },
+  {
+   "id": "chuyen-hoa-glucid-22",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Cơ chế chính gây đái đường ở người cao tuổi",
+   "options": [
+    "Tăng hoạt động của adrenalin và glucagon",
+    "Tổn thương tế bào beta đảo tụy",
+    "Xơ hóa tụy",
+    "Tăng tự kháng thể chống insulin"
+   ],
+   "answer": "C",
+   "sources": [
+    "142.31",
+    "219.30"
+   ],
+   "refs": [
+    "dai-thao-duong/phan-loai"
+   ],
+   "explain": "Theo đề: tuổi cao, tụy xơ hóa nên giảm tiết insulin.",
+   "tip": "Thi theo đề: người già → xơ hóa tụy. Thực tế: týp 2, kháng insulin.",
+   "note": {
+    "kind": "doubt",
+    "body": "Đây là quan niệm **cũ**. Hiện nay đái tháo đường ở người cao tuổi chủ yếu là **týp 2**: kháng insulin kết hợp tế bào bêta giảm tiết dần. Các phương án không có \"kháng insulin\" nên thi thì chọn theo đề."
+   }
+  },
+  {
+   "id": "chuyen-hoa-glucid-23",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Biểu hiện lâm sàng nặng nhất khi glucose máu giảm thấp (dưới 0,6 g/l)",
+   "options": [
+    "Mất trương lực cơ",
+    "Giảm thân nhiệt",
+    "Rối loạn ý thức",
+    "Rối loạn nhịp tim"
+   ],
+   "answer": "C",
+   "sources": [
+    "142.33"
+   ],
+   "refs": [
+    "hon-me/nguyen-nhan"
+   ],
+   "explain": "Não thiếu năng lượng → lú lẫn, co giật, hôn mê: nặng nhất và đe dọa tính mạng.",
+   "tip": "Hỏi 'nặng nhất' của hạ đường → nghĩ tới não."
+  },
+  {
+   "id": "chuyen-hoa-glucid-24",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Cơ chế chính gây đái nhiều trong bệnh đái đường",
+   "options": [
+    "Tăng áp lực thẩm thấu trong lòng ống thận",
+    "Glucose chiếm thụ thể của ADH",
+    "Khát nên bệnh nhân uống nhiều nước",
+    "Máu qua thận nhiều làm tăng áp lực lọc cầu thận"
+   ],
+   "answer": "A",
+   "sources": [
+    "142.46",
+    "219.47"
+   ],
+   "refs": [
+    "dai-thao-duong/lam-sang"
+   ],
+   "explain": "Glucose vượt ngưỡng thận, ở lại lòng ống thận, tạo áp lực thẩm thấu giữ nước → đái nhiều → mất nước → khát, uống nhiều.",
+   "tip": "Đường kéo nước: đường ra tới đâu, nước theo tới đó."
+  },
+  {
+   "id": "chuyen-hoa-glucid-25",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Gan cung cấp glucose cho máu chủ yếu bằng cách",
+   "options": [
+    "Tạo glucose từ acid lactic",
+    "Tân tạo glucose từ acid béo",
+    "Thoái hóa glycogen",
+    "Tân tạo glucose từ protid"
+   ],
+   "answer": "C",
+   "sources": [
+    "142.51",
+    "219.9",
+    "364.40"
+   ],
+   "refs": [],
+   "explain": "Gan giữ glucose máu ổn định trước hết bằng phân hủy glycogen dự trữ. Tân tạo đường chỉ quan trọng khi đói kéo dài, lúc glycogen đã cạn.",
+   "tip": "Gan lấy đường từ kho (glycogen) trước, hết kho mới sản xuất (tân tạo)."
+  },
+  {
+   "id": "chuyen-hoa-glucid-26",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Đặc điểm chính của bệnh nhân đái đường phụ thuộc insulin",
+   "options": [
+    "Tổn thương đảo tụy, di truyền",
+    "Xảy ra ở người trẻ tuổi",
+    "Các đặc điểm trên đều cùng nổi bật ở bệnh nhân đái đường týp này",
+    "Điều trị insulin có kết quả"
+   ],
+   "answer": "C",
+   "sources": [
+    "142.58",
+    "219.57",
+    "364.33"
+   ],
+   "refs": [
+    "dai-thao-duong/phan-loai"
+   ],
+   "explain": "Đái tháo đường týp 1: tổn thương đảo tụy có yếu tố di truyền, khởi phát ở người trẻ, điều trị bằng insulin có kết quả. Cả ba đặc điểm đều nổi bật.",
+   "tip": "Týp 1 có ba chữ T: Trẻ – Tụy hỏng – Tiêm insulin."
+  },
+  {
+   "id": "chuyen-hoa-glucid-27",
+   "topic": "chuyen-hoa-glucid",
+   "text": "Nguyên nhân chủ yếu nhất gây hôn mê trong bệnh đái đường",
+   "options": [
+    "Thiếu năng lượng",
+    "Giảm sức đề kháng",
+    "Rối loạn chuyển hóa nước",
+    "Nhiễm toan, suy kiệt"
+   ],
+   "answer": "D",
+   "sources": [
+    "364.8"
+   ],
+   "refs": [
+    "dai-thao-duong/bien-chung",
+    "hon-me/nguyen-nhan"
+   ],
+   "explain": "Thiếu insulin → tăng thoái hóa mỡ → ứ thể ceton → nhiễm toan, kèm mất nước, suy kiệt → hôn mê.",
+   "tip": "Thiếu insulin → đốt mỡ → ceton → toan → hôn mê."
+  },
+  {
+   "id": "lipid-protid-01",
+   "topic": "lipid-protid",
+   "text": "Về vai trò của lipid, các nhận định sau đây là đúng, trừ:",
+   "options": [
+    "Cung cấp 25 – 30% năng lượng cơ thể",
+    "Là nguồn năng lượng dự trữ lớn nhất trong cơ thể",
+    "Tham gia cấu trúc màng tế bào",
+    "Mọi trường hợp cơ thể phải tăng đốt lipid đều lãng phí"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.21",
+    "II.39"
+   ],
+   "refs": [],
+   "explain": "Câu hỏi tìm ý SAI. Khi đói, lao động, sốt, chống lạnh, tăng đốt lipid là đáp ứng cần thiết để cung cấp năng lượng, không phải lãng phí.",
+   "tip": "'Mọi trường hợp' là cách nói tuyệt đối → thường là ý sai."
+  },
+  {
+   "id": "lipid-protid-02",
+   "topic": "lipid-protid",
+   "text": "Về nhu cầu lipid, các nhận định sau đây là đúng, ngoại trừ:",
+   "options": [
+    "Phải đủ các acid béo bão hòa",
+    "Acid linoleic là acid béo không thể thiếu",
+    "Lipid thực vật chứa nhiều acid béo chưa bão hòa hơn lipid động vật",
+    "Acid béo chưa bão hòa hạn chế tăng cholesterol máu. Nên dùng nhiều lipid thực vật hơn lipid động vật"
+   ],
+   "answer": "A",
+   "sources": [
+    "I.22",
+    "II.40"
+   ],
+   "refs": [],
+   "explain": "Câu hỏi tìm ý SAI. Loại cần ăn đủ là acid béo chưa bão hòa thiết yếu (linoleic, linolenic) vì cơ thể không tự tổng hợp được. Acid béo bão hòa cơ thể tự tổng hợp được, ăn nhiều làm tăng cholesterol máu.",
+   "tip": "Acid béo thiết yếu = chưa bão hòa (linoleic, linolenic)."
+  },
+  {
+   "id": "lipid-protid-03",
+   "topic": "lipid-protid",
+   "text": "Về béo phì, các nhận định sau đây đúng, trừ:",
+   "options": [
+    "Là tình trạng tích mỡ quá mức bình thường trong cơ thể",
+    "Mỡ tích lại chủ yếu dưới dạng triglycerid trong mô mỡ",
+    "Được đánh giá theo công thức không phụ thuộc lâm sàng",
+    "Công thức Lorentz giúp đánh giá béo phì"
+   ],
+   "answer": "C",
+   "sources": [
+    "I.23",
+    "II.41"
+   ],
+   "refs": [
+    "benh-an-noi-khoa/kham-toan-than"
+   ],
+   "explain": "Câu hỏi tìm ý SAI. Công thức (Lorentz, BMI) phải kết hợp với lâm sàng: người nhiều cơ hoặc đang phù cũng nặng cân mà không béo.",
+   "tip": "'Không phụ thuộc lâm sàng' là chỗ sai: công thức luôn đi kèm khám."
+  },
+  {
+   "id": "lipid-protid-04",
+   "topic": "lipid-protid",
+   "text": "Theo khuyến cáo của Tổ chức Y tế Thế giới, đánh giá tình trạng dinh dưỡng theo chỉ số khối cơ thể (BMI) cho người trưởng thành ở các nước đang phát triển, gọi là béo phì khi chỉ số khối cơ thể:",
+   "options": [
+    "> 23",
+    "> 24",
+    "> 25",
+    "> 26"
+   ],
+   "answer": "A",
+   "sources": [
+    "I.24"
+   ],
+   "refs": [
+    "benh-an-noi-khoa/kham-toan-than"
+   ],
+   "explain": "BMI = cân nặng (kg) / chiều cao² (m²). Ngưỡng cho người châu Á thấp hơn ngưỡng chung của thế giới.",
+   "tip": "Người châu Á: 23 là thừa cân, 25 là béo phì. Riêng đề thi này chọn > 23.",
+   "note": {
+    "kind": "doubt",
+    "body": "Đề chọn **> 23**. Theo ngưỡng WHO khu vực Tây Thái Bình Dương (2000) cho người châu Á, **≥ 23 là thừa cân, ≥ 25 mới là béo phì**; ngưỡng béo phì chung của WHO là ≥ 30. Đáp án hợp lý hơn là **> 25**."
+   }
+  },
+  {
+   "id": "lipid-protid-05",
+   "topic": "lipid-protid",
+   "text": "Xét nghiệm tương đối có giá trị hơn cả trong dự đoán xơ vữa mạch",
+   "options": [
+    "Lượng LDL-cholesterol, HDL-cholesterol",
+    "Lượng cholesterol toàn phần",
+    "Lượng triglycerid",
+    "Tỷ lệ cholesterol este hóa / cholesterol chung"
+   ],
+   "answer": "A",
+   "sources": [
+    "142.23",
+    "219.22",
+    "364.11"
+   ],
+   "refs": [
+    "tang-huyet-ap/yeu-to-thuan-loi"
+   ],
+   "explain": "LDL-cholesterol cao và HDL-cholesterol thấp làm tăng nguy cơ xơ vữa. Cholesterol toàn phần không phân biệt được loại có hại và loại có lợi.",
+   "tip": "LDL 'Lắng' vào mạch, HDL 'Hốt' về gan."
+  },
+  {
+   "id": "lipid-protid-06",
+   "topic": "lipid-protid",
+   "text": "Cơ chế gây xơ vữa mạch của LDL",
+   "options": [
+    "Khó bị oxy hóa",
+    "Tồn tại lâu trong máu",
+    "LDL vận chuyển cholesterol từ máu đến các mô",
+    "LDL chứa nhiều lipid hơn HDL"
+   ],
+   "answer": "C",
+   "sources": [
+    "142.32",
+    "219.37",
+    "364.60"
+   ],
+   "refs": [],
+   "explain": "LDL chở cholesterol đến các mô và thành mạch; khi thừa, LDL bị oxy hóa và lắng đọng thành mảng xơ vữa. HDL thì ngược lại, chở cholesterol từ mô về gan.",
+   "tip": "LDL chở cholesterol ĐI tới mô, HDL chở VỀ gan."
+  },
+  {
+   "id": "lipid-protid-07",
+   "topic": "lipid-protid",
+   "text": "Nội tiết tố có vai trò thoái hóa lipid mạnh mẽ nhất",
+   "options": [
+    "ACTH, thyroxin",
+    "Adrenalin",
+    "Noradrenalin",
+    "Glucocorticoid"
+   ],
+   "answer": "B",
+   "sources": [
+    "142.40",
+    "219.39",
+    "364.50"
+   ],
+   "refs": [],
+   "explain": "Adrenalin hoạt hóa mạnh lipase ở mô mỡ. Noradrenalin, ACTH, glucocorticoid, thyroxin tác dụng yếu hơn hoặc chậm hơn. Insulin thì ức chế thoái hóa mỡ.",
+   "tip": "Adrenalin = hormon 'đốt mỡ' nhanh và mạnh nhất."
+  },
+  {
+   "id": "lipid-protid-08",
+   "topic": "lipid-protid",
+   "text": "Protein huyết tương giảm nặng trong",
+   "options": [
+    "Bỏng",
+    "Sốt kéo dài",
+    "Hội chứng thận hư",
+    "Đói, ung thư"
+   ],
+   "answer": "C",
+   "sources": [
+    "142.44",
+    "219.31",
+    "364.35"
+   ],
+   "refs": [
+    "viem-cau-than-man/than-hu"
+   ],
+   "explain": "Hội chứng thận hư mất nhiều albumin qua nước tiểu mỗi ngày nên protein huyết tương giảm nặng nhất.",
+   "tip": "Thận hư: màng lọc 'thủng', ngày nào cũng mất đạm."
+  },
+  {
+   "id": "lipid-protid-09",
+   "topic": "lipid-protid",
+   "text": "Hiện tượng xảy ra sớm thường gặp ở những người béo phì",
+   "options": [
+    "Hoạt động nặng nề, chậm chạp",
+    "Tích mỡ ở các cơ quan",
+    "Xơ vữa động mạch",
+    "Loãng xương"
+   ],
+   "answer": "B",
+   "sources": [
+    "142.45",
+    "219.44",
+    "364.9"
+   ],
+   "refs": [],
+   "explain": "Mỡ tích ở gan, cơ, quanh tim là hiện tượng đến sớm; xơ vữa động mạch, vận động nặng nề là hậu quả về sau.",
+   "tip": "Tích mỡ đến trước, xơ vữa và ì ạch đến sau."
+  },
+  {
+   "id": "lipid-protid-10",
+   "topic": "lipid-protid",
+   "text": "Hậu quả giảm protein huyết tương",
+   "options": [
+    "Tăng tốc độ lắng máu",
+    "Phù",
+    "Protein huyết tương dễ bị tủa",
+    "A, B, C đều đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "142.49",
+    "219.15",
+    "364.10"
+   ],
+   "refs": [
+    "viem-cau-than-man/than-hu"
+   ],
+   "explain": "Protein huyết tương giữ áp lực keo và sự ổn định của máu. Giảm thì gây phù, máu lắng tăng, protein dễ bị tủa.",
+   "tip": "Thiếu đạm máu: phù – máu lắng nhanh – dễ tủa."
+  },
+  {
+   "id": "lipid-protid-11",
+   "topic": "lipid-protid",
+   "text": "Cơ thể tăng huy động dự trữ mỡ thường gặp nhất",
+   "options": [
+    "Basedow",
+    "Đái tháo đường",
+    "Sốt",
+    "Lao động"
+   ],
+   "answer": "B",
+   "sources": [
+    "219.6",
+    "364.26"
+   ],
+   "refs": [
+    "dai-thao-duong/lam-sang"
+   ],
+   "explain": "Thiếu insulin, tế bào không dùng được glucose nên phải huy động mỡ dự trữ liên tục → sút cân, dễ nhiễm toan keton.",
+   "tip": "Không dùng được đường thì phải dùng mỡ."
+  },
+  {
+   "id": "lipid-protid-12",
+   "topic": "lipid-protid",
+   "text": "Protid huyết tương phản ánh",
+   "options": [
+    "Lượng protid toàn cơ thể",
+    "Lượng protein của gan",
+    "Khả năng dự trữ protid của cơ thể",
+    "Áp lực keo"
+   ],
+   "answer": "A",
+   "sources": [
+    "219.28",
+    "364.27"
+   ],
+   "refs": [],
+   "explain": "Protid huyết tương luôn trao đổi với protid ở gan và mô, nên phản ánh tình trạng protid của toàn cơ thể.",
+   "tip": "Đạm trong máu là 'tấm gương' của đạm toàn cơ thể."
+  },
+  {
+   "id": "lipid-protid-13",
+   "topic": "lipid-protid",
+   "text": "Khi đói kéo dài, nơi bị sụt giảm lipid dự trữ biểu hiện rõ và sớm nhất",
+   "options": [
+    "Tuyến sinh dục",
+    "Thần kinh",
+    "Dưới da",
+    "Cơ trơn"
+   ],
+   "answer": "C",
+   "sources": [
+    "364.24"
+   ],
+   "refs": [],
+   "explain": "Mô mỡ dưới da là kho dự trữ lớn, được huy động trước nên gầy thấy rõ. Lipid ở mô thần kinh là lipid cấu trúc, gần như không giảm.",
+   "tip": "Đói lâu thì gầy: mỡ dưới da mất trước."
+  },
+  {
+   "id": "nuoc-dien-giai-01",
+   "topic": "nuoc-dien-giai",
+   "text": "Trong giai đoạn sốt cao thường có mất nước",
+   "options": [
+    "Qua đường hô hấp",
+    "Qua đường mồ hôi",
+    "Do tăng thải nhiệt",
+    "Tất cả đều đúng"
+   ],
+   "answer": "A",
+   "sources": [
+    "I.25"
+   ],
+   "refs": [
+    "hc-sot/nhan-dinh"
+   ],
+   "explain": "Sốt cao: thở nhanh (tăng thông khí) làm mất nước qua đường hô hấp; da khô nóng, chưa vã mồ hôi.",
+   "tip": "Sốt CAO mất nước qua hơi THỞ, sốt LUI mất nước qua MỒ HÔI."
+  },
+  {
+   "id": "nuoc-dien-giai-02",
+   "topic": "nuoc-dien-giai",
+   "text": "Trong giai đoạn sốt lui thường có mất nước",
+   "options": [
+    "Qua đường hô hấp",
+    "Qua đường mồ hôi",
+    "Do tăng thông khí",
+    "B và C đúng"
+   ],
+   "answer": "A",
+   "sources": [
+    "I.26"
+   ],
+   "refs": [
+    "hc-sot/nhan-dinh"
+   ],
+   "explain": "Giai đoạn sốt lui, cơ thể tăng thải nhiệt: giãn mạch da, vã mồ hôi, tiểu nhiều.",
+   "tip": "Sốt lui = vã mồ hôi. Riêng đề thi này tô 'đường hô hấp'.",
+   "note": {
+    "kind": "doubt",
+    "body": "Đề tô đỏ **\"Qua đường hô hấp\"**, giống câu hỏi về sốt cao ngay trước đó. Sốt lui là lúc **vã mồ hôi**, nên đáp án hợp lý hơn là **\"Qua đường mồ hôi\"**; nhiều khả năng đề tô nhầm."
+   }
+  },
+  {
+   "id": "nuoc-dien-giai-03",
+   "topic": "nuoc-dien-giai",
+   "text": "Tích nước ưu trương",
+   "options": [
+    "Là tích natri nhiều hơn tích nước",
+    "Gây phù",
+    "Thường gặp trong tăng aldosteron nguyên phát hoặc thứ phát",
+    "Tất cả đều đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.27"
+   ],
+   "refs": [],
+   "explain": "Na⁺ bị giữ nhiều hơn nước, thường do tăng aldosteron nguyên phát hoặc thứ phát; Na⁺ kéo nước ra ngoại bào gây phù.",
+   "tip": "Ưu trương = thừa muối hơn thừa nước → nghĩ tới aldosteron."
+  },
+  {
+   "id": "nuoc-dien-giai-04",
+   "topic": "nuoc-dien-giai",
+   "text": "Tình trạng ngộ độc nước",
+   "options": [
+    "Rất dễ xảy ra, vì lượng nước tiểu khó có thể thay đổi tùy lượng nước nhập",
+    "Thường khó xảy ra, vì lượng nước tiểu có thể thay đổi tùy lượng nước nhập",
+    "Tất cả đều sai",
+    "Tất cả đều đúng"
+   ],
+   "answer": "B",
+   "sources": [
+    "I.28"
+   ],
+   "refs": [],
+   "explain": "Thận khỏe thải được nước thừa bằng cách tăng nước tiểu nên ngộ độc nước khó xảy ra, trừ khi suy thận, tăng ADH hoặc truyền quá nhiều dịch nhược trương.",
+   "tip": "Thận khỏe: uống nhiều thì tiểu nhiều, khó ngộ độc nước."
+  },
+  {
+   "id": "nuoc-dien-giai-05",
+   "topic": "nuoc-dien-giai",
+   "text": "Tình trạng nặng trong ngộ độc nước thể hiện với",
+   "options": [
+    "Phù gai thị giác, co giật, hôn mê",
+    "Co giật, liệt nửa người",
+    "Do nội bào bị ứ nước và do rối loạn chuyển hóa nội bào",
+    "A và C đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.29"
+   ],
+   "refs": [],
+   "explain": "Nước vào làm tế bào não trương lên và rối loạn chuyển hóa: phù gai thị, co giật, hôn mê.",
+   "tip": "Ngộ độc nước nặng = phù não."
+  },
+  {
+   "id": "nuoc-dien-giai-06",
+   "topic": "nuoc-dien-giai",
+   "text": "Phù do giữ natri làm tăng áp lực thẩm thấu máu cơ chế là do",
+   "options": [
+    "Cầu thận giảm lọc",
+    "Ống thận tăng tái hấp thu",
+    "Làm tăng giữ nước thụ động tại ngoại bào",
+    "Tất cả đều đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.30"
+   ],
+   "refs": [
+    "viem-cau-than-cap/co-che"
+   ],
+   "explain": "Cầu thận giảm lọc và ống thận tăng tái hấp thu Na⁺ → ứ Na⁺ ở ngoại bào → giữ nước thụ động theo → phù.",
+   "tip": "Muối ở đâu, nước theo đó."
+  },
+  {
+   "id": "nuoc-dien-giai-07",
+   "topic": "nuoc-dien-giai",
+   "text": "Tăng áp lực thủy tĩnh gây phù xảy ra tại",
+   "options": [
+    "Tĩnh mạch, vì sẽ phá vỡ cân bằng Starling",
+    "Động mạch, vì sẽ phá vỡ cân bằng Starling",
+    "Mao mạch, vì sẽ phá vỡ cân bằng Starling",
+    "Tất cả đều sai"
+   ],
+   "answer": "A",
+   "sources": [
+    "I.31"
+   ],
+   "refs": [
+    "trieu-chung-tim-mach/phu"
+   ],
+   "explain": "Ứ trệ tĩnh mạch làm áp lực dội ngược về mao mạch, phá vỡ cân bằng Starling, nước thoát ra gian bào. Áp lực động mạch tăng ít gây phù vì có cơ thắt trước mao mạch ngăn lại.",
+   "tip": "Ứ ở TĨNH mạch mới gây phù; động mạch có cơ thắt chặn trước mao mạch."
+  },
+  {
+   "id": "nuoc-dien-giai-08",
+   "topic": "nuoc-dien-giai",
+   "text": "Giảm áp lực thẩm thấu keo máu gây phù",
+   "options": [
+    "Không tương quan giữa độ sút giảm protid và triệu chứng phù",
+    "Có liên quan chặt chẽ với triệu chứng phù",
+    "Thường gây phù toàn thân",
+    "A và C đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.32"
+   ],
+   "refs": [
+    "viem-cau-than-man/than-hu"
+   ],
+   "explain": "Phù do giảm protid máu là phù toàn thân; mức phù không song song với mức giảm protid vì còn phụ thuộc giữ Na⁺ và bạch mạch.",
+   "tip": "Thiếu đạm → phù TOÀN THÂN, nhưng phù nhiều hay ít không theo sát mức đạm."
+  },
+  {
+   "id": "nuoc-dien-giai-09",
+   "topic": "nuoc-dien-giai",
+   "text": "Tăng tính thấm thành mạch",
+   "options": [
+    "Làm cho nước thoát nhiều vào mô kẽ gây phù",
+    "Làm cho protein thoát vào mô kẽ giữ nước lại đó gây phù",
+    "Thường gây phù toàn thân",
+    "A và C đúng"
+   ],
+   "answer": "B",
+   "sources": [
+    "I.33"
+   ],
+   "refs": [],
+   "explain": "Thành mạch tăng thấm → protein thoát ra mô kẽ, kéo và giữ nước tại đó. Thường là phù khu trú (viêm, dị ứng), không phải toàn thân.",
+   "tip": "Đạm 'rò' ra mô thì nước chạy theo đạm."
+  },
+  {
+   "id": "nuoc-dien-giai-10",
+   "topic": "nuoc-dien-giai",
+   "text": "Cơ chế khởi động của phù trong suy tim là",
+   "options": [
+    "Tăng áp lực thẩm thấu muối",
+    "Tăng áp lực thủy tĩnh",
+    "Do giảm áp lực thẩm thấu keo máu",
+    "A và C đúng"
+   ],
+   "answer": "B",
+   "sources": [
+    "I.34"
+   ],
+   "refs": [
+    "suy-tim/suy-tim-phai",
+    "trieu-chung-tim-mach/phu"
+   ],
+   "explain": "Suy tim → ứ máu tĩnh mạch → tăng áp lực thủy tĩnh là cơ chế khởi động; sau đó giữ Na⁺ và nước làm phù nặng thêm.",
+   "tip": "Suy tim → ứ máu → áp lực THỦY TĨNH."
+  },
+  {
+   "id": "nuoc-dien-giai-11",
+   "topic": "nuoc-dien-giai",
+   "text": "Cơ chế khởi động chính của phù trong viêm là:",
+   "options": [
+    "Tăng áp lực thẩm thấu muối",
+    "Giảm áp lực thẩm thấu keo",
+    "Tăng tính thấm thành mạch",
+    "Tăng áp lực thủy tĩnh"
+   ],
+   "answer": "C",
+   "sources": [
+    "II.32"
+   ],
+   "refs": [],
+   "explain": "Phân biệt cơ chế khởi động: viêm, dị ứng → tăng tính thấm; suy tim, xơ gan → tăng áp lực thủy tĩnh; thận hư, suy dinh dưỡng → giảm áp lực keo.",
+   "tip": "Viêm, dị ứng → tăng tính THẤM."
+  },
+  {
+   "id": "nuoc-dien-giai-12",
+   "topic": "nuoc-dien-giai",
+   "text": "Cơ chế khởi động chính của cổ trướng trong xơ gan là:",
+   "options": [
+    "Tăng áp lực thẩm thấu muối",
+    "Giảm áp lực thẩm thấu keo",
+    "Tăng tính thấm thành mạch",
+    "Tăng áp lực thủy tĩnh"
+   ],
+   "answer": "D",
+   "sources": [
+    "II.33"
+   ],
+   "refs": [
+    "xo-gan/tang-ap-cua",
+    "hc-co-truong/nguyen-nhan"
+   ],
+   "explain": "Xơ gan → tăng áp lực tĩnh mạch cửa → tăng áp lực thủy tĩnh → dịch thoát vào ổ bụng. Giảm albumin và giữ Na⁺ làm cổ trướng nặng thêm.",
+   "tip": "Xơ gan → tăng áp lực cửa → THỦY TĨNH."
+  },
+  {
+   "id": "nuoc-dien-giai-13",
+   "topic": "nuoc-dien-giai",
+   "text": "Cơ chế khởi động chính của phù trong suy tim là:",
+   "options": [
+    "Tăng áp lực thẩm thấu muối",
+    "Giảm áp lực thẩm thấu keo",
+    "Tăng tính thấm thành mạch",
+    "Tăng áp lực thủy tĩnh"
+   ],
+   "answer": "D",
+   "sources": [
+    "II.34"
+   ],
+   "refs": [
+    "suy-tim/suy-tim-phai",
+    "trieu-chung-tim-mach/phu"
+   ],
+   "explain": "Tim suy, máu ứ lại ở tĩnh mạch → tăng áp lực thủy tĩnh mao mạch → phù, bắt đầu ở vùng thấp.",
+   "tip": "Tim, gan: thủy tĩnh. Viêm: tính thấm. Thận hư: áp lực keo."
+  },
+  {
+   "id": "nuoc-dien-giai-14",
+   "topic": "nuoc-dien-giai",
+   "text": "Mất nước qua đường mồ hôi không gây hậu quả nào sau đây:",
+   "options": [
+    "Ưu trương ngoại bào",
+    "Ứ nước nội bào",
+    "Mất nước ngoại bào",
+    "Mất nước nội bào"
+   ],
+   "answer": "B",
+   "sources": [
+    "II.35"
+   ],
+   "refs": [],
+   "explain": "Câu hỏi tìm hậu quả KHÔNG có. Mồ hôi nhược trương → mất nước nhiều hơn muối → ngoại bào ưu trương → nước từ nội bào đi ra → mất nước nội bào, không thể ứ nước nội bào.",
+   "tip": "Mồ hôi nhạt hơn máu → mất nước nhiều hơn muối → tế bào teo chứ không phồng."
+  },
+  {
+   "id": "nuoc-dien-giai-15",
+   "topic": "nuoc-dien-giai",
+   "text": "Rối loạn tiêu hóa nào sau đây không gây ứ nước hoặc mất nước:",
+   "options": [
+    "Ỉa lỏng",
+    "Đau bụng",
+    "Tắc ruột thấp, tắc ruột cao",
+    "Nôn"
+   ],
+   "answer": "B",
+   "sources": [
+    "II.36"
+   ],
+   "refs": [],
+   "explain": "Đau bụng đơn thuần không làm mất dịch. Nôn, ỉa lỏng, tắc ruột (dịch ứ trong lòng ruột) đều gây mất nước.",
+   "tip": "Không mất dịch thì không rối loạn nước."
+  },
+  {
+   "id": "nuoc-dien-giai-16",
+   "topic": "nuoc-dien-giai",
+   "text": "Mất nước đẳng trương gặp trong trường hợp nào sau đây:",
+   "options": [
+    "Tăng aldosteron, thiếu ADH",
+    "Suy tim",
+    "Mất máu",
+    "Hội chứng thận hư"
+   ],
+   "answer": "C",
+   "sources": [
+    "II.37"
+   ],
+   "refs": [
+    "truy-tim-mach/nguyen-nhan"
+   ],
+   "explain": "Mất máu là mất nước và muối theo tỷ lệ của huyết tương nên đẳng trương. Thiếu ADH gây mất nước ưu trương; suy tim, thận hư gây ứ nước.",
+   "tip": "Đẳng trương = mất dịch giống huyết tương: máu, dịch ruột."
+  },
+  {
+   "id": "nuoc-dien-giai-17",
+   "topic": "nuoc-dien-giai",
+   "text": "Tình trạng ứ nước nhược trương gặp trong bệnh lý nào sau đây:",
+   "options": [
+    "Hội chứng tiết ADH không thích hợp (SIADH)",
+    "Thiếu ADH",
+    "Hội chứng tăng aldosteron, uống nhiều nước",
+    "Hội chứng thận hư"
+   ],
+   "answer": "A",
+   "sources": [
+    "II.38"
+   ],
+   "refs": [],
+   "explain": "ADH tiết quá mức (SIADH) giữ nước mà không giữ muối → ứ nước nhược trương, natri máu giảm.",
+   "tip": "ADH giữ NƯỚC, không giữ muối → máu loãng → nhược trương."
+  },
+  {
+   "id": "nuoc-dien-giai-18",
+   "topic": "nuoc-dien-giai",
+   "text": "Mất nước đẳng trương thường gặp nhất",
+   "options": [
+    "Nôn do tắc môn vị",
+    "Ỉa chảy cấp",
+    "Bỏng",
+    "Mất máu"
+   ],
+   "answer": "B",
+   "sources": [
+    "142.3",
+    "219.20",
+    "364.16"
+   ],
+   "refs": [
+    "ngo-doc-thuc-an/trieu-chung"
+   ],
+   "explain": "Dịch ruột có nồng độ muối gần bằng huyết tương nên ỉa chảy cấp gây mất nước đẳng trương, gặp nhiều nhất. Bỏng, mất máu ít gặp hơn.",
+   "tip": "Hỏi 'thường gặp nhất' → nghĩ tới tiêu chảy."
+  },
+  {
+   "id": "nuoc-dien-giai-19",
+   "topic": "nuoc-dien-giai",
+   "text": "Tăng kali máu hay gặp trong",
+   "options": [
+    "Sốc do phản vệ",
+    "Sốc do chấn thương",
+    "Sốc do nhiễm khuẩn",
+    "Sốc do tan máu"
+   ],
+   "answer": "D",
+   "sources": [
+    "142.4",
+    "219.19"
+   ],
+   "refs": [
+    "thieu-mau/tan-mau"
+   ],
+   "explain": "Kali nằm chủ yếu trong tế bào. Tan máu làm vỡ hồng cầu, giải phóng K⁺ ra huyết tương.",
+   "tip": "Kali ở TRONG tế bào: vỡ tế bào là kali tràn ra máu."
+  },
+  {
+   "id": "nuoc-dien-giai-20",
+   "topic": "nuoc-dien-giai",
+   "text": "Cơ chế gây mất nước sớm và kéo dài trong sốt",
+   "options": [
+    "Tăng tiết mồ hôi",
+    "Tăng thông khí",
+    "Tuyến yên tăng tiết ADH",
+    "Thận tăng bài tiết nước tiểu"
+   ],
+   "answer": "B",
+   "sources": [
+    "142.48"
+   ],
+   "refs": [
+    "hc-sot/roi-loan-chuc-nang"
+   ],
+   "explain": "Thở nhanh có ngay từ đầu và kéo dài suốt cơn sốt; mồ hôi chỉ ra nhiều khi sốt lui.",
+   "tip": "Thở nhanh suốt cơn sốt, mồ hôi chỉ ào ra lúc sốt lui."
+  },
+  {
+   "id": "nuoc-dien-giai-21",
+   "topic": "nuoc-dien-giai",
+   "text": "Hậu quả chủ yếu khi bị mất nước nặng do ỉa chảy",
+   "options": [
+    "Rối loạn chuyển hóa, nhiễm toan",
+    "Nhiễm độc thần kinh",
+    "Rối loạn huyết động học",
+    "Rối loạn hấp thu của ruột"
+   ],
+   "answer": "C",
+   "sources": [
+    "142.54",
+    "219.42",
+    "364.18"
+   ],
+   "refs": [
+    "truy-tim-mach/nguyen-nhan",
+    "ngo-doc-thuc-an/xu-tri"
+   ],
+   "explain": "Mất nước nặng → giảm khối lượng tuần hoàn → tụt huyết áp, trụy mạch, vô niệu: nguy hiểm nhất, phải bù dịch ngay.",
+   "tip": "Mất nước nặng → tụt huyết áp: bù dịch trước tiên."
+  },
+  {
+   "id": "nuoc-dien-giai-22",
+   "topic": "nuoc-dien-giai",
+   "text": "Phù xuất hiện nhanh nhất",
+   "options": [
+    "Phù do bệnh gan",
+    "Phù do dị ứng",
+    "Phù do bệnh thận",
+    "Phù do bệnh tim"
+   ],
+   "answer": "B",
+   "sources": [
+    "219.5",
+    "364.19"
+   ],
+   "refs": [
+    "may-day/lam-sang"
+   ],
+   "explain": "Dị ứng: histamin làm tăng tính thấm thành mạch, phù xuất hiện trong vài phút (phù Quincke). Phù do tim, gan, thận đến chậm hơn.",
+   "tip": "Dị ứng tính bằng phút; tim, gan, thận tính bằng ngày."
+  },
+  {
+   "id": "kiem-toan-01",
+   "topic": "kiem-toan",
+   "text": "Trong nhiễm acid chuyển hóa",
+   "options": [
+    "NaHCO₃ giảm, pCO₂ giảm",
+    "NaHCO₃ giảm, pCO₂ bình thường",
+    "Hô hấp sẽ điều hòa bằng cách giảm thông khí",
+    "Hô hấp sẽ điều hòa bằng cách tăng thông khí"
+   ],
+   "answer": "B",
+   "sources": [
+    "I.36"
+   ],
+   "refs": [
+    "suy-than-man/trieu-chung"
+   ],
+   "explain": "Rối loạn đầu tiên là giảm NaHCO₃, pCO₂ lúc đầu còn bình thường; sau đó phổi tăng thông khí để bù nên pCO₂ giảm theo.",
+   "tip": "CHUYỂN HÓA → nhìn NaHCO₃ trước. HÔ HẤP → nhìn pCO₂ trước.",
+   "note": {
+    "kind": "info",
+    "body": "Phương án \"hô hấp điều hòa bằng cách tăng thông khí\" cũng đúng về cơ chế bù trừ. Đề chọn theo **rối loạn ban đầu**, khi cơ thể chưa bù."
+   }
+  },
+  {
+   "id": "kiem-toan-02",
+   "topic": "kiem-toan",
+   "text": "Trong nhiễm acid hô hấp",
+   "options": [
+    "NaHCO₃ bình thường, pCO₂ tăng",
+    "NaHCO₃ giảm, pCO₂ tăng",
+    "Hô hấp sẽ điều hòa bằng cách tăng thông khí",
+    "NaHCO₃ giảm, pCO₂ giảm"
+   ],
+   "answer": "A",
+   "sources": [
+    "I.37",
+    "II.21"
+   ],
+   "refs": [],
+   "explain": "Ứ CO₂ làm pCO₂ tăng; NaHCO₃ lúc đầu bình thường, về sau mới tăng do thận bù. Phổi là nơi gây rối loạn nên không tự bù được bằng tăng thông khí.",
+   "tip": "Toan hô hấp = ứ CO₂ = pCO₂ tăng."
+  },
+  {
+   "id": "kiem-toan-03",
+   "topic": "kiem-toan",
+   "text": "Trong nhiễm base chuyển hóa",
+   "options": [
+    "NaHCO₃ tăng, pCO₂ giảm",
+    "NaHCO₃ tăng, pCO₂ bình thường",
+    "Hô hấp sẽ điều hòa bằng cách giảm thông khí",
+    "B và C đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.38",
+    "II.22"
+   ],
+   "refs": [],
+   "explain": "NaHCO₃ tăng, pCO₂ lúc đầu bình thường; hô hấp bù bằng cách giảm thông khí để giữ CO₂ lại.",
+   "tip": "Thừa kiềm thì thở chậm lại để giữ CO₂ (acid)."
+  },
+  {
+   "id": "kiem-toan-04",
+   "topic": "kiem-toan",
+   "text": "Trong nhiễm base hô hấp",
+   "options": [
+    "NaHCO₃ giảm, pCO₂ giảm",
+    "NaHCO₃ bình thường, pCO₂ giảm",
+    "Hô hấp sẽ điều hòa bằng cách tăng thông khí",
+    "A và C đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.39",
+    "II.23"
+   ],
+   "refs": [],
+   "explain": "Thở nhanh thải quá nhiều CO₂ → pCO₂ giảm; thận bù bằng cách thải bớt bicarbonat nên NaHCO₃ giảm.",
+   "tip": "Kiềm hô hấp = thở quá nhanh, mất CO₂; bù là việc của thận. Riêng đề thi này chọn 'A và C đúng'.",
+   "note": {
+    "kind": "doubt",
+    "body": "Đề chọn **\"A và C đúng\"**, tức coi tăng thông khí là cách hô hấp điều hòa. Thực ra **tăng thông khí là nguyên nhân** gây nhiễm base hô hấp, còn cơ quan bù trừ là **thận**. Ý chắc chắn đúng là **\"NaHCO₃ giảm, pCO₂ giảm\"**."
+   }
+  },
+  {
+   "id": "kiem-toan-05",
+   "topic": "kiem-toan",
+   "text": "Điều hòa pH của hô hấp",
+   "options": [
+    "Nhanh và triệt để",
+    "Nhanh nhưng không đủ để đưa pH về sinh lý bình thường",
+    "Nhưng điều hòa của hô hấp là cần thiết",
+    "B và C đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.40",
+    "II.24"
+   ],
+   "refs": [],
+   "explain": "Phổi điều hòa pH nhanh, trong vài phút, nhưng không đưa được pH về hẳn bình thường; phần còn lại do thận.",
+   "tip": "Phổi: nhanh mà không triệt để. Thận: chậm mà triệt để."
+  },
+  {
+   "id": "kiem-toan-06",
+   "topic": "kiem-toan",
+   "text": "Điều hòa pH của thận",
+   "options": [
+    "Nhanh, triệt để",
+    "Thông qua việc bài tiết nước tiểu kiềm hoặc acid",
+    "Chậm không triệt để",
+    "A và B đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "II.25"
+   ],
+   "refs": [
+    "suy-than-man/dai-cuong"
+   ],
+   "explain": "Thận giữ pH bằng cách thải H⁺ (dạng NH₄⁺, acid chuẩn độ) và tái hấp thu hoặc thải bớt bicarbonat, làm nước tiểu acid hoặc kiềm.",
+   "tip": "Phổi tính bằng phút, thận tính bằng ngày. Riêng đề thi này ghi thận 'nhanh'.",
+   "note": {
+    "kind": "doubt",
+    "body": "Đề chọn **\"A và B đúng\"**, tức coi thận điều hòa **nhanh**. Thực tế thận điều hòa pH **chậm (vài giờ đến vài ngày) nhưng triệt để**; nhanh mà không triệt để là đặc điểm của phổi. Ý chắc chắn đúng là **bài tiết nước tiểu kiềm hoặc acid**."
+   }
+  },
+  {
+   "id": "kiem-toan-07",
+   "topic": "kiem-toan",
+   "text": "Thận thải chất acid thừa chủ yếu dưới dạng",
+   "options": [
+    "Acid chuẩn độ, và tái hấp thu hoàn toàn NaHCO₃",
+    "Ion amoni NH₄⁺",
+    "Tái hấp thu hoàn toàn NaHCO₃",
+    "A và C đúng"
+   ],
+   "answer": "B",
+   "sources": [
+    "II.26"
+   ],
+   "refs": [],
+   "explain": "NH₄⁺ là dạng thải H⁺ chủ yếu và tăng mạnh nhất khi nhiễm acid; acid chuẩn độ (phosphat) chiếm phần ít hơn.",
+   "tip": "NH₃ + H⁺ → NH₄⁺: amoni là 'xe chở' acid ra nước tiểu."
+  },
+  {
+   "id": "kiem-toan-08",
+   "topic": "kiem-toan",
+   "text": "Xét nghiệm được dùng để phân biệt nhiễm toan chuyển hóa và nhiễm toan hô hấp:",
+   "options": [
+    "pH máu và độ bão hòa O₂ máu động mạch",
+    "pH máu và PaCO₂",
+    "pH máu và acid lactic máu động mạch",
+    "Độ bão hòa O₂ máu động mạch và PaCO₂"
+   ],
+   "answer": "B",
+   "sources": [
+    "II.27"
+   ],
+   "refs": [],
+   "explain": "pH cho biết có nhiễm toan; PaCO₂ cho biết nguồn gốc: tăng → toan hô hấp, bình thường hoặc giảm → toan chuyển hóa.",
+   "tip": "pH trả lời 'có toan không', PaCO₂ trả lời 'do phổi hay do chuyển hóa'."
+  },
+  {
+   "id": "kiem-toan-09",
+   "topic": "kiem-toan",
+   "text": "Biểu hiện nào sau đây là không phù hợp trong nhiễm toan chuyển hóa:",
+   "options": [
+    "HCO₃⁻ máu giảm",
+    "Tái hấp thu bicarbonat tại thận tăng",
+    "PaCO₂ máu tăng",
+    "pH máu giảm"
+   ],
+   "answer": "C",
+   "sources": [
+    "II.28"
+   ],
+   "refs": [
+    "kham-ho-hap/nhin"
+   ],
+   "explain": "Câu hỏi tìm ý KHÔNG phù hợp. Toan chuyển hóa kích thích thở nhanh sâu (Kussmaul) nên PaCO₂ giảm. PaCO₂ tăng là toan hô hấp.",
+   "tip": "Toan chuyển hóa → thở Kussmaul → PaCO₂ GIẢM."
+  },
+  {
+   "id": "kiem-toan-10",
+   "topic": "kiem-toan",
+   "text": "Nhiễm toan keton có thể được bù hoàn toàn hoặc một phần qua:",
+   "options": [
+    "Giảm thông khí phế nang",
+    "Giảm khả năng trao đổi ion giữa nội và ngoại bào của H⁺ với Na⁺, K⁺",
+    "Tăng bài tiết H⁺ qua thận",
+    "Giảm tái hấp thu HCO₃⁻ qua thận"
+   ],
+   "answer": "C",
+   "sources": [
+    "II.29"
+   ],
+   "refs": [
+    "dai-thao-duong/bien-chung"
+   ],
+   "explain": "Nhiễm toan keton được bù bằng tăng thông khí, tăng trao đổi ion và thận tăng thải H⁺, tăng tái hấp thu HCO₃⁻. Ba phương án còn lại đều ngược chiều.",
+   "tip": "Đang thừa acid thì chọn ý nào làm MẤT acid."
+  },
+  {
+   "id": "kiem-toan-11",
+   "topic": "kiem-toan",
+   "text": "Bệnh lý nào sau đây có thể gây nhiễm kiềm chuyển hóa:",
+   "options": [
+    "Đái tháo nhạt",
+    "Đái tháo đường",
+    "Cường giáp trong Basedow",
+    "Hội chứng tăng aldosteron nguyên phát"
+   ],
+   "answer": "D",
+   "sources": [
+    "II.30"
+   ],
+   "refs": [
+    "tang-huyet-ap/thu-phat"
+   ],
+   "explain": "Aldosteron giữ Na⁺, thải K⁺ và H⁺ → nhiễm kiềm chuyển hóa kèm hạ kali máu (hội chứng Conn). Đái tháo đường thì gây nhiễm toan keton.",
+   "tip": "Aldosteron giữ Na⁺, đuổi K⁺ và H⁺ → kiềm."
+  },
+  {
+   "id": "kiem-toan-12",
+   "topic": "kiem-toan",
+   "text": "Nhiễm toan hô hấp:",
+   "options": [
+    "Thường gặp trong tăng thông khí phổi do kích thích trung tâm hô hấp",
+    "HCO₃⁻ máu tăng",
+    "pH máu tăng",
+    "BE giảm"
+   ],
+   "answer": "B",
+   "sources": [
+    "II.31"
+   ],
+   "refs": [
+    "viem-phe-quan-man/bien-chung"
+   ],
+   "explain": "Toan hô hấp do giảm thông khí, ứ CO₂, pH máu giảm. Thận bù bằng cách tăng tái hấp thu nên HCO₃⁻ máu tăng (rõ nhất ở thể mạn).",
+   "tip": "pCO₂ tăng thì thận kéo HCO₃⁻ tăng theo để bù."
+  },
+  {
+   "id": "kiem-toan-13",
+   "topic": "kiem-toan",
+   "text": "Tăng dự trữ kiềm gặp sớm và nặng trong",
+   "options": [
+    "Ngạt do tắc cấp tính đường dẫn khí",
+    "Xơ phổi",
+    "Chướng phế nang",
+    "Nôn trong tắc môn vị"
+   ],
+   "answer": "A",
+   "sources": [
+    "142.26",
+    "219.10",
+    "364.45"
+   ],
+   "refs": [
+    "loet-da-day-ta-trang/bien-chung"
+   ],
+   "explain": "Dự trữ kiềm là lượng bicarbonat trong máu: tăng khi ứ CO₂ (thận giữ HCO₃⁻ để bù) hoặc khi mất nhiều acid (nôn).",
+   "tip": "Thi theo đề: ngạt cấp. Đúng sinh lý: nôn mất HCl → dư kiềm.",
+   "note": {
+    "kind": "doubt",
+    "body": "Cả 3 đề đều chọn **\"Ngạt do tắc cấp tính đường dẫn khí\"**. Về sinh lý, ngạt cấp làm bicarbonat chỉ tăng nhẹ vì thận chưa kịp bù; **nôn trong tắc môn vị** (mất HCl) mới gây tăng dự trữ kiềm sớm và nặng."
+   }
+  },
+  {
+   "id": "kiem-toan-14",
+   "topic": "kiem-toan",
+   "text": "Hệ đệm giữ vai trò quan trọng nhất trong các hệ đệm",
+   "options": [
+    "NaH₂PO₄/Na₂HPO₄",
+    "H₂CO₃/NaHCO₃",
+    "H₂CO₃/KHCO₃",
+    "HHbO₂/KHbO₂"
+   ],
+   "answer": "B",
+   "sources": [
+    "142.53",
+    "219.34"
+   ],
+   "refs": [],
+   "explain": "Hệ bicarbonat có dung lượng lớn ở ngoại bào và cả hai thành phần đều điều chỉnh được: H₂CO₃ (CO₂) qua phổi, NaHCO₃ qua thận.",
+   "tip": "Hệ bicarbonat có 'hai cửa': phổi lo CO₂, thận lo HCO₃⁻."
+  },
+  {
+   "id": "kiem-toan-15",
+   "topic": "kiem-toan",
+   "text": "Nhiễm acid trong ỉa chảy chủ yếu do",
+   "options": [
+    "Mất nước",
+    "Mất muối kiềm",
+    "Tăng tạo acid do rối loạn chuyển hóa",
+    "Thận kém đào thải acid"
+   ],
+   "answer": "B",
+   "sources": [
+    "142.59",
+    "219.58",
+    "364.57"
+   ],
+   "refs": [
+    "ngo-doc-thuc-an/trieu-chung"
+   ],
+   "explain": "Dịch ruột, dịch tụy, dịch mật giàu NaHCO₃. Ỉa chảy mất nhiều muối kiềm → nhiễm toan chuyển hóa.",
+   "tip": "Nôn mất ACID → kiềm. Ỉa chảy mất KIỀM → toan."
+  },
+  {
+   "id": "than-nhiet-sot-01",
+   "topic": "than-nhiet-sot",
+   "text": "Sự sản sinh nhiệt chịu ảnh hưởng của:",
+   "options": [
+    "Hormon tuyến giáp thyroxin",
+    "Nhiệt độ, chuyển hóa cơ bản",
+    "Hệ giao cảm",
+    "Tất cả đều đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.41"
+   ],
+   "refs": [
+    "basedow/trieu-chung"
+   ],
+   "explain": "Sinh nhiệt phụ thuộc chuyển hóa cơ bản, hormon giáp, giao cảm (catecholamin), nhiệt độ cơ thể và co cơ.",
+   "tip": "Bốn nguồn sinh nhiệt: chuyển hóa, hormon giáp, giao cảm, co cơ."
+  },
+  {
+   "id": "than-nhiet-sot-02",
+   "topic": "than-nhiet-sot",
+   "text": "Sự sản sinh nhiệt chịu ảnh hưởng của các yếu tố sau, ngoại trừ:",
+   "options": [
+    "Hormon tuyến giáp thyroxin",
+    "Nhiệt độ, chuyển hóa cơ bản",
+    "Hệ giao cảm",
+    "Truyền nhiệt"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.42"
+   ],
+   "refs": [],
+   "explain": "Truyền nhiệt là một cách THẢI nhiệt, không phải sinh nhiệt.",
+   "tip": "'Truyền' nhiệt là đưa nhiệt ĐI → thải nhiệt."
+  },
+  {
+   "id": "than-nhiet-sot-03",
+   "topic": "than-nhiet-sot",
+   "text": "Sự thải nhiệt:",
+   "options": [
+    "Bằng đường mồ hôi là quan trọng nhất trong môi trường lạnh",
+    "Bằng khuếch tán là quan trọng nhất trong môi trường nóng",
+    "Luôn cân bằng với sự sản nhiệt trong trường hợp bình thường",
+    "Thải nhiệt tăng luôn luôn là hậu quả của sản nhiệt tăng"
+   ],
+   "answer": "C",
+   "sources": [
+    "I.43"
+   ],
+   "refs": [],
+   "explain": "Thân nhiệt hằng định vì sinh nhiệt = thải nhiệt. Mồ hôi quan trọng nhất khi trời nóng; khuếch tán nhiệt quan trọng khi trời mát.",
+   "tip": "Sinh nhiệt = thải nhiệt → thân nhiệt đứng yên."
+  },
+  {
+   "id": "than-nhiet-sot-04",
+   "topic": "than-nhiet-sot",
+   "text": "Yếu tố nào sau đây là yếu tố gây sốt nội sinh:",
+   "options": [
+    "Vi khuẩn, virus, vi nấm",
+    "Phức hợp kháng nguyên – kháng thể",
+    "Một số thuốc",
+    "Interleukin 1"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.44"
+   ],
+   "refs": [
+    "hc-sot/nhan-dinh"
+   ],
+   "explain": "Chất gây sốt nội sinh do chính tế bào cơ thể tạo ra, tiêu biểu là interleukin 1 (cùng IL-6, TNF). Vi khuẩn, virus, phức hợp miễn dịch, thuốc là yếu tố kích thích tế bào tạo ra chúng.",
+   "tip": "NỘI sinh = cơ thể tự tạo ra (IL-1). Vi khuẩn, virus là NGOẠI sinh."
+  },
+  {
+   "id": "than-nhiet-sot-05",
+   "topic": "than-nhiet-sot",
+   "text": "Chất gây sốt nội sinh có nguồn gốc chủ yếu từ:",
+   "options": [
+    "Bạch cầu hạt trung tính",
+    "Đại thực bào",
+    "Bạch cầu hạt ái kiềm",
+    "Bạch cầu hạt ái toan, tế bào lympho"
+   ],
+   "answer": "B",
+   "sources": [
+    "I.45"
+   ],
+   "refs": [],
+   "explain": "Đại thực bào (và bạch cầu đơn nhân) là nguồn chính tiết IL-1, IL-6, TNF.",
+   "tip": "Đại thực bào 'ăn' vi khuẩn rồi tiết IL-1."
+  },
+  {
+   "id": "than-nhiet-sot-06",
+   "topic": "than-nhiet-sot",
+   "text": "Biểu hiện của sốt còn đang tăng là:",
+   "options": [
+    "Co mạch ngoại vi",
+    "Tăng bài tiết mồ hôi",
+    "Hô hấp tăng",
+    "Da bừng đỏ, tiểu nhiều"
+   ],
+   "answer": "A",
+   "sources": [
+    "I.46"
+   ],
+   "refs": [
+    "hc-sot/nhan-dinh"
+   ],
+   "explain": "Sốt đang tăng: sinh nhiệt tăng, thải nhiệt giảm → co mạch da, da tái lạnh, rét run. Da đỏ, thở nhanh thuộc giai đoạn sốt cao; vã mồ hôi, tiểu nhiều thuộc giai đoạn sốt lui.",
+   "tip": "TĂNG: co mạch, rét run. CAO: da đỏ, thở nhanh. LUI: vã mồ hôi."
+  },
+  {
+   "id": "than-nhiet-sot-07",
+   "topic": "than-nhiet-sot",
+   "text": "Chuyển hóa protein trong sốt có thể tăng 30%, chủ yếu là tăng quá trình",
+   "options": [
+    "Đồng hóa",
+    "Dị hóa",
+    "Làm cho cân bằng nitơ âm tính",
+    "B và C đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "II.14"
+   ],
+   "refs": [
+    "hc-sot/roi-loan-chuc-nang"
+   ],
+   "explain": "Sốt cao kéo dài làm tăng dị hóa protein → cân bằng nitơ âm tính, người bệnh sút cân, teo cơ.",
+   "tip": "Sốt 'đốt' đạm: dị hóa tăng, nitơ âm."
+  },
+  {
+   "id": "than-nhiet-sot-08",
+   "topic": "than-nhiet-sot",
+   "text": "Trong sốt khi thân nhiệt tăng 1°C thì nhịp tim tăng 10 nhịp, cơ chế do",
+   "options": [
+    "Hưng phấn hệ giao cảm",
+    "Hưng phấn hệ phó giao cảm",
+    "Do nhu cầu oxy tăng 5 – 10%",
+    "A và C đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "II.15"
+   ],
+   "refs": [
+    "hc-sot/roi-loan-chuc-nang"
+   ],
+   "explain": "Thân nhiệt tăng 1°C thì nhịp tim tăng khoảng 10 nhịp, do giao cảm hưng phấn và nhu cầu oxy tăng.",
+   "tip": "Nhớ con số: 1°C = 10 nhịp."
+  },
+  {
+   "id": "than-nhiet-sot-09",
+   "topic": "than-nhiet-sot",
+   "text": "Sốt làm",
+   "options": [
+    "Tăng sức đề kháng",
+    "Giảm sức đề kháng",
+    "Do các tác động của nó lên hệ miễn dịch",
+    "A và C đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "II.16"
+   ],
+   "refs": [],
+   "explain": "Sốt vừa phải làm tăng thực bào, tăng tạo kháng thể và interferon nên tăng sức đề kháng.",
+   "tip": "Sốt vừa phải là 'đồng minh' của miễn dịch."
+  },
+  {
+   "id": "than-nhiet-sot-10",
+   "topic": "than-nhiet-sot",
+   "text": "Đặc điểm trong nhiễm nóng:",
+   "options": [
+    "Trung tâm điều nhiệt không bị rối loạn",
+    "Trung tâm điều nhiệt bị rối loạn tương tự như sốt",
+    "Thân nhiệt không vượt quá 41 – 42°C",
+    "Tất cả đều sai"
+   ],
+   "answer": "A",
+   "sources": [
+    "II.17"
+   ],
+   "refs": [],
+   "explain": "Nhiễm nóng do môi trường quá nóng hoặc thải nhiệt kém; trung tâm điều nhiệt vẫn bình thường, khác với sốt. Vì vậy phải làm mát, thuốc hạ sốt không có tác dụng.",
+   "tip": "Sốt: 'bộ điều nhiệt' bị chỉnh cao lên. Nhiễm nóng: bộ điều nhiệt vẫn tốt."
+  },
+  {
+   "id": "than-nhiet-sot-11",
+   "topic": "than-nhiet-sot",
+   "text": "Giảm thân nhiệt do sản xuất nhiệt không đủ gặp trong trường hợp",
+   "options": [
+    "Giảm chuyển hóa, rối loạn điều nhiệt, một số thuốc",
+    "Tiếp xúc lạnh",
+    "Yếu tố làm dễ như thiếu áo ấm, nhà cửa thô sơ",
+    "Tất cả đều đúng"
+   ],
+   "answer": "A",
+   "sources": [
+    "II.18"
+   ],
+   "refs": [],
+   "explain": "Câu hỏi về SẢN XUẤT nhiệt không đủ: giảm chuyển hóa, rối loạn điều nhiệt, thuốc. Tiếp xúc lạnh, thiếu áo ấm là do mất nhiệt quá nhiều.",
+   "tip": "Đọc kỹ: SẢN XUẤT không đủ khác với MẤT quá nhiều."
+  },
+  {
+   "id": "than-nhiet-sot-12",
+   "topic": "than-nhiet-sot",
+   "text": "Khi giảm thân nhiệt",
+   "options": [
+    "Sẽ làm giảm các hoạt động sống của cơ thể",
+    "Nhu cầu tiêu thụ oxy giảm",
+    "Có thể ứng dụng làm giảm thân nhiệt nhân tạo trong một số trường hợp đại phẫu",
+    "Tất cả đều đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "II.19"
+   ],
+   "refs": [],
+   "explain": "Hạ thân nhiệt làm giảm chuyển hóa, giảm tiêu thụ oxy, nên được ứng dụng (hạ thân nhiệt nhân tạo) trong mổ tim, mổ não.",
+   "tip": "Lạnh → chuyển hóa chậm → cần ít oxy."
+  },
+  {
+   "id": "than-nhiet-sot-13",
+   "topic": "than-nhiet-sot",
+   "text": "Dấu hiệu của sốt còn đang tăng là",
+   "options": [
+    "Co mạch ngoại vi",
+    "Giãn mạch ngoại vi",
+    "Can thiệp thuốc hạ nhiệt vào giai đoạn này là tốt nhất",
+    "Tất cả đều sai"
+   ],
+   "answer": "A",
+   "sources": [
+    "II.20"
+   ],
+   "refs": [
+    "hc-sot/nhan-dinh"
+   ],
+   "explain": "Sốt đang tăng: co mạch ngoại vi, da tái, rét run. Dùng thuốc hạ nhiệt lúc này ít tác dụng vì điểm điều nhiệt đang bị đẩy lên.",
+   "tip": "Đang tăng = co mạch = da tái, rét run."
+  },
+  {
+   "id": "than-nhiet-sot-14",
+   "topic": "than-nhiet-sot",
+   "text": "Tác dụng tích cực và lớn nhất của sốt",
+   "options": [
+    "Tăng sản xuất kháng thể",
+    "Tăng sản xuất bổ thể",
+    "Hạn chế sự nhân lên của virus",
+    "Tăng số lượng và chức năng thực bào của bạch cầu"
+   ],
+   "answer": "D",
+   "sources": [
+    "142.34",
+    "219.11"
+   ],
+   "refs": [],
+   "explain": "Sốt vừa làm bạch cầu tăng số lượng, tăng di chuyển và thực bào. Các tác dụng khác có nhưng không lớn bằng.",
+   "tip": "Sốt 'tiếp sức' cho bạch cầu thực bào."
+  },
+  {
+   "id": "than-nhiet-sot-15",
+   "topic": "than-nhiet-sot",
+   "text": "Trước một bệnh nhân bị sốt, người thầy thuốc cần và nên làm gì",
+   "options": [
+    "Hạ nhiệt ngay",
+    "Cứ để sốt diễn biến tự nhiên",
+    "Theo dõi chặt chẽ sự thay đổi nhiệt độ",
+    "Tôn trọng cơn sốt, theo dõi, can thiệp khi sốt cao, biến chứng"
+   ],
+   "answer": "D",
+   "sources": [
+    "219.16",
+    "364.38"
+   ],
+   "refs": [
+    "hc-sot/ket-luan"
+   ],
+   "explain": "Sốt là phản ứng bảo vệ nên không vội hạ nhiệt; theo dõi, tìm nguyên nhân và can thiệp khi sốt cao hoặc có biến chứng (co giật, mất nước).",
+   "tip": "Ba bước: tôn trọng – theo dõi – can thiệp khi cần."
+  },
+  {
+   "id": "viem-01",
+   "topic": "viem",
+   "text": "Biểu hiện sớm nhất của phản ứng tuần hoàn trong viêm:",
+   "options": [
+    "Xung huyết động mạch",
+    "Xung huyết tĩnh mạch",
+    "Ứ máu",
+    "Co mạch chớp nhoáng"
+   ],
+   "answer": "D",
+   "sources": [
+    "II.1"
+   ],
+   "refs": [],
+   "explain": "Trình tự: co mạch chớp nhoáng → xung huyết động mạch → xung huyết tĩnh mạch → ứ máu.",
+   "tip": "Co mạch chỉ chớp nhoáng nhưng đến TRƯỚC TIÊN."
+  },
+  {
+   "id": "viem-02",
+   "topic": "viem",
+   "text": "Trong giai đoạn xung huyết động mạch của viêm:",
+   "options": [
+    "Giảm lưu lượng tuần hoàn tại chỗ",
+    "Giảm nhu cầu năng lượng",
+    "Bạch cầu tới ổ viêm nhiều",
+    "Chưa phóng thích histamin, bradykinin"
+   ],
+   "answer": "C",
+   "sources": [
+    "II.2"
+   ],
+   "refs": [],
+   "explain": "Tiểu động mạch giãn, máu đến nhiều, mang theo bạch cầu và oxy. Lưu lượng tại chỗ và nhu cầu năng lượng đều tăng; histamin, bradykinin đã được phóng thích.",
+   "tip": "ĐỘNG mạch: máu đến nhiều → đỏ, nóng, đông bạch cầu."
+  },
+  {
+   "id": "viem-03",
+   "topic": "viem",
+   "text": "Trong giai đoạn xung huyết tĩnh mạch của viêm:",
+   "options": [
+    "Tăng tốc độ tuần hoàn tại chỗ",
+    "Tiếp tục tăng nhiệt độ tại ổ viêm",
+    "Các mao tĩnh mạch co lại",
+    "Tồn tại các chất gây đau như prostaglandin, serotonin"
+   ],
+   "answer": "D",
+   "sources": [
+    "II.3"
+   ],
+   "refs": [],
+   "explain": "Mao tĩnh mạch giãn rộng, máu chảy chậm, ổ viêm bớt nóng, tím sẫm; còn đau âm ỉ do các chất gây đau như prostaglandin, serotonin.",
+   "tip": "TĨNH mạch: máu chảy chậm → tím, bớt nóng, đau âm ỉ."
+  },
+  {
+   "id": "viem-04",
+   "topic": "viem",
+   "text": "Chất nào sau đây gây hóa hướng động bạch cầu:",
+   "options": [
+    "Leukotrien B4",
+    "Histamin",
+    "Bradykinin",
+    "Prostaglandin"
+   ],
+   "answer": "A",
+   "sources": [
+    "II.4"
+   ],
+   "refs": [],
+   "explain": "Chất hóa hướng động chính: leukotrien B4, C5a, interleukin 8, sản phẩm của vi khuẩn. Histamin, bradykinin, prostaglandin chủ yếu gây giãn mạch, tăng thấm, đau.",
+   "tip": "LTB4, C5a, IL-8: bộ ba 'gọi' bạch cầu tới."
+  },
+  {
+   "id": "viem-05",
+   "topic": "viem",
+   "text": "Trong cơ chế hình thành dịch rỉ viêm, yếu tố nào sau đây là quan trọng nhất:",
+   "options": [
+    "Tăng áp lực thủy tĩnh",
+    "Tăng áp lực thẩm thấu",
+    "Tăng tính thấm thành mạch",
+    "Tăng áp lực keo tại ổ viêm, ứ tắc bạch mạch"
+   ],
+   "answer": "C",
+   "sources": [
+    "II.5"
+   ],
+   "refs": [],
+   "explain": "Nhiều cơ chế cùng tham gia, nhưng tăng tính thấm thành mạch quan trọng nhất vì làm protein thoát ra, tạo thành dịch tiết.",
+   "tip": "Hỏi dịch rỉ viêm → nghĩ ngay 'tăng tính thấm'."
+  },
+  {
+   "id": "viem-06",
+   "topic": "viem",
+   "text": "Trong thành phần dịch rỉ viêm, chất nào sau đây gây hủy hoại tổ chức:",
+   "options": [
+    "Pyrexin, fibrinogen",
+    "Serotonin",
+    "Bradykinin",
+    "Necrosin"
+   ],
+   "answer": "D",
+   "sources": [
+    "II.6"
+   ],
+   "refs": [],
+   "explain": "Nhớ theo tên: necrosin → hoại tử (necrosis); pyrexin → sốt (pyrexia).",
+   "tip": "Tiền tố nói lên việc làm: necro- là chết, pyr- là lửa."
+  },
+  {
+   "id": "viem-07",
+   "topic": "viem",
+   "text": "Trong thành phần dịch rỉ viêm, pyrexin là chất:",
+   "options": [
+    "Gây tăng thấm mạch",
+    "Gây hóa hướng động bạch cầu",
+    "Gây hoạt hóa bổ thể",
+    "Gây tăng thân nhiệt"
+   ],
+   "answer": "D",
+   "sources": [
+    "II.7"
+   ],
+   "refs": [
+    "hc-sot/nhan-dinh"
+   ],
+   "explain": "Pyrexin (pyrexia = sốt) làm tăng thân nhiệt; necrosin mới là chất hủy hoại tổ chức.",
+   "tip": "Pyr- = lửa → nóng sốt."
+  },
+  {
+   "id": "viem-08",
+   "topic": "viem",
+   "text": "Dịch rỉ viêm:",
+   "options": [
+    "Là loại dịch thấm",
+    "Có nồng độ protein cao hơn dịch gian bào",
+    "Có ít hồng cầu, bạch cầu",
+    "Có nồng độ fibrinogen thấp hơn dịch gian bào"
+   ],
+   "answer": "B",
+   "sources": [
+    "II.8"
+   ],
+   "refs": [
+    "hc-mang-phoi/nguyen-nhan-tran-dich"
+   ],
+   "explain": "Dịch rỉ viêm là dịch tiết: giàu protein, fibrinogen, nhiều hồng cầu, bạch cầu hơn dịch gian bào.",
+   "tip": "Dịch viêm 'đặc': nhiều đạm, nhiều tế bào."
+  },
+  {
+   "id": "viem-09",
+   "topic": "viem",
+   "text": "Dịch rỉ viêm:",
+   "options": [
+    "Là loại dịch thấm",
+    "Có nồng độ protein thấp",
+    "Có nồng độ fibrin thấp",
+    "Là loại dịch tiết"
+   ],
+   "answer": "D",
+   "sources": [
+    "II.9"
+   ],
+   "refs": [
+    "hc-mang-phoi/nguyen-nhan-tran-dich",
+    "tran-khi-tran-dich-mang-phoi/choc-dich"
+   ],
+   "explain": "Dịch tiết giàu protein, fibrin và tế bào, do viêm. Dịch thấm nghèo protein, gặp trong suy tim, xơ gan, thận hư.",
+   "tip": "Viêm → dịch TIẾT. Ứ trệ, giảm áp lực keo → dịch THẤM."
+  },
+  {
+   "id": "viem-10",
+   "topic": "viem",
+   "text": "Chất nào sau đây có khả năng giúp bạch cầu bám dính vào thành mạch:",
+   "options": [
+    "Serotonin",
+    "C3a, C5a",
+    "Selectin",
+    "Interleukin 8, bradykinin"
+   ],
+   "answer": "C",
+   "sources": [
+    "II.10"
+   ],
+   "refs": [],
+   "explain": "Selectin giúp bạch cầu lăn dọc thành mạch, sau đó integrin giúp bám chắc rồi xuyên mạch.",
+   "tip": "Selectin 'lăn', integrin 'dính', rồi mới xuyên mạch."
+  },
+  {
+   "id": "viem-11",
+   "topic": "viem",
+   "text": "Cơ chế gây đau trong viêm cấp là do:",
+   "options": [
+    "Giải phóng các chất hoạt mạch",
+    "Nhiễm acid trong ổ viêm",
+    "Tăng nồng độ ion trong ổ viêm",
+    "Xung huyết động mạch, ổ viêm nhiều oxy"
+   ],
+   "answer": "A",
+   "sources": [
+    "II.11"
+   ],
+   "refs": [],
+   "explain": "Các chất hoạt mạch (bradykinin, prostaglandin, serotonin…) kích thích đầu tận thần kinh; nhiễm acid, tăng ion và phù chèn ép làm đau thêm.",
+   "tip": "Đau trong viêm: nhớ bradykinin và prostaglandin."
+  },
+  {
+   "id": "viem-12",
+   "topic": "viem",
+   "text": "Viêm là một phản ứng",
+   "options": [
+    "Có tính quy luật của cơ thể",
+    "Không có tính quy luật, phụ thuộc từng cá thể",
+    "Chỉ có ở động vật có hệ thần kinh phát triển",
+    "A và C đúng"
+   ],
+   "answer": "D",
+   "sources": [
+    "II.12"
+   ],
+   "refs": [],
+   "explain": "Viêm diễn biến theo quy luật chung (tuần hoàn → tế bào → chuyển hóa → hàn gắn) và chỉ có ở động vật có hệ thần kinh phát triển.",
+   "tip": "Viêm có quy luật và cần có hệ thần kinh phát triển."
+  },
+  {
+   "id": "viem-13",
+   "topic": "viem",
+   "text": "Cơ chế chủ yếu tạo dịch viêm",
+   "options": [
+    "Giảm áp lực keo trong lòng mạch",
+    "Tăng tính thấm thành mạch",
+    "Tăng áp lực thủy tĩnh trong lòng mạch",
+    "Tăng áp lực thẩm thấu tại ổ viêm"
+   ],
+   "answer": "B",
+   "sources": [
+    "142.1"
+   ],
+   "refs": [],
+   "explain": "Tăng tính thấm thành mạch cho protein thoát ra ổ viêm, kéo nước theo: đó là cơ chế chủ yếu tạo dịch viêm.",
+   "tip": "Chữ khóa của dịch viêm là 'tính thấm'."
+  },
+  {
+   "id": "viem-14",
+   "topic": "viem",
+   "text": "Cơ chế chủ yếu nhất gây phù viêm trong giai đoạn đầu của xung huyết động mạch",
+   "options": [
+    "Giảm áp lực keo trong lòng mạch",
+    "Tăng áp lực thủy tĩnh trong lòng mạch",
+    "Tăng tính thấm thành mạch",
+    "Tăng áp lực thẩm thấu ở gian bào"
+   ],
+   "answer": "B",
+   "sources": [
+    "142.8",
+    "219.29",
+    "364.28"
+   ],
+   "refs": [],
+   "explain": "Chú ý chữ \"giai đoạn đầu\": động mạch giãn, máu dồn tới nhiều → tăng áp lực thủy tĩnh đẩy dịch ra. Về sau tăng tính thấm thành mạch mới là cơ chế chủ yếu.",
+   "tip": "Giai đoạn ĐẦU: thủy tĩnh. Về sau và nói chung: tính thấm."
+  },
+  {
+   "id": "viem-15",
+   "topic": "viem",
+   "text": "Điều kiện tốt nhất giúp bạch cầu trung tính thực bào",
+   "options": [
+    "Đủ kháng thể và các sản phẩm hoạt hóa của bổ thể",
+    "Đủ năng lượng",
+    "Độ toan của ổ viêm không tăng",
+    "Nhiệt độ ổ viêm ở mức thích hợp (38 – 39°C)"
+   ],
+   "answer": "A",
+   "sources": [
+    "142.16",
+    "364.49"
+   ],
+   "refs": [],
+   "explain": "Kháng thể và bổ thể (C3b) phủ lên vi khuẩn (opsonin hóa) giúp bạch cầu bắt giữ dễ nhất. Năng lượng, pH, nhiệt độ là điều kiện hỗ trợ.",
+   "tip": "Kháng thể + bổ thể như 'gia vị' rắc lên vi khuẩn cho bạch cầu dễ ăn."
+  },
+  {
+   "id": "viem-16",
+   "topic": "viem",
+   "text": "Yếu tố đóng vai trò chính làm tăng nhiệt độ tại ổ viêm",
+   "options": [
+    "Xung huyết động mạch",
+    "Máu ở ổ viêm nhiều oxy",
+    "Xuất hiện chất gây sốt nội sinh",
+    "Tăng oxy hóa tại ổ viêm"
+   ],
+   "answer": "D",
+   "sources": [
+    "142.43",
+    "219.45",
+    "364.44"
+   ],
+   "refs": [],
+   "explain": "Xung huyết động mạch mang nhiều oxy tới, chuyển hóa (oxy hóa) tại ổ viêm tăng mạnh và sinh nhiệt.",
+   "tip": "Nhiều oxy + đốt mạnh = nóng.",
+   "note": {
+    "kind": "info",
+    "body": "Nhiều sách hiện nay giải thích ổ viêm nóng chủ yếu do **xung huyết động mạch** đưa máu ấm tới. Thi theo bộ đề này thì chọn **tăng oxy hóa**."
+   }
+  },
+  {
+   "id": "viem-17",
+   "topic": "viem",
+   "text": "Yếu tố chính gây đau tại ổ viêm",
+   "options": [
+    "Tác nhân gây viêm kích thích",
+    "Các mediator có mặt tại ổ viêm kích thích",
+    "Độ toan tại ổ viêm",
+    "Phù nể chèn ép"
+   ],
+   "answer": "B",
+   "sources": [
+    "142.60",
+    "219.59",
+    "364.1"
+   ],
+   "refs": [],
+   "explain": "Các chất trung gian (mediator) như bradykinin, prostaglandin kích thích đầu tận thần kinh gây đau; độ toan và phù chèn ép làm đau thêm.",
+   "tip": "Mediator = chất trung gian = thủ phạm gây đau."
+  },
+  {
+   "id": "tuan-hoan-mau-01",
+   "topic": "tuan-hoan-mau",
+   "text": "Biểu hiện chính của suy tim phải",
+   "options": [
+    "Giảm rõ rệt lưu lượng máu thất phải",
+    "Gan to, đàn xếp",
+    "Phù ngoại biên",
+    "Tím tái môi và đầu ngón tay"
+   ],
+   "answer": "A",
+   "sources": [
+    "142.2",
+    "219.4",
+    "364.56"
+   ],
+   "refs": [
+    "suy-tim/suy-tim-phai"
+   ],
+   "explain": "Thất phải suy → lượng máu thất phải đẩy đi giảm → ứ máu ở đại tuần hoàn. Gan to đàn xếp, phù ngoại biên, tím là hậu quả và là dấu hiệu thấy trên lâm sàng.",
+   "tip": "Hỏi 'biểu hiện CHÍNH' của suy tim → chọn lưu lượng, cung lượng giảm."
+  },
+  {
+   "id": "tuan-hoan-mau-02",
+   "topic": "tuan-hoan-mau",
+   "text": "Thiếu máu ít liên quan đến thiếu sắt",
+   "options": [
+    "Viêm teo niêm mạc dạ dày",
+    "Suy tủy",
+    "Bệnh gan mạn tính",
+    "Đái huyết sắc tố"
+   ],
+   "answer": "B",
+   "sources": [
+    "142.6",
+    "219.60",
+    "364.46"
+   ],
+   "refs": [
+    "thieu-mau/tuy-xuong"
+   ],
+   "explain": "Suy tủy là thiếu máu do tủy không sinh được hồng cầu, sắt trong cơ thể không thiếu. Viêm teo dạ dày giảm hấp thu sắt, đái huyết sắc tố mất sắt qua nước tiểu.",
+   "tip": "Suy tủy: 'nhà máy' hỏng chứ không thiếu nguyên liệu."
+  },
+  {
+   "id": "tuan-hoan-mau-03",
+   "topic": "tuan-hoan-mau",
+   "text": "Biểu hiện chính của suy tim trái",
+   "options": [
+    "Giảm cung lượng thất trái",
+    "Giảm dung tích sống",
+    "Giảm huyết áp tối đa",
+    "Ứ trệ máu ở phổi"
+   ],
+   "answer": "A",
+   "sources": [
+    "142.11",
+    "364.54"
+   ],
+   "refs": [
+    "suy-tim/suy-tim-trai"
+   ],
+   "explain": "Thất trái suy → cung lượng thất trái giảm. Ứ máu ở phổi, giảm dung tích sống, giảm huyết áp tối đa đều là hậu quả.",
+   "tip": "Trái → cung lượng thất trái; phải → lưu lượng thất phải."
+  },
+  {
+   "id": "tuan-hoan-mau-04",
+   "topic": "tuan-hoan-mau",
+   "text": "Ngất",
+   "options": [
+    "Huyết áp giảm",
+    "Mất tri giác đột ngột, tuần hoàn não bị ngừng đột ngột",
+    "Không có dấu hiệu nào báo trước",
+    "Mất tri giác từ từ"
+   ],
+   "answer": "B",
+   "sources": [
+    "142.12",
+    "219.21",
+    "364.48"
+   ],
+   "refs": [
+    "trieu-chung-tim-mach/ngat"
+   ],
+   "explain": "Ngất là mất tri giác đột ngột, ngắn, do tuần hoàn não ngừng đột ngột. Mất tri giác từ từ, kéo dài là hôn mê.",
+   "tip": "Ngất: đột ngột, ngắn. Hôn mê: kéo dài."
+  },
+  {
+   "id": "tuan-hoan-mau-05",
+   "topic": "tuan-hoan-mau",
+   "text": "Nguyên nhân, cơ chế nhanh nhất đưa đến suy tim toàn bộ",
+   "options": [
+    "Thiếu vitamin B1 trầm trọng",
+    "Thiếu máu",
+    "Sốt cao, nhiễm khuẩn nặng",
+    "Nhịp nhanh kịch phát"
+   ],
+   "answer": "C",
+   "sources": [
+    "142.13",
+    "219.35",
+    "364.4"
+   ],
+   "refs": [
+    "suy-tim/suy-tim-toan-bo"
+   ],
+   "explain": "Sốt cao, nhiễm khuẩn nặng vừa bắt tim tăng công suất (tim nhanh, chuyển hóa tăng) vừa gây độc trực tiếp cho cơ tim, nên cả hai thất suy nhanh.",
+   "tip": "Nhiễm khuẩn nặng đánh tim hai đường: bắt làm nhiều và đầu độc cơ tim."
+  },
+  {
+   "id": "tuan-hoan-mau-06",
+   "topic": "tuan-hoan-mau",
+   "text": "Khi đánh giá mức độ thiếu máu nên kết hợp các thông số",
+   "options": [
+    "Số lượng hồng cầu và chỉ số nhiễm sắc",
+    "Hematocrit và nồng độ Hb trong máu",
+    "Số lượng hồng cầu và lượng sắt trong huyết thanh",
+    "Số lượng hồng cầu và hematocrit"
+   ],
+   "answer": "A",
+   "sources": [
+    "142.14",
+    "219.7",
+    "364.53"
+   ],
+   "refs": [
+    "thieu-mau/mau-ngoai-vi",
+    "thieu-mau/muc-do"
+   ],
+   "explain": "Số lượng hồng cầu cho biết thiếu nhiều hay ít; chỉ số nhiễm sắc cho biết mỗi hồng cầu có đủ Hb không.",
+   "tip": "Thực tế nặng hay nhẹ thì nhìn Hb. Riêng đề thi này chọn số lượng hồng cầu + chỉ số nhiễm sắc.",
+   "note": {
+    "kind": "doubt",
+    "body": "Hiện nay **mức độ** thiếu máu được đánh giá theo **nồng độ Hb** (WHO), kết hợp Hct. Chỉ số nhiễm sắc giúp phân loại (đẳng sắc, nhược sắc) hơn là đánh giá nặng nhẹ. Đáp án hợp lý hơn là **\"Hematocrit và nồng độ Hb trong máu\"**."
+   }
+  },
+  {
+   "id": "tuan-hoan-mau-07",
+   "topic": "tuan-hoan-mau",
+   "text": "Nguyên nhân gây sốc nặng và nhanh nhất",
+   "options": [
+    "Sốc chấn thương",
+    "Sốc phản vệ",
+    "Sốc nhiễm khuẩn",
+    "Sốc bỏng"
+   ],
+   "answer": "B",
+   "sources": [
+    "142.20",
+    "219.24",
+    "364.23"
+   ],
+   "refs": [
+    "soc-phan-ve/dai-cuong"
+   ],
+   "explain": "Sốc phản vệ xảy ra trong vài giây đến vài phút: giãn mạch ồ ạt, co thắt phế quản, phù thanh quản, có thể tử vong nhanh nếu không tiêm adrenalin ngay.",
+   "tip": "Phản vệ tính bằng phút → adrenalin ngay."
+  },
+  {
+   "id": "tuan-hoan-mau-08",
+   "topic": "tuan-hoan-mau",
+   "text": "Hậu quả của suy tim",
+   "options": [
+    "Thiếu oxy",
+    "Giảm cung lượng tâm thất",
+    "Ứ trệ máu ở đại tuần hoàn",
+    "Phù toàn thân"
+   ],
+   "answer": "B",
+   "sources": [
+    "142.22"
+   ],
+   "refs": [
+    "suy-tim/dai-cuong"
+   ],
+   "explain": "Tim suy thì cung lượng giảm trước tiên; thiếu oxy, ứ máu, phù là hậu quả kéo theo.",
+   "tip": "Tim là máy bơm: suy tim = bơm ra ít.",
+   "note": {
+    "kind": "info",
+    "body": "Đề in là \"suy đa tim\"; web hiểu là \"suy tim\"."
+   }
+  },
+  {
+   "id": "tuan-hoan-mau-09",
+   "topic": "tuan-hoan-mau",
+   "text": "Biểu hiện đặc trưng của trụy tim mạch mà người thầy thuốc cần tập trung giải quyết hồi phục cho người bệnh",
+   "options": [
+    "Khó thở",
+    "Huyết áp tối đa tụt xuống rất thấp",
+    "Rối loạn mạch",
+    "Mất tri giác"
+   ],
+   "answer": "B",
+   "sources": [
+    "142.29",
+    "219.52",
+    "364.30"
+   ],
+   "refs": [
+    "truy-tim-mach/trieu-chung"
+   ],
+   "explain": "Huyết áp tối đa tụt rất thấp làm não, tim, thận thiếu máu. Phải nâng huyết áp trước, các rối loạn khác sẽ cải thiện theo.",
+   "tip": "Trụy mạch = tụt huyết áp → lo huyết áp trước."
+  },
+  {
+   "id": "tuan-hoan-mau-10",
+   "topic": "tuan-hoan-mau",
+   "text": "Cơ chế chính làm da và niêm mạc nhợt nhạt xanh xao trong thiếu máu",
+   "options": [
+    "Cơ thể phân bố lại máu",
+    "Nồng độ HbO₂ trong máu thấp",
+    "Lượng Hb máu giảm",
+    "Số lượng hồng cầu giảm"
+   ],
+   "answer": "C",
+   "sources": [
+    "142.30",
+    "219.13",
+    "364.51"
+   ],
+   "refs": [
+    "thieu-mau/trieu-chung"
+   ],
+   "explain": "Màu hồng của da, niêm mạc là do Hb. Lượng Hb giảm → da, niêm mạc nhợt.",
+   "tip": "Hb cho máu màu đỏ: ít Hb thì nhợt."
+  },
+  {
+   "id": "tuan-hoan-mau-11",
+   "topic": "tuan-hoan-mau",
+   "text": "Cơ chế chủ yếu nhất gây tăng huyết áp nguyên phát",
+   "options": [
+    "Tăng sức co bóp của thất trái",
+    "Tăng áp lực đóng van động mạch chủ",
+    "Tăng sức cản ngoại vi",
+    "Tăng sản xuất renin"
+   ],
+   "answer": "C",
+   "sources": [
+    "142.38",
+    "219.14",
+    "364.43"
+   ],
+   "refs": [
+    "tang-huyet-ap/tien-phat"
+   ],
+   "explain": "Huyết áp = cung lượng tim × sức cản ngoại vi. Tăng huyết áp nguyên phát chủ yếu do co tiểu động mạch làm tăng sức cản ngoại vi.",
+   "tip": "Huyết áp = cung lượng × sức cản; nguyên phát là do SỨC CẢN."
+  },
+  {
+   "id": "tuan-hoan-mau-12",
+   "topic": "tuan-hoan-mau",
+   "text": "Biểu hiện lâm sàng sớm và dễ thấy nhất của suy tim trái",
+   "options": [
+    "Hen tim",
+    "Ứ trệ máu ở phổi",
+    "Khó thở",
+    "Giảm huyết áp động mạch"
+   ],
+   "answer": "C",
+   "sources": [
+    "142.42",
+    "219.41",
+    "364.25"
+   ],
+   "refs": [
+    "suy-tim/suy-tim-trai",
+    "trieu-chung-tim-mach/kho-tho"
+   ],
+   "explain": "Ứ máu ở phổi làm khó thở, lúc đầu khi gắng sức, sau cả khi nằm: triệu chứng người bệnh nhận thấy sớm nhất. Hen tim là biểu hiện nặng, đến sau.",
+   "tip": "TRÁI ứ ở phổi → khó thở. PHẢI ứ ở ngoại biên → phù, gan to."
+  },
+  {
+   "id": "ho-hap-01",
+   "topic": "ho-hap",
+   "text": "Trung tâm hô hấp rất nhạy cảm với",
+   "options": [
+    "Nồng độ CO₂ trong máu động mạch",
+    "Nồng độ O₂ trong máu tĩnh mạch",
+    "Khi nồng độ O₂ trong máu tĩnh mạch tăng thì hô hấp tăng và ngược lại",
+    "Nồng độ CO₂ trong máu động mạch, khi CO₂ tăng thì hô hấp tăng và ngược lại"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.35"
+   ],
+   "refs": [],
+   "explain": "CO₂ trong máu động mạch là chất điều hòa hô hấp chính: CO₂ tăng → trung tâm hô hấp bị kích thích → thở nhanh sâu để thải CO₂, và ngược lại.",
+   "tip": "'Người lái' nhịp thở là CO₂ máu động mạch."
+  },
+  {
+   "id": "ho-hap-02",
+   "topic": "ho-hap",
+   "text": "Dấu hiệu điển hình nhất nói lên rối loạn hô hấp khi lên cao",
+   "options": [
+    "pO₂ ở phế nang giảm",
+    "pCO₂ ở phế nang giảm",
+    "pO₂ trong máu giảm",
+    "pO₂ và pCO₂ trong máu đều giảm"
+   ],
+   "answer": "D",
+   "sources": [
+    "142.18",
+    "219.2",
+    "364.22"
+   ],
+   "refs": [],
+   "explain": "Lên cao không khí loãng → pO₂ giảm → thở nhanh để bù → thải nhiều CO₂ → pCO₂ cũng giảm.",
+   "tip": "Lên cao: O₂ giảm vì không khí loãng, CO₂ giảm vì thở nhanh."
+  },
+  {
+   "id": "ho-hap-03",
+   "topic": "ho-hap",
+   "text": "Dấu hiệu quan trọng nhất cho biết đường hô hấp bị cản trở",
+   "options": [
+    "Giảm dung tích sống",
+    "Giảm VEMS (FEV1)",
+    "Khó thở vào",
+    "Khó thở ra"
+   ],
+   "answer": "B",
+   "sources": [
+    "142.19",
+    "364.34"
+   ],
+   "refs": [
+    "hen-phe-quan/can-lam-sang",
+    "viem-phe-quan-man/can-lam-sang"
+   ],
+   "explain": "VEMS (FEV1) là thể tích thở ra trong giây đầu, giảm khi đường thở hẹp (hen, COPD). Giảm dung tích sống gặp trong hội chứng hạn chế.",
+   "tip": "VEMS (FEV1) → tắc nghẽn. Dung tích sống → hạn chế."
+  },
+  {
+   "id": "ho-hap-04",
+   "topic": "ho-hap",
+   "text": "Thăm dò bằng phế dung kế để đánh giá chức năng hô hấp chỉ nên tiến hành cho bệnh",
+   "options": [
+    "Bệnh phổi tắc nghẽn mạn tính",
+    "Tràn dịch màng phổi",
+    "Viêm phổi cấp",
+    "Suy hô hấp cấp"
+   ],
+   "answer": "A",
+   "sources": [
+    "142.56",
+    "219.43",
+    "364.42"
+   ],
+   "refs": [
+    "viem-phe-quan-man/can-lam-sang"
+   ],
+   "explain": "Đo phế dung cần người bệnh gắng sức thở và hợp tác, nên làm ở bệnh mạn, ổn định. Viêm phổi cấp, suy hô hấp cấp, tràn dịch không nên gắng sức.",
+   "tip": "Đo phế dung phải thổi hết sức → chỉ làm khi bệnh ổn định."
+  },
+  {
+   "id": "ho-hap-05",
+   "topic": "ho-hap",
+   "text": "Tím tái (xanh tím) xuất hiện thường xuyên nhất khi",
+   "options": [
+    "Bệnh phổi mạn tính",
+    "Ứ trệ tuần hoàn",
+    "Thông liên thất, thông động tĩnh mạch",
+    "Các trường hợp gây kém đào thải CO₂"
+   ],
+   "answer": "D",
+   "sources": [
+    "142.57",
+    "219.25",
+    "364.15"
+   ],
+   "refs": [
+    "trieu-chung-tim-mach/tim"
+   ],
+   "explain": "Theo đề: thông khí kém, CO₂ không thải được thì oxy cũng không vào đủ, Hb khử tăng → tím.",
+   "tip": "Thi theo đề: kém đào thải CO₂. Bản chất: Hb khử > 5 g/100 ml.",
+   "note": {
+    "kind": "info",
+    "body": "Tím là do **hemoglobin khử > 5 g/100 ml** máu mao mạch, tức do thiếu oxy, không phải do CO₂. Đề dùng \"kém đào thải CO₂\" để chỉ chung nhóm giảm thông khí."
+   }
+  },
+  {
+   "id": "ho-hap-06",
+   "topic": "ho-hap",
+   "text": "Trường hợp gây rối loạn hô hấp nặng nhất trong chấn thương",
+   "options": [
+    "Chấn thương gãy xương sườn",
+    "Chấn thương lồng ngực nở",
+    "Chấn thương lồng ngực kín",
+    "Chấn thương lồng ngực có van"
+   ],
+   "answer": "D",
+   "sources": [
+    "219.1",
+    "364.20"
+   ],
+   "refs": [
+    "tran-khi-tran-dich-mang-phoi/tran-khi-dai-cuong"
+   ],
+   "explain": "Vết thương có van: khí vào khoang màng phổi mà không ra được, áp lực tăng dần, ép phổi, đẩy lệch trung thất và chèn tim. Phải giải áp ngay.",
+   "tip": "Van một chiều: khí vào được, không ra được → ép phổi, ép tim."
+  },
+  {
+   "id": "ho-hap-07",
+   "topic": "ho-hap",
+   "text": "Chỉ số ít thay đổi nhất khi lên cao",
+   "options": [
+    "pH máu",
+    "Tần số thở",
+    "pO₂ máu",
+    "pCO₂ máu"
+   ],
+   "answer": "A",
+   "sources": [
+    "219.50"
+   ],
+   "refs": [],
+   "explain": "Lên cao: pO₂, pCO₂ giảm và nhịp thở tăng rõ; pH ít thay đổi nhất nhờ hệ đệm và thận bù.",
+   "tip": "pH được cơ thể 'canh giữ' kỹ nhất nên ít thay đổi nhất."
+  },
+  {
+   "id": "tieu-hoa-gan-mat-01",
+   "topic": "tieu-hoa-gan-mat",
+   "text": "Biểu hiện nào sau đây không do cơ chế tăng co bóp dạ dày gây ra:",
+   "options": [
+    "Thành dạ dày co mạnh áp sát vào nhau",
+    "Tăng áp lực trong lòng dạ dày",
+    "Lưu thông thức ăn bị chậm",
+    "Trào ngược khí và dịch lên thực quản"
+   ],
+   "answer": "C",
+   "sources": [
+    "I.47",
+    "II.13"
+   ],
+   "refs": [
+    "loet-da-day-ta-trang/trieu-chung"
+   ],
+   "explain": "Câu hỏi tìm ý KHÔNG phải. Tăng co bóp đẩy thức ăn qua nhanh, gây đau, ợ, nôn. Thức ăn qua chậm là do giảm co bóp.",
+   "tip": "TĂNG co bóp → thức ăn đi NHANH."
+  },
+  {
+   "id": "tieu-hoa-gan-mat-02",
+   "topic": "tieu-hoa-gan-mat",
+   "text": "Biểu hiện nào sau đây không do cơ chế giảm co bóp dạ dày gây ra:",
+   "options": [
+    "Giảm trương lực, giảm nhu động",
+    "Dạ dày sa xuống đường xương chậu",
+    "Trào ngược khí và dịch lên thực quản",
+    "Cảm giác nặng bụng, ăn không tiêu"
+   ],
+   "answer": "C",
+   "sources": [
+    "I.48"
+   ],
+   "refs": [],
+   "explain": "Câu hỏi tìm ý KHÔNG phải. Trào ngược là do tăng co bóp làm tăng áp lực trong dạ dày. Giảm co bóp gây sa dạ dày, nặng bụng, ăn không tiêu.",
+   "tip": "Trào ngược cần lực đẩy → do TĂNG co bóp."
+  },
+  {
+   "id": "tieu-hoa-gan-mat-03",
+   "topic": "tieu-hoa-gan-mat",
+   "text": "Quan niệm nào sau đây không phù hợp:",
+   "options": [
+    "Loét dạ dày – tá tràng là một bệnh cục bộ, thường gặp",
+    "Loét dạ dày – tá tràng là một bệnh toàn thể, thường gặp",
+    "Loét dạ dày – tá tràng là một bệnh có tính chất mạn",
+    "Loét dạ dày – tá tràng gặp ở mọi giới"
+   ],
+   "answer": "A",
+   "sources": [
+    "I.49"
+   ],
+   "refs": [
+    "loet-da-day-ta-trang/khai-niem"
+   ],
+   "explain": "Câu hỏi tìm ý KHÔNG phù hợp. Loét dạ dày – tá tràng là bệnh toàn thân có biểu hiện tại chỗ (thần kinh, nội tiết, vi khuẩn, di truyền cùng tham gia), mạn tính, gặp ở mọi giới.",
+   "tip": "Loét là bệnh TOÀN THÂN biểu hiện tại chỗ; thấy chữ 'cục bộ' là sai."
+  },
+  {
+   "id": "tieu-hoa-gan-mat-04",
+   "topic": "tieu-hoa-gan-mat",
+   "text": "Cân bằng trong sự bài tiết dịch vị là cân bằng giữa 2 nhóm chất:",
+   "options": [
+    "Pepsin và HCl",
+    "NaHCO₃ và mucin; HCl và NaHCO₃",
+    "Pepsin và mucin",
+    "Hủy hoại và bảo vệ niêm mạc"
+   ],
+   "answer": "D",
+   "sources": [
+    "I.50"
+   ],
+   "refs": [
+    "loet-da-day-ta-trang/nguyen-nhan"
+   ],
+   "explain": "Một bên là yếu tố hủy hoại (HCl, pepsin, H. pylori), một bên là yếu tố bảo vệ (chất nhầy, bicarbonat, prostaglandin, tưới máu). Mất cân bằng thì loét.",
+   "tip": "Cái cân của dạ dày: một bên tấn công, một bên bảo vệ."
+  },
+  {
+   "id": "tieu-hoa-gan-mat-05",
+   "topic": "tieu-hoa-gan-mat",
+   "text": "Cơ chế chính gây hôn mê gan",
+   "options": [
+    "Tăng NH₃ trong máu",
+    "Nhiễm độc",
+    "Cơ thể suy kiệt",
+    "Giảm glucose máu"
+   ],
+   "answer": "A",
+   "sources": [
+    "142.5",
+    "364.37"
+   ],
+   "refs": [
+    "xo-gan/bien-chung-chinh",
+    "hon-me/nguyen-nhan"
+   ],
+   "explain": "Gan suy không chuyển được NH₃ thành urê → NH₃ máu tăng → nhiễm độc não.",
+   "tip": "HÔN MÊ gan → nhớ NH₃."
+  },
+  {
+   "id": "tieu-hoa-gan-mat-06",
+   "topic": "tieu-hoa-gan-mat",
+   "text": "Hậu quả chủ yếu nhất do rối loạn chuyển hóa protid khi gan suy:",
+   "options": [
+    "Giảm acid amin máu",
+    "Thiếu máu",
+    "Xuất huyết, chảy máu",
+    "Giảm protid máu"
+   ],
+   "answer": "D",
+   "sources": [
+    "142.7",
+    "219.46",
+    "364.21"
+   ],
+   "refs": [
+    "xo-gan/suy-te-bao-gan"
+   ],
+   "explain": "Gan tổng hợp albumin và phần lớn protein huyết tương. Suy gan → giảm protid máu → kéo theo phù, chảy máu.",
+   "tip": "Gan là 'nhà máy' đạm của máu: gan suy thì đạm giảm."
+  },
+  {
+   "id": "tieu-hoa-gan-mat-07",
+   "topic": "tieu-hoa-gan-mat",
+   "text": "Cơ chế chính gây rối loạn vận động, ý thức khi bị suy gan nặng",
+   "options": [
+    "Tăng NH₃ trong máu",
+    "Suy kiệt",
+    "Nhiễm toan",
+    "Tăng các chất dẫn truyền thần kinh giả"
+   ],
+   "answer": "D",
+   "sources": [
+    "142.15"
+   ],
+   "refs": [
+    "xo-gan/bien-chung-chinh"
+   ],
+   "explain": "Chất dẫn truyền thần kinh giả (octopamin…) chiếm chỗ dopamin, noradrenalin ở synap → run vỗ cánh, lú lẫn. Phân biệt: hỏi cơ chế gây HÔN MÊ gan thì đề chọn tăng NH₃.",
+   "tip": "HÔN MÊ → NH₃. Rối loạn VẬN ĐỘNG, Ý THỨC → chất dẫn truyền giả."
+  },
+  {
+   "id": "tieu-hoa-gan-mat-08",
+   "topic": "tieu-hoa-gan-mat",
+   "text": "Xét nghiệm có giá trị nhất để đánh giá rối loạn chuyển hóa lipid trong suy gan",
+   "options": [
+    "Xác định tỷ lệ cholesterol este hóa / cholesterol không este hóa",
+    "Định lượng nồng độ lipid trong máu",
+    "Định lượng nồng độ cholesterol trong máu",
+    "Định lượng nồng độ lipoprotein trong máu"
+   ],
+   "answer": "A",
+   "sources": [
+    "142.17",
+    "219.3"
+   ],
+   "refs": [
+    "xo-gan/suy-te-bao-gan"
+   ],
+   "explain": "Gan este hóa cholesterol. Suy gan → cholesterol este hóa giảm, nên tỷ lệ este hóa / không este hóa phản ánh chức năng gan rõ hơn lượng lipid toàn phần.",
+   "tip": "Este hóa cholesterol là việc của gan → đo tỷ lệ este hóa."
+  },
+  {
+   "id": "tieu-hoa-gan-mat-09",
+   "topic": "tieu-hoa-gan-mat",
+   "text": "Nguyên nhân chính gây vàng da sau gan",
+   "options": [
+    "Sỏi ống mật",
+    "Các trường hợp tắc mật",
+    "Giun lên ống mật",
+    "Co thắt cơ Oddi"
+   ],
+   "answer": "B",
+   "sources": [
+    "142.21",
+    "219.12",
+    "364.36"
+   ],
+   "refs": [
+    "hc-vang-da/ba-loai"
+   ],
+   "explain": "Vàng da sau gan là do mật không xuống được ruột. Sỏi, giun, co thắt cơ Oddi chỉ là từng nguyên nhân riêng; \"các trường hợp tắc mật\" bao gồm tất cả.",
+   "tip": "Sau gan = tắc đường mật; chọn phương án bao trùm nhất."
+  },
+  {
+   "id": "tieu-hoa-gan-mat-10",
+   "topic": "tieu-hoa-gan-mat",
+   "text": "Cơ chế chính gây loét dạ dày – tá tràng",
+   "options": [
+    "Giảm tiết dịch nhầy",
+    "Do Helicobacter pylori",
+    "Tăng tiết acid HCl",
+    "Mất cân bằng giữa yếu tố tấn công và yếu tố bảo vệ"
+   ],
+   "answer": "D",
+   "sources": [
+    "142.24",
+    "219.18",
+    "364.39"
+   ],
+   "refs": [
+    "loet-da-day-ta-trang/nguyen-nhan"
+   ],
+   "explain": "Loét khi yếu tố tấn công (HCl, pepsin, H. pylori, thuốc kháng viêm) thắng yếu tố bảo vệ (nhầy, bicarbonat, tưới máu). Các phương án khác chỉ là một phần.",
+   "tip": "Thấy 'mất cân bằng' là chọn; các ý kia chỉ là một phía của cái cân."
+  },
+  {
+   "id": "tieu-hoa-gan-mat-11",
+   "topic": "tieu-hoa-gan-mat",
+   "text": "Lipid dạng nhũ tương thường được ruột hấp thu nhiều nhất",
+   "options": [
+    "Triglycerid",
+    "Acid béo",
+    "Monoglycerid, diglycerid",
+    "Cholesterol"
+   ],
+   "answer": "A",
+   "sources": [
+    "142.35",
+    "219.56",
+    "364.41"
+   ],
+   "refs": [],
+   "explain": "Theo đề: lipid trong thức ăn được muối mật nhũ tương hóa, trong đó triglycerid chiếm nhiều nhất.",
+   "tip": "Thi theo đề: triglycerid. Thực tế: monoglycerid và acid béo.",
+   "note": {
+    "kind": "doubt",
+    "body": "Triglycerid chiếm phần lớn lipid ăn vào, nhưng phải được lipase thủy phân; ruột hấp thu chủ yếu dạng **monoglycerid và acid béo** (trong micel muối mật), chỉ một lượng nhỏ triglycerid nhũ tương được hấp thu thẳng."
+   }
+  },
+  {
+   "id": "tieu-hoa-gan-mat-12",
+   "topic": "tieu-hoa-gan-mat",
+   "text": "Yếu tố đóng vai trò chính gây tăng tiết HCl dẫn đến loét dạ dày – tá tràng",
+   "options": [
+    "Di truyền",
+    "Rượu, thuốc lá",
+    "Thuốc kháng viêm không thuộc steroid",
+    "Helicobacter pylori"
+   ],
+   "answer": "D",
+   "sources": [
+    "142.37",
+    "219.55",
+    "364.12"
+   ],
+   "refs": [
+    "loet-da-day-ta-trang/nguyen-nhan"
+   ],
+   "explain": "H. pylori làm tăng gastrin → tăng tiết HCl, đồng thời phá lớp nhầy bảo vệ. Thuốc kháng viêm không steroid gây loét chủ yếu do giảm prostaglandin bảo vệ.",
+   "tip": "H. pylori vừa làm tăng acid vừa phá lớp nhầy."
+  },
+  {
+   "id": "tieu-hoa-gan-mat-13",
+   "topic": "tieu-hoa-gan-mat",
+   "text": "Trong bệnh viêm loét dạ dày – tá tràng, ổ loét thường xảy ra ở",
+   "options": [
+    "Bờ cong lớn",
+    "Tâm vị",
+    "Hành tá tràng",
+    "Bờ cong nhỏ"
+   ],
+   "answer": "C",
+   "sources": [
+    "142.50",
+    "219.49",
+    "364.17"
+   ],
+   "refs": [
+    "loet-da-day-ta-trang/giai-phau-benh"
+   ],
+   "explain": "Loét tá tràng gặp nhiều hơn loét dạ dày, hầu hết ở hành tá tràng. Nếu ở dạ dày thì hay gặp ở bờ cong nhỏ, hang vị.",
+   "tip": "Tá tràng → HÀNH tá tràng. Dạ dày → bờ cong NHỎ."
+  },
+  {
+   "id": "tieu-hoa-gan-mat-14",
+   "topic": "tieu-hoa-gan-mat",
+   "text": "Cơ chế kết hợp quan trọng nhất gây báng bụng trong xơ gan",
+   "options": [
+    "Giảm albumin máu kết hợp tăng tính thấm thành mạch",
+    "Giảm albumin máu kết hợp giảm hủy ADH",
+    "Giảm albumin kết hợp tăng áp lực máu tĩnh mạch cửa",
+    "Giảm albumin máu kết hợp chậm hủy aldosteron"
+   ],
+   "answer": "C",
+   "sources": [
+    "142.52",
+    "219.51",
+    "364.52"
+   ],
+   "refs": [
+    "xo-gan/tang-ap-cua",
+    "hc-co-truong/nguyen-nhan"
+   ],
+   "explain": "Áp lực tĩnh mạch cửa tăng đẩy dịch ra, albumin giảm không giữ được nước. Aldosteron, ADH chậm bị gan hủy làm nặng thêm.",
+   "tip": "Báng bụng do xơ gan = áp lực cửa TĂNG + albumin GIẢM."
+  },
+  {
+   "id": "tieu-hoa-gan-mat-15",
+   "topic": "tieu-hoa-gan-mat",
+   "text": "Yếu tố bệnh lý gây tăng co bóp dạ dày thường gặp nhất",
+   "options": [
+    "Thức ăn nhiễm khuẩn",
+    "Tắc môn vị giai đoạn đầu",
+    "Chất kích thích dạ dày (rượu, histamin)",
+    "Viêm dạ dày"
+   ],
+   "answer": "B",
+   "sources": [
+    "142.55",
+    "219.48",
+    "364.47"
+   ],
+   "refs": [
+    "loet-da-day-ta-trang/bien-chung"
+   ],
+   "explain": "Tắc môn vị giai đoạn đầu: dạ dày co bóp mạnh để thắng chỗ hẹp. Giai đoạn sau dạ dày giãn, mất trương lực.",
+   "tip": "Hẹp lúc đầu: dạ dày cố đẩy. Hẹp lâu: dạ dày giãn, kiệt sức."
+  },
+  {
+   "id": "tieu-hoa-gan-mat-16",
+   "topic": "tieu-hoa-gan-mat",
+   "text": "Yếu tố bệnh lý gây giảm hấp thu của ruột thường gặp nhất",
+   "options": [
+    "Viêm ruột cấp",
+    "Nhiễm độc tiêu hóa mạn tính (nhiễm độc rượu)",
+    "Viêm ruột mạn",
+    "Thiếu enzym tiêu hóa bẩm sinh"
+   ],
+   "answer": "C",
+   "sources": [
+    "219.23",
+    "364.59"
+   ],
+   "refs": [
+    "viem-dai-trang-man/dai-cuong"
+   ],
+   "explain": "Viêm ruột mạn làm teo niêm mạc, giảm diện tích và enzym hấp thu lâu dài. Viêm ruột cấp chỉ giảm hấp thu tạm thời.",
+   "tip": "Cấp thì giảm hấp thu tạm thời, MẠN mới kéo dài."
+  },
+  {
+   "id": "tieu-hoa-gan-mat-17",
+   "topic": "tieu-hoa-gan-mat",
+   "text": "Cơ chế chính gây mất nước cấp trong ỉa chảy do nhiễm khuẩn",
+   "options": [
+    "Ruột giảm hấp thu nước",
+    "Tăng áp lực thẩm thấu trong lòng ruột",
+    "Niêm mạc ruột bị kích thích tiết nước nhiều",
+    "Độc tố vi khuẩn gây nôn"
+   ],
+   "answer": "C",
+   "sources": [
+    "219.53",
+    "364.14"
+   ],
+   "refs": [
+    "ngo-doc-thuc-an/vi-khuan"
+   ],
+   "explain": "Độc tố vi khuẩn kích thích niêm mạc ruột tiết nước và điện giải ồ ạt (tiêu chảy xuất tiết), nhanh hơn nhiều so với mất nước do giảm hấp thu.",
+   "tip": "Độc tố → ruột TIẾT nước ào ạt, kiểu bệnh tả."
+  },
+  {
+   "id": "tieu-hoa-gan-mat-18",
+   "topic": "tieu-hoa-gan-mat",
+   "text": "Hậu quả chính nhất khi giảm hấp thu của ruột kéo dài",
+   "options": [
+    "Chậm phát triển",
+    "Thiếu máu",
+    "Suy dinh dưỡng",
+    "Giảm protein máu"
+   ],
+   "answer": "C",
+   "sources": [
+    "364.3"
+   ],
+   "refs": [],
+   "explain": "Giảm hấp thu kéo dài làm thiếu nhiều chất cùng lúc → suy dinh dưỡng; thiếu máu, giảm protein máu, chậm phát triển là các biểu hiện của nó.",
+   "tip": "Kém hấp thu lâu ngày → thiếu mọi thứ → suy dinh dưỡng."
+  },
+  {
+   "id": "tieu-hoa-gan-mat-19",
+   "topic": "tieu-hoa-gan-mat",
+   "text": "Yếu tố chính làm trầm trọng trong viêm tụy cấp",
+   "options": [
+    "Tăng nồng độ protease trong ống dẫn tụy",
+    "Tăng mức độ hoại tử tụy do tăng lượng protease từ ống tụy ra",
+    "Tăng áp lực trong ống dẫn tụy",
+    "Tăng các enzym tiêu hóa và các hoạt chất trung gian trong máu"
+   ],
+   "answer": "B",
+   "sources": [
+    "364.58"
+   ],
+   "refs": [
+    "hc-dau-bung/dau-bung-cap"
+   ],
+   "explain": "Protease thoát ra khỏi ống tụy, tự tiêu hủy nhu mô tụy; hoại tử càng lan thì bệnh càng nặng.",
+   "tip": "Viêm tụy = tụy tự tiêu; hoại tử lan rộng là nặng."
+  }
+ ]
+}

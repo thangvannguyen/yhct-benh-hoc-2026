@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react'
-import { getStoredTheme, setStoredTheme } from './storage'
+import { getQuizSession, getStoredTheme, setQuizSession, setStoredTheme } from './storage'
 
 const AppContext = createContext(null)
 
@@ -14,6 +14,8 @@ function prefersDark() {
 export function AppProvider({ children }) {
   // theme: 'light' | 'dark' | null (follow system)
   const [theme, setTheme] = useState(() => getStoredTheme())
+  // Bài kiểm tra đang làm hoặc vừa nộp: { scope, items, result } | null
+  const [quiz, setQuiz] = useState(() => getQuizSession())
   const isDark = theme ? theme === 'dark' : prefersDark()
 
   useEffect(() => {
@@ -21,6 +23,8 @@ export function AppProvider({ children }) {
     if (theme) root.setAttribute('data-theme', theme)
     else root.removeAttribute('data-theme')
   }, [theme])
+
+  useEffect(() => setQuizSession(quiz), [quiz])
 
   const toggleTheme = useCallback(() => {
     setTheme((cur) => {
@@ -31,7 +35,7 @@ export function AppProvider({ children }) {
     })
   }, [])
 
-  const value = useMemo(() => ({ theme, isDark, toggleTheme }), [theme, isDark, toggleTheme])
+  const value = useMemo(() => ({ theme, isDark, toggleTheme, quiz, setQuiz }), [theme, isDark, toggleTheme, quiz])
 
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>
 }
